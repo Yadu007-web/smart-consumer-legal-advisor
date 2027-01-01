@@ -33,9 +33,27 @@ class RelatedConsultation(BaseModel):
     shared_evidence_ids: list[str]
 
 
+class CourtCase(BaseModel):
+    """A past consumer-commission decision on a refund issue."""
+
+    case_id: str
+    case_title: str
+    case_number: str | None = None
+    court: str
+    decision_date: str | None = None
+    reported_date: str | None = None
+    relief: str
+    summary: str
+    source_name: str
+    source_url: str
+    verified_against_official_order: bool = False
+
+
 class ChatResponse(BaseModel):
     user_message: MessageResponse
     assistant_message: MessageResponse
     related_consultations: list[RelatedConsultation] = Field(
         default_factory=list
     )
+    court_cases: list[CourtCase] = Field(default_factory=list)
+    court_cases_note: str | None = None

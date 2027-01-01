@@ -117,3 +117,24 @@ def test_chat_with_no_history_returns_empty_list(setup):
 
     assert response.status_code == 201
     assert response.json()["related_consultations"] == []
+
+
+def test_refund_question_returns_court_cases_and_no_consultation_history(setup):
+    _seed_past(setup["alice_id"], "Fan", SHARED, "Fan answer")
+
+    response = _chat(setup["current_id"],
+                     "I bought a laptop online, got the wrong one and want a refund.")
+
+    assert response.status_code == 201
+    body = response.json()
+    assert body["related_consultations"] == []
+    assert len(body["court_cases"]) >= 1
+    assert body["court_cases_note"]
+
+
+def test_non_refund_question_has_no_court_cases(setup):
+    response = _chat(setup["current_id"], "My mixer stopped working.")
+
+    assert response.status_code == 201
+    assert response.json()["court_cases"] == []
+    assert response.json()["court_cases_note"] is None

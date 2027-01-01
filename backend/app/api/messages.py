@@ -18,6 +18,7 @@ from backend.app.schemas.message import (
 from backend.app.services import message_service
 from backend.app.services.ai_service import generate_legal_response
 from backend.app.services.related_service import find_related_consultations
+from backend.app.services.court_case_service import find_refund_cases, NOTE as COURT_CASE_NOTE
 
 
 router = APIRouter(
@@ -198,12 +199,18 @@ def chat_with_ai(
     # Computed before the new answer is saved, and limited to the
     # current user's other consultations.
 
-    related = find_related_consultations(
-        db,
-        current_user.id,
-        consultation_id,
-        [item.get("chunk_id") for item in ai_result.get("evidence", [])],
-    )
+    # Refund questions show past court decisions only, with no consultation
+    # history. Other questions keep the related-consultation list.
+    court_cases = find_refund_cases(message_data.content)
+    if court_cases:
+        related = []
+    else:
+        related = find_related_consultations(
+            db,
+            current_user.id,
+            consultation_id,
+            [item.get("chunk_id") for item in ai_result.get("evidence", [])],
+        )
 
     # --------------------------------------------------------
     # STEP 4: FORMAT RESPONSE
@@ -272,4 +279,6 @@ def chat_with_ai(
         user_message=user_message,
         assistant_message=assistant_message,
         related_consultations=related,
+        court_cases=court_cases,
+        court_cases_note=COURT_CASE_NOTE if court_cases else None,
     )
