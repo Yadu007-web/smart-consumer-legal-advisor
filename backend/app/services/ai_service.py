@@ -21,6 +21,8 @@ if str(SCRIPTS_DIR) not in sys.path:
 
 import test_retrieval_to_generation_interactive_corrected_v8_final as v8
 
+from backend.app.services.query_expansion import build_retrieval_queries
+
 
 # ============================================================
 # SERVICE STATE
@@ -181,8 +183,12 @@ def generate_legal_response(question: str) -> dict[str, Any]:
 
         total_start = time.time()
 
-        # Use the original complaint as the initial retrieval query.
-        queries = [question]
+        # Use the original complaint plus derived legal-concept queries so
+        # live API retrieval matches the V8 evaluation workflow.
+        queries = build_retrieval_queries(
+            question,
+            targets=v8.expected_provision_targets(question),
+        )
 
         # V8 changes shared V2 configuration.
         v8.configure_base(queries)

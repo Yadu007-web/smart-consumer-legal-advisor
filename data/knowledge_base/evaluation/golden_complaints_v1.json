@@ -1,0 +1,142 @@
+[
+  {
+    "id": "DEF-01",
+    "category": "product_defect",
+    "complaint": "I bought a ceiling fan three months ago and it has started making a loud grinding noise and wobbling. I have the bill and I want it replaced.",
+    "expected_concepts": ["DEFECT", "REMEDIES"],
+    "expected_anchors": ["CPA_2019_S002_D010", "CPA_2019_S039"]
+  },
+  {
+    "id": "DEF-02",
+    "category": "product_defect",
+    "complaint": "My new microwave stopped heating food after ten days of normal use. The shop says I must pay for a technician even though the item is almost new.",
+    "expected_concepts": ["DEFECT", "REMEDIES"],
+    "expected_anchors": ["CPA_2019_S002_D010", "CPA_2019_S039"]
+  },
+  {
+    "id": "DEF-03",
+    "category": "product_defect",
+    "complaint": "A pressure cooker I purchased developed a cracked handle within a week. What can I do under consumer law?",
+    "expected_concepts": ["DEFECT", "REMEDIES"],
+    "expected_anchors": ["CPA_2019_S002_D010", "CPA_2019_S039"]
+  },
+  {
+    "id": "SRV-01",
+    "category": "service_deficiency",
+    "complaint": "I gave my washing machine for repair to the authorised service centre. They kept it for a month, charged me, and the machine still does not spin.",
+    "expected_concepts": ["DEFICIENCY", "REMEDIES"],
+    "expected_anchors": ["CPA_2019_S002_D011", "CPA_2019_S039"]
+  },
+  {
+    "id": "SRV-02",
+    "category": "service_deficiency",
+    "complaint": "The cable technician visited three times but my broadband connection still drops every evening. I have been paying the full bill.",
+    "expected_concepts": ["DEFICIENCY", "REMEDIES"],
+    "expected_anchors": ["CPA_2019_S002_D011", "CPA_2019_S039"]
+  },
+  {
+    "id": "SRV-03",
+    "category": "service_deficiency",
+    "complaint": "My air conditioner was serviced by the company's service provider and after that it started leaking water. The repair was not done properly.",
+    "expected_concepts": ["DEFICIENCY", "REMEDIES"],
+    "expected_anchors": ["CPA_2019_S002_D011", "CPA_2019_S039"]
+  },
+  {
+    "id": "WAR-01",
+    "category": "warranty",
+    "complaint": "My laptop is under a one-year warranty and the battery swelled up. The brand says battery swelling is not covered by warranty.",
+    "expected_concepts": ["WARRANTY", "REMEDIES"],
+    "expected_anchors": ["CPA_2019_S002_D020", "CPA_2019_S039"]
+  },
+  {
+    "id": "WAR-02",
+    "category": "warranty",
+    "complaint": "I bought a television with a two-year guarantee. The screen went blank in the eighth month and the seller is refusing to honour the written warranty terms.",
+    "expected_concepts": ["WARRANTY", "REMEDIES"],
+    "expected_anchors": ["CPA_2019_S002_D020", "CPA_2019_S039"]
+  },
+  {
+    "id": "MIX-01",
+    "category": "defect_and_service",
+    "complaint": "My refrigerator stopped cooling. The service centre came twice and failed to fix it, and the warranty is still valid. I want a refund or replacement.",
+    "expected_concepts": ["DEFECT", "DEFICIENCY", "WARRANTY", "REMEDIES"],
+    "expected_anchors": ["CPA_2019_S002_D010", "CPA_2019_S002_D011", "CPA_2019_S002_D020", "CPA_2019_S039"]
+  },
+  {
+    "id": "ECOM-01",
+    "category": "wrong_model_online",
+    "complaint": "I ordered a blue headphones model on an online marketplace but a different cheaper model was delivered. Customer support has not resolved my complaint and I want a refund.",
+    "expected_concepts": ["UNFAIR_TRADE_PRACTICE", "ECOM_SELLER_RETURN_REFUND", "ECOM_GRIEVANCE_REDRESSAL", "REMEDIES"],
+    "expected_anchors": ["CPA_2019_S002_D037", "ECOM_2020_R06", "ECOM_2020_R04", "CPA_2019_S039"]
+  },
+  {
+    "id": "ECOM-02",
+    "category": "wrong_product_online",
+    "complaint": "The website showed a stainless steel kettle but I received a plastic one of another brand. I paid online and the seller refuses to take it back.",
+    "expected_concepts": ["UNFAIR_TRADE_PRACTICE", "ECOM_SELLER_RETURN_REFUND", "REMEDIES"],
+    "expected_anchors": ["CPA_2019_S002_D037", "ECOM_2020_R06", "CPA_2019_S039"]
+  },
+  {
+    "id": "ECOM-03",
+    "category": "online_refund",
+    "complaint": "I returned a pair of shoes bought through an online platform two weeks ago and still have not received the refund. The platform's grievance portal has not responded.",
+    "expected_concepts": ["ECOM_SELLER_RETURN_REFUND", "ECOM_GRIEVANCE_REDRESSAL", "REMEDIES"],
+    "expected_anchors": ["ECOM_2020_R06", "ECOM_2020_R04", "CPA_2019_S039"]
+  },
+  {
+    "id": "ECOM-04",
+    "category": "platform_grievance",
+    "complaint": "I filed a complaint on the e-commerce platform about a late delivery and damaged box, but customer service never acknowledged it. How does the platform handle grievances?",
+    "expected_concepts": ["ECOM_GRIEVANCE_REDRESSAL"],
+    "expected_anchors": ["ECOM_2020_R04"]
+  },
+  {
+    "id": "ECOM-05",
+    "category": "wrong_model_online",
+    "complaint": "I ordered a 1 litre mixer grinder online, received a 500 ml model instead, and the seller is not responding to my messages.",
+    "expected_concepts": ["UNFAIR_TRADE_PRACTICE", "ECOM_SELLER_RETURN_REFUND", "REMEDIES"],
+    "expected_anchors": ["CPA_2019_S002_D037", "ECOM_2020_R06", "CPA_2019_S039"]
+  },
+  {
+    "id": "MRP-01",
+    "category": "mrp_overcharging",
+    "complaint": "I bought a sealed packaged biscuit packet at a retail shop. The MRP printed on the package is ₹20 but the shopkeeper charged me ₹25.",
+    "expected_concepts": ["LEGAL_METROLOGY_MRP"],
+    "expected_anchors": ["LM_PC_RULES_2011_R18_2_OFFICIAL"]
+  },
+  {
+    "id": "MRP-02",
+    "category": "mrp_overcharging",
+    "complaint": "A pre-packaged bottle of cooking oil had a retail sale price of ₹180 on the label, but the supermarket billed me ₹210. I have the bill.",
+    "expected_concepts": ["LEGAL_METROLOGY_MRP"],
+    "expected_anchors": ["LM_PC_RULES_2011_R18_2_OFFICIAL"]
+  },
+  {
+    "id": "MRP-03",
+    "category": "mrp_overcharging",
+    "complaint": "The packaged commodity I purchased was sold above the price printed on the package. What remedy is available?",
+    "expected_concepts": ["LEGAL_METROLOGY_MRP", "REMEDIES"],
+    "expected_anchors": ["LM_PC_RULES_2011_R18_2_OFFICIAL"]
+  },
+  {
+    "id": "REM-01",
+    "category": "remedies",
+    "complaint": "I am a consumer and my complaint against the seller is still unresolved. What remedies can a consumer commission give me?",
+    "expected_concepts": ["REMEDIES"],
+    "expected_anchors": ["CPA_2019_S039"]
+  },
+  {
+    "id": "REM-02",
+    "category": "remedies",
+    "complaint": "The shopkeeper refused to replace a defective item and I want to know whether I can claim compensation for the trouble and expenses.",
+    "expected_concepts": ["DEFECT", "REMEDIES"],
+    "expected_anchors": ["CPA_2019_S002_D010", "CPA_2019_S039"]
+  },
+  {
+    "id": "NEG-01",
+    "category": "ambiguous_no_asserted_defect",
+    "complaint": "I bought a jacket online last month and I would like to know my general rights as a consumer.",
+    "expected_concepts": [],
+    "expected_anchors": []
+  }
+]
