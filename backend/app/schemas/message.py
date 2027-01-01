@@ -21,6 +21,21 @@ class MessageResponse(BaseModel):
 
     model_config = ConfigDict(from_attributes=True)
 
+
+class RelatedConsultation(BaseModel):
+    """An earlier consultation of the same user that cited shared sections."""
+
+    consultation_id: int
+    title: str
+    message_id: int
+    created_at: datetime | None = None
+    answer: str
+    shared_evidence_ids: list[str]
+
+
 class ChatResponse(BaseModel):
     user_message: MessageResponse
     assistant_message: MessageResponse
+    related_consultations: list[RelatedConsultation] = Field(
+        default_factory=list
+    )

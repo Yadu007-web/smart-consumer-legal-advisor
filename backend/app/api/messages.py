@@ -17,6 +17,7 @@ from backend.app.schemas.message import (
 
 from backend.app.services import message_service
 from backend.app.services.ai_service import generate_legal_response
+from backend.app.services.related_service import find_related_consultations
 
 
 router = APIRouter(
@@ -192,6 +193,19 @@ def chat_with_ai(
         )
 
     # --------------------------------------------------------
+    # STEP 3B: FIND THIS USER'S EARLIER RELATED CONSULTATIONS
+    # --------------------------------------------------------
+    # Computed before the new answer is saved, and limited to the
+    # current user's other consultations.
+
+    related = find_related_consultations(
+        db,
+        current_user.id,
+        consultation_id,
+        [item.get("chunk_id") for item in ai_result.get("evidence", [])],
+    )
+
+    # --------------------------------------------------------
     # STEP 4: FORMAT RESPONSE
     # --------------------------------------------------------
 
@@ -256,5 +270,6 @@ def chat_with_ai(
 
     return ChatResponse(
         user_message=user_message,
-        assistant_message=assistant_message
+        assistant_message=assistant_message,
+        related_consultations=related,
     )
