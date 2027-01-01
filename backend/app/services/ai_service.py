@@ -23,6 +23,7 @@ import test_retrieval_to_generation_interactive_corrected_v8_final as v8
 
 from backend.app.services.query_expansion import build_retrieval_queries
 from backend.app.services.llm_retry import call_with_retry
+from backend.app.services.answer_guardrails import check_answer
 
 # Raised by the frozen V8 evidence selector when no primary statute is found.
 NO_PRIMARY_SOURCE_MARKER = "No primary legal source selected"
@@ -201,6 +202,7 @@ def _insufficient_source_response(
         },
         "evidence": [],
         "citation_audit": {},
+        "guardrail_warnings": [],
         "evidence_coverage": {"covered": [], "missing": [], "no_primary_source": True},
         "mrp_quality_audit": {"applied": False, "reason": "No primary source matched"},
         "retrieval_metadata": {
@@ -423,6 +425,10 @@ def generate_legal_response(question: str) -> dict[str, Any]:
             evidence
         )
 
+        # Advisory checks for overreach the prompt forbids. Never alters
+        # the answer; warnings are stored with the response for review.
+        guardrail_warnings = check_answer(generated, question, evidence)
+
         # ----------------------------------------------------
         # STEP 7: RESPONSE METADATA
         # ----------------------------------------------------
@@ -453,6 +459,8 @@ def generate_legal_response(question: str) -> dict[str, Any]:
             "evidence": safe_evidence,
 
             "citation_audit": safe_audit,
+
+            "guardrail_warnings": guardrail_warnings,
 
             "evidence_coverage": safe_coverage,
 

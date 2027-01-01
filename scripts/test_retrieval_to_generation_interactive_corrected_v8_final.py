@@ -256,7 +256,7 @@ MANDATORY RULES:
     exact selected Section 39 chunks that support each remedy named.
 35. For an unresolved warranty repair, make the first practical step
     concrete: send a dated written complaint to the manufacturer/warrantor
-    and authorised service channel, describe the cooling fault, list both
+    and authorised service channel, describe the fault the complaint reports, list both
     service-visit dates or job-sheet numbers, attach available proof, and
     request a permanent repair or another resolution available under the
     actual warranty. Ask for a written response and retain acknowledgement.

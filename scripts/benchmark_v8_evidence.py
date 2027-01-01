@@ -44,6 +44,7 @@ if str(ROOT) not in sys.path:
 import test_retrieval_to_generation_interactive_corrected_v8_final as v8
 from backend.app.services.query_expansion import build_retrieval_queries
 from backend.app.services.llm_retry import call_with_retry
+from backend.app.services.answer_guardrails import check_answer
 
 NO_PRIMARY_SOURCE_MARKER = "No primary legal source selected"
 SUPPLEMENTARY_REMEDY_IDS = ["CPA_2019_S039_C01", "CPA_2019_S039_C02"]
@@ -255,6 +256,9 @@ def score_case(case, strategy, components, live=False):
             "elapsed_seconds": usage.get("elapsed_seconds"),
             "total_tokens": usage.get("total_tokens"),
             "model": usage.get("model"),
+            "guardrail_warnings": [
+                w["code"] for w in check_answer(generated, question, evidence)
+            ],
         }
 
     return result
