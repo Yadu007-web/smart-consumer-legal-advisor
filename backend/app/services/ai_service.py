@@ -297,7 +297,7 @@ def generate_legal_response(question: str) -> dict[str, Any]:
         (
             generated_raw,
             generation_usage
-        ) = v8.call_ollama(
+        ) = v8.call_llm(
             question,
             evidence,
             evidence_coverage

@@ -17,6 +17,7 @@ review remains necessary.
 """
 
 import json
+import os
 import re
 import sys
 import time
@@ -26,10 +27,14 @@ from datetime import datetime
 
 import requests
 import faiss
+from dotenv import load_dotenv
 from rank_bm25 import BM25Okapi
 from sentence_transformers import SentenceTransformer, CrossEncoder
 
 import test_retrieval_to_generation_v2 as base
+
+# Load .env from the project root regardless of the current directory.
+load_dotenv(Path(__file__).resolve().parents[1] / ".env")
 
 
 # ============================================================
@@ -62,12 +67,66 @@ CROSS_ENCODER_MODEL = "cross-encoder/ms-marco-MiniLM-L-6-v2"
 CROSS_ENCODER_DEVICE = "cpu"
 CROSS_ENCODER_MAX_LENGTH = 512
 
-LLM_MODEL = "qwen3.5:4b"
-OLLAMA_URL = "http://localhost:11434/api/chat"
-OLLAMA_TIMEOUT = 900
+# ------------------------------------------------------------
+# GENERATION MODEL (Groq OpenAI-compatible API)
+# ------------------------------------------------------------
+# Free tier default: openai/gpt-oss-120b (Production tier, strict
+# JSON-schema support). Set GROQ_MODEL to switch, e.g. to the
+# faster/cheaper openai/gpt-oss-20b.
+LLM_MODEL = os.getenv("GROQ_MODEL", "openai/gpt-oss-120b")
+GROQ_API_KEY = os.getenv("GROQ_API_KEY")
+GROQ_URL = "https://api.groq.com/openai/v1/chat/completions"
+GROQ_TIMEOUT = int(os.getenv("GROQ_TIMEOUT", "120"))
 TEMPERATURE = 0
-NUM_CTX = 8192
-NUM_PREDICT = 2500
+MAX_COMPLETION_TOKENS = int(os.getenv("GROQ_MAX_TOKENS", "2500"))
+# GPT-OSS supports low/medium/high; keep low for fast, focused answers.
+REASONING_EFFORT = os.getenv("GROQ_REASONING_EFFORT", "low")
+
+# Exact answer schema enforced with Groq strict Structured Outputs.
+ANSWER_JSON_SCHEMA = {
+    "name": "consumer_legal_answer",
+    "strict": True,
+    "schema": {
+        "type": "object",
+        "properties": {
+            "practical_steps": {
+                "type": "array",
+                "items": {"type": "string"}
+            },
+            "legal_claims": {
+                "type": "array",
+                "items": {
+                    "type": "object",
+                    "properties": {
+                        "topic": {"type": "string"},
+                        "text": {"type": "string"},
+                        "evidence_ids": {
+                            "type": "array",
+                            "items": {"type": "string"}
+                        }
+                    },
+                    "required": ["topic", "text", "evidence_ids"],
+                    "additionalProperties": False
+                }
+            },
+            "missing_information": {
+                "type": "array",
+                "items": {"type": "string"}
+            },
+            "limitations": {
+                "type": "array",
+                "items": {"type": "string"}
+            }
+        },
+        "required": [
+            "practical_steps",
+            "legal_claims",
+            "missing_information",
+            "limitations"
+        ],
+        "additionalProperties": False
+    }
+}
 
 FAISS_TOP_K_PER_QUERY = 30
 BM25_TOP_K_PER_QUERY = 30
@@ -1270,57 +1329,100 @@ Return only the JSON structure specified in the system message.
 """
 
 
-def call_ollama(question, evidence, evidence_coverage=None):
-    payload = {
-        "model": LLM_MODEL,
-        "stream": False,
-        "think": False,
-        "format": "json",
-        "messages": [
-            {"role": "system", "content": SYSTEM_PROMPT},
-            {"role": "user", "content": build_user_prompt(question, evidence, evidence_coverage)}
-        ],
-        "options": {
-            "temperature": TEMPERATURE,
-            "num_ctx": NUM_CTX,
-            "num_predict": NUM_PREDICT
-        }
+def _groq_headers():
+    if not GROQ_API_KEY:
+        raise RuntimeError(
+            "GROQ_API_KEY is missing. Add it to .env or the environment."
+        )
+    return {
+        "Authorization": f"Bearer {GROQ_API_KEY}",
+        "Content-Type": "application/json"
     }
 
-    print("\n[8] Generating answer with Ollama...")
+
+def _groq_payload(question, evidence, evidence_coverage, response_format):
+    payload = {
+        "model": LLM_MODEL,
+        "messages": [
+            {"role": "system", "content": SYSTEM_PROMPT},
+            {
+                "role": "user",
+                "content": build_user_prompt(
+                    question, evidence, evidence_coverage
+                )
+            }
+        ],
+        "temperature": TEMPERATURE,
+        "max_completion_tokens": MAX_COMPLETION_TOKENS,
+        "response_format": response_format
+    }
+
+    # Reasoning controls are specific to GPT-OSS. Keep them out of requests
+    # when GROQ_MODEL is changed to another model family.
+    if LLM_MODEL in {"openai/gpt-oss-20b", "openai/gpt-oss-120b"}:
+        payload["reasoning_effort"] = REASONING_EFFORT
+        # JSON mode requires parsed or hidden reasoning output. Hidden keeps
+        # the final structured answer clean without exposing reasoning.
+        payload["reasoning_format"] = "hidden"
+
+    return payload
+
+
+def call_llm(question, evidence, evidence_coverage=None):
+    """Generate the answer with Groq strict Structured Outputs."""
+
+    strict_format = {
+        "type": "json_schema",
+        "json_schema": ANSWER_JSON_SCHEMA
+    }
+
+    print(f"\n[8] Generating answer with Groq ({LLM_MODEL})...")
     start = time.time()
+
     response = requests.post(
-        OLLAMA_URL,
-        json=payload,
-        timeout=OLLAMA_TIMEOUT
+        GROQ_URL,
+        json=_groq_payload(
+            question, evidence, evidence_coverage, strict_format
+        ),
+        headers=_groq_headers(),
+        timeout=GROQ_TIMEOUT
     )
     response.raise_for_status()
     result = response.json()
     elapsed = time.time() - start
 
-    content = result.get("message", {}).get("content", "")
+    choices = result.get("choices") or []
+    if not choices:
+        raise RuntimeError("Groq returned no choices.")
+
+    content = (choices[0].get("message") or {}).get("content") or ""
     if not content.strip():
-        raise RuntimeError("Ollama returned empty content.")
+        raise RuntimeError("Groq returned empty content.")
 
     try:
         generated = json.loads(content)
     except json.JSONDecodeError as exc:
         raise RuntimeError(
-            "Ollama did not return valid JSON. Raw response:\n" + content
+            "Groq did not return valid JSON. Raw response:\n" + content
         ) from exc
 
     if not isinstance(generated, dict):
         raise RuntimeError("Generated JSON must be an object.")
 
+    usage_data = result.get("usage") or {}
+    prompt_tokens = usage_data.get("prompt_tokens")
+    output_tokens = usage_data.get("completion_tokens")
     usage = {
         "elapsed_seconds": round(elapsed, 2),
-        "prompt_eval_count": result.get("prompt_eval_count"),
-        "output_tokens": result.get("eval_count"),
+        "prompt_tokens": prompt_tokens,
+        "output_tokens": output_tokens,
+        "total_tokens": usage_data.get("total_tokens"),
         "tokens_per_second": (
-            round(result["eval_count"] / elapsed, 2)
-            if result.get("eval_count") and elapsed > 0 else None
+            round(output_tokens / elapsed, 2)
+            if output_tokens and elapsed > 0 else None
         ),
-        "model": LLM_MODEL
+        "model": LLM_MODEL,
+        "provider": "groq"
     }
     return generated, usage
 
@@ -1627,7 +1729,7 @@ def main():
         full_reranked, question, kb_lookup
     )
 
-    generated_raw, generation_usage = call_ollama(question, evidence, evidence_coverage)
+    generated_raw, generation_usage = call_llm(question, evidence, evidence_coverage)
     generated = normalize_generation(generated_raw)
     generated, mrp_quality_audit = apply_mrp_answer_requirements(
         generated, question, evidence
