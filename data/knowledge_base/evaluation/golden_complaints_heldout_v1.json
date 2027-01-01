@@ -1,0 +1,72 @@
+[
+  {
+    "id": "HO-01",
+    "category": "product_defect",
+    "complaint": "I purchased a mobile phone last month and the charging port stopped working. I want the phone repaired or my money back.",
+    "expected_concepts": ["DEFECT", "REMEDIES"],
+    "expected_anchors": ["CPA_2019_S002_D010", "CPA_2019_S039"]
+  },
+  {
+    "id": "HO-02",
+    "category": "service_deficiency",
+    "complaint": "The plumber I hired through the company charged me for a pipe fix, but the leak came back within two days and the company will not send anyone again.",
+    "expected_concepts": ["DEFICIENCY", "REMEDIES"],
+    "expected_anchors": ["CPA_2019_S002_D011", "CPA_2019_S039"]
+  },
+  {
+    "id": "HO-03",
+    "category": "warranty",
+    "complaint": "My washing machine has a two-year warranty that covers motor failure, but the company says the motor problem is my fault. The motor has stopped working.",
+    "expected_concepts": ["WARRANTY", "REMEDIES"],
+    "expected_anchors": ["CPA_2019_S002_D020", "CPA_2019_S039"]
+  },
+  {
+    "id": "HO-04",
+    "category": "wrong_product_online",
+    "complaint": "I ordered a branded sports shoe from an e-commerce site and received a copy of a different brand. The seller says it is not responsible.",
+    "expected_concepts": ["UNFAIR_TRADE_PRACTICE", "ECOM_SELLER_RETURN_REFUND", "REMEDIES"],
+    "expected_anchors": ["CPA_2019_S002_D037", "ECOM_2020_R06", "CPA_2019_S039"]
+  },
+  {
+    "id": "HO-05",
+    "category": "online_refund",
+    "complaint": "I cancelled my online order and the merchant said the refund would be processed. Three weeks later the money has not come back and customer care is not helping.",
+    "expected_concepts": ["ECOM_SELLER_RETURN_REFUND", "REMEDIES"],
+    "expected_anchors": ["ECOM_2020_R06", "CPA_2019_S039"]
+  },
+  {
+    "id": "HO-06",
+    "category": "mrp_overcharging",
+    "complaint": "A packaged bottle of fruit juice has an MRP of ₹95 printed on it, but the store sold it to me for ₹110.",
+    "expected_concepts": ["LEGAL_METROLOGY_MRP"],
+    "expected_anchors": ["LM_PC_RULES_2011_R18_2_OFFICIAL"]
+  },
+  {
+    "id": "HO-07",
+    "category": "product_defect_remedy",
+    "complaint": "A seller sold me a defective mixer and refuses to replace it. Can I claim compensation for my time and expenses?",
+    "expected_concepts": ["DEFECT", "REMEDIES"],
+    "expected_anchors": ["CPA_2019_S002_D010", "CPA_2019_S039"]
+  },
+  {
+    "id": "HO-08",
+    "category": "warranty_and_service",
+    "complaint": "My laptop under warranty was taken to the service centre twice and came back with the same fault. I want a replacement.",
+    "expected_concepts": ["DEFICIENCY", "WARRANTY", "REMEDIES"],
+    "expected_anchors": ["CPA_2019_S002_D011", "CPA_2019_S002_D020", "CPA_2019_S039"]
+  },
+  {
+    "id": "HO-09",
+    "category": "platform_grievance",
+    "complaint": "I bought a phone through an online marketplace and it arrived in a damaged box. The marketplace grievance officer has not replied in a month.",
+    "expected_concepts": ["ECOM_GRIEVANCE_REDRESSAL"],
+    "expected_anchors": ["ECOM_2020_R04"]
+  },
+  {
+    "id": "HO-10",
+    "category": "ambiguous_no_asserted_defect",
+    "complaint": "I bought a shirt last week and I simply want to understand my general rights as a consumer.",
+    "expected_concepts": [],
+    "expected_anchors": []
+  }
+]

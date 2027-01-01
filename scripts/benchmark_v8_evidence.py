@@ -340,9 +340,14 @@ def main():
     parser.add_argument(
         "--output", help="Path for the JSON report."
     )
+    parser.add_argument(
+        "--golden", default=str(GOLDEN_PATH),
+        help="Golden JSON file (default: golden_complaints_v1.json).",
+    )
     args = parser.parse_args()
 
-    with open(GOLDEN_PATH, "r", encoding="utf-8") as f:
+    golden_path = Path(args.golden)
+    with open(golden_path, "r", encoding="utf-8") as f:
         cases = json.load(f)
     if args.case:
         cases = [c for c in cases if c["id"] == args.case]
@@ -389,7 +394,7 @@ def main():
 
     report = {
         "generated_at": datetime.now().isoformat(timespec="seconds"),
-        "golden_set": str(GOLDEN_PATH.relative_to(ROOT)),
+        "golden_set": str(golden_path.resolve().relative_to(ROOT)),
         "model": v8.LLM_MODEL,
         "live": args.live,
         "bm25_only": args.bm25_only,

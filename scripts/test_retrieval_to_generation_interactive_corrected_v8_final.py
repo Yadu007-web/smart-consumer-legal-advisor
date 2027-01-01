@@ -711,7 +711,7 @@ def complaint_alleges_product_liability_harm(question):
 def complaint_mentions_refused_return_or_refund(question):
     q = question.lower()
     asks_return = any(x in q for x in [
-        "return", "take back", "withdraw", "refund",
+        "return", "take back", "take it back", "withdraw", "refund",
         "money back", "return request"
     ])
     refusal = any(x in q for x in [
@@ -807,11 +807,19 @@ def detect_complaint_intents(question):
     wrong_product = any(term in q for term in (
         "wrong model", "different model", "wrong product", "different product",
         "another model", "cheaper model", "not the model", "not as advertised",
-        "not as described", "not what i ordered", "different item", "item delivered"
+        "not as described", "not what i ordered", "different item", "item delivered",
+        "another brand", "different brand", "wrong item", "wrong brand",
+        "model instead", "item instead", "product instead", "instead of the",
+        "not the one i ordered", "not the one i purchased",
+        "showed a", "showed me a"
     ))
     refund_requested = any(term in q for term in (
-        "refund", "money back", "return", "take back", "return the product",
-        "recover the excess", "excess amount"
+        "refund", "money back", "return", "take back", "take it back",
+        "take the product back", "return the product",
+        "recover the excess", "excess amount",
+        "refuses to take", "refuse to take", "refuses to accept",
+        "refuse to accept", "refuses to return", "refuse to return",
+        "not taking back", "not accepting", "not taking it back"
     ))
     refund_refused = complaint_mentions_refused_return_or_refund(question)
     platform_grievance = online and any(term in q for term in (
