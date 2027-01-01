@@ -118,3 +118,65 @@ def test_warning_excerpt_is_the_triggering_sentence():
     warnings = check_answer(answer, "Fan is noisy.", _ev("CPA_2019_S002_D010"))
     lab = [w for w in warnings if w["code"] == "LAB_TESTING_NOT_IN_FACTS"]
     assert lab and lab[0]["excerpt"] == "Laboratory testing is required."
+
+
+# Sentences copied from the live held-out run (false alarms and real issues).
+
+def test_live_false_alarm_not_guaranteed_disclaimer_is_not_flagged():
+    answer = _answer("The remedies listed are possible orders; they are not guaranteed outcomes.")
+    warnings = check_answer(answer, "Phone charging port broke.", _ev("CPA_2019_S039_C01"))
+    assert "OUTCOME_GUARANTEE" not in _codes(warnings)
+
+
+def test_live_false_alarm_does_not_specify_penalties_is_not_flagged():
+    answer = _answer(
+        "The e-commerce rule excerpt lists the obligations but does not specify "
+        "penalties or a mandatory refund amount."
+    )
+    warnings = check_answer(answer, "Online order.", _ev("CPA_2019_S039_C01", "ECOM_2020_R06_C08"))
+    assert "SECTION_39_CALLED_PENALTY" not in _codes(warnings)
+
+
+def test_live_false_alarm_cannot_be_guaranteed_is_not_flagged():
+    answer = _answer(
+        "The outcome of any consumer-forum proceeding cannot be guaranteed."
+    )
+    warnings = check_answer(answer, "Refund delayed.", _ev("CPA_2019_S039_C01"))
+    assert "OUTCOME_GUARANTEE" not in _codes(warnings)
+
+
+def test_live_false_alarm_no_allegation_of_refusal_is_not_flagged():
+    answer = _answer(
+        "No allegation of refusal to refund is proven beyond the delay."
+    )
+    warnings = check_answer(answer, "Refund delayed.", _ev("CPA_2019_S039_C01"))
+    assert "REFUSAL_NOT_IN_COMPLAINT" not in _codes(warnings)
+
+
+def test_live_real_issue_breach_stated_as_fact_is_flagged():
+    answer = _answer(
+        "The company's refusal to accept liability amounts to a breach of that express warranty."
+    )
+    warnings = check_answer(answer, "Motor failed; company says it is my fault.", _ev("CPA_2019_S002_D020"))
+    assert "VIOLATION_STATED_AS_FACT" in _codes(warnings)
+
+
+def test_conditional_breach_wording_is_not_flagged():
+    answer = _answer("The refusal may amount to a breach of the warranty, depending on the terms.")
+    warnings = check_answer(answer, "Motor failed.", _ev("CPA_2019_S002_D020"))
+    assert "VIOLATION_STATED_AS_FACT" not in _codes(warnings)
+
+
+def test_live_real_issue_invented_timeline_is_flagged():
+    answer = _answer(
+        "If no satisfactory response is received within a reasonable period "
+        "(e.g., 15-30 days), consider filing a complaint."
+    )
+    warnings = check_answer(answer, "Motor failed.", _ev("CPA_2019_S002_D020"))
+    assert "TIMELINE_WITHOUT_SUPPORT" in _codes(warnings)
+
+
+def test_real_penalty_characterisation_is_still_flagged():
+    answer = _answer("Section 39 is a penalty provision that punishes the seller.")
+    warnings = check_answer(answer, "Defect.", _ev("CPA_2019_S039_C01"))
+    assert "SECTION_39_CALLED_PENALTY" in _codes(warnings)
