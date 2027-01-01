@@ -1,14 +1,17 @@
-# Python
+﻿# Python
 __pycache__/
 *.py[cod]
 *.pyd
+.pytest_cache/
+.coverage
+htmlcov/
 
-# Virtual environment
+# Virtual environments
 .venv/
 venv/
 env/
 
-# Environment variables
+# Environment variables and secrets
 .env
 .env.*
 !.env.example
@@ -17,28 +20,37 @@ env/
 .vscode/
 .idea/
 
-# Testing
-.pytest_cache/
-.coverage
-htmlcov/
-
-# Models
-models/*.pt
-models/*.pth
-models/*.bin
-models/*.safetensors
-
-# Dataset files
-data/raw/
-data/processed/
-
-# Logs
-*.log
-
-# Database
+# Databases
 *.db
+*.sqlite
 *.sqlite3
 
-# Build files
+# Logs and temporary files
+*.log
+*.tmp
+*.bak
+*.swp
+
+# Build outputs
 dist/
 build/
+*.egg-info/
+
+# Large model weights
+*.pt
+*.pth
+*.bin
+*.safetensors
+*.gguf
+
+# Raw research documents and datasets
+data/raw/
+data/processed/
+data/research/
+data/datasets/
+data/**/*.docx
+data/**/*.pdf
+
+# Keep final knowledge-base and retrieval runtime assets
+# Keep classifier .joblib files
+# Keep evaluation outputs unless covered by exclusions above

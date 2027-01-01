@@ -1,0 +1,422 @@
+import sys
+import threading
+import time
+from pathlib import Path
+from typing import Any
+
+# ============================================================
+# PROJECT PATHS
+# ============================================================
+
+ROOT_DIR = Path(__file__).resolve().parents[3]
+SCRIPTS_DIR = ROOT_DIR / "scripts"
+
+if str(SCRIPTS_DIR) not in sys.path:
+    sys.path.insert(0, str(SCRIPTS_DIR))
+
+
+# ============================================================
+# IMPORT FROZEN V8 PIPELINE
+# ============================================================
+
+import test_retrieval_to_generation_interactive_corrected_v8_final as v8
+
+
+# ============================================================
+# SERVICE STATE
+# ============================================================
+
+_pipeline_lock = threading.RLock()
+
+_pipeline_initialized = False
+
+_kb_records = None
+_kb_lookup = None
+_eligible_records = None
+
+_faiss_index = None
+_faiss_mapping = None
+_bm25 = None
+_corpus_ids = None
+
+_embedding_model = None
+_cross_encoder = None
+
+
+# ============================================================
+# INITIALIZE PIPELINE
+# ============================================================
+
+def initialize_pipeline():
+    """
+    Load the knowledge base, retrieval components and models once.
+
+    Subsequent requests reuse the loaded components.
+    """
+
+    global _pipeline_initialized
+
+    global _kb_records
+    global _kb_lookup
+    global _eligible_records
+
+    global _faiss_index
+    global _faiss_mapping
+    global _bm25
+    global _corpus_ids
+
+    global _embedding_model
+    global _cross_encoder
+
+    with _pipeline_lock:
+
+        if _pipeline_initialized:
+            return
+
+        print("\nInitializing Smart Consumer Legal Advisor AI pipeline...")
+
+        # Load legal knowledge base.
+        (
+            _kb_records,
+            _kb_lookup,
+            _eligible_records
+        ) = v8.load_knowledge_base()
+
+        # Load FAISS, BM25 and mappings.
+        (
+            _faiss_index,
+            _faiss_mapping,
+            _bm25,
+            _corpus_ids
+        ) = v8.load_retrieval_components(
+            _eligible_records
+        )
+
+        # Load embedding and reranking models.
+        (
+            _embedding_model,
+            _cross_encoder
+        ) = v8.load_models()
+
+        _pipeline_initialized = True
+
+        print("AI pipeline initialized successfully.")
+
+        print("Knowledge base records:", len(_kb_records))
+        print("Eligible records:", len(_eligible_records))
+
+
+# ============================================================
+# MRP HARD-CODED EXAMPLE PROTECTION
+# ============================================================
+
+def sanitize_mrp_claims(generated: dict, evidence: list):
+    """
+    Prevent V8's hardcoded example amounts from being presented
+    as facts in unrelated consumer complaints.
+
+    The underlying Rule 18(2) evidence ID is preserved.
+    """
+
+    rule_id = v8.LEGAL_METROLOGY_RULE_18_2_ID
+
+    evidence_ids = {
+        item.get("chunk_id")
+        for item in evidence
+    }
+
+    if rule_id not in evidence_ids:
+        return generated
+
+    for claim in generated.get("legal_claims", []):
+
+        if rule_id not in claim.get("evidence_ids", []):
+            continue
+
+        claim["text"] = (
+            "Rule 18(2) of the Legal Metrology (Packaged "
+            "Commodities) Rules, 2011 prohibits selling a covered "
+            "packaged commodity above its applicable retail sale "
+            "price. Whether this complaint establishes a violation "
+            "depends on confirming that the item is a covered "
+            "pre-packaged commodity, identifying the applicable "
+            "retail sale price, and checking whether a legally "
+            "valid revised price or exception applies."
+        )
+
+    # Remove hardcoded example amounts from missing-information text.
+    generated["missing_information"] = [
+        item.replace("₹2,000", "the applicable retail sale price")
+        for item in generated.get("missing_information", [])
+    ]
+
+    return generated
+
+
+# ============================================================
+# MAIN AI RESPONSE FUNCTION
+# ============================================================
+
+def generate_legal_response(question: str) -> dict[str, Any]:
+    """
+    Execute the frozen V8 retrieval-to-generation pipeline.
+
+    Returns a structured response suitable for persistence
+    in the consultation messaging system.
+    """
+
+    if not isinstance(question, str) or not question.strip():
+        raise ValueError("A non-empty consumer complaint is required.")
+
+    question = question.strip()
+
+    if len(question) > 10000:
+        raise ValueError(
+            "Consumer complaint exceeds the maximum allowed length."
+        )
+
+    with _pipeline_lock:
+
+        initialize_pipeline()
+
+        total_start = time.time()
+
+        # Use the original complaint as the initial retrieval query.
+        queries = [question]
+
+        # V8 changes shared V2 configuration.
+        v8.configure_base(queries)
+
+        # ----------------------------------------------------
+        # STEP 1: HYBRID RETRIEVAL
+        # ----------------------------------------------------
+
+        (
+            fused,
+            retrieval_details,
+            retrieval_time
+        ) = v8.run_retrieval(
+            queries,
+            _embedding_model,
+            _faiss_index,
+            _faiss_mapping,
+            _bm25,
+            _corpus_ids
+        )
+
+        # ----------------------------------------------------
+        # STEP 2: CROSS-ENCODER RERANKING
+        # ----------------------------------------------------
+
+        (
+            top_reranked,
+            full_reranked,
+            excluded,
+            reranking_time
+        ) = v8.run_reranking(
+            queries,
+            fused,
+            _kb_lookup,
+            _cross_encoder
+        )
+
+        # ----------------------------------------------------
+        # STEP 3: EVIDENCE SELECTION
+        # ----------------------------------------------------
+
+        (
+            evidence,
+            applicability_skipped,
+            evidence_coverage
+        ) = v8.select_evidence(
+            full_reranked,
+            question,
+            _kb_lookup
+        )
+        # ----------------------------------------------------
+        # SUPPLEMENTARY SECTION 39 REMEDY EVIDENCE
+        # ----------------------------------------------------
+
+        detected_intents = evidence_coverage.get(
+            "detected_intents", []
+        )
+
+        remedy_relevant_intents = {
+            "product_defect_issue",
+            "service_issue",
+            "warranty_issue"
+        }
+
+        if remedy_relevant_intents.intersection(detected_intents):
+
+            required_remedy_ids = [
+                "CPA_2019_S039_C01",
+                "CPA_2019_S039_C02"
+            ]
+
+            existing_ids = {
+                item.get("chunk_id")
+                for item in evidence
+            }
+
+            for evidence_id in required_remedy_ids:
+
+                if evidence_id in existing_ids:
+                    continue
+
+                record = _kb_lookup.get(evidence_id)
+
+                if record is None:
+                    continue
+
+                supplementary = v8.make_evidence_record(
+                    record,
+                    len(evidence) + 1,
+                    ["REMEDIES"],
+                    "INTEGRATION_LAYER_STATUTORY_REMEDY_COVERAGE"
+                )
+
+                evidence.append(supplementary)
+                existing_ids.add(evidence_id)
+
+            evidence_coverage["supplementary_remedy_ids"] = [
+                evidence_id
+                for evidence_id in required_remedy_ids
+                if evidence_id in existing_ids
+            ]
+        if not evidence:
+            raise RuntimeError(
+                "The retrieval pipeline could not identify "
+                "suitable legal evidence."
+            )
+
+        # ----------------------------------------------------
+        # STEP 4: LLM GENERATION
+        # ----------------------------------------------------
+
+        (
+            generated_raw,
+            generation_usage
+        ) = v8.call_ollama(
+            question,
+            evidence,
+            evidence_coverage
+        )
+
+        generated = v8.normalize_generation(generated_raw)
+
+        # ----------------------------------------------------
+        # STEP 5: DETERMINISTIC MRP REQUIREMENTS
+        # ----------------------------------------------------
+
+        (
+            generated,
+            mrp_quality_audit
+        ) = v8.apply_mrp_answer_requirements(
+            generated,
+            question,
+            evidence
+        )
+
+        # Protect against hardcoded example amounts.
+        generated = sanitize_mrp_claims(
+            generated,
+            evidence
+        )
+
+        # ----------------------------------------------------
+        # STEP 6: CITATION AUDIT
+        # ----------------------------------------------------
+
+        citation_audit = v8.audit_citations(
+            generated,
+            evidence
+        )
+
+        # ----------------------------------------------------
+        # STEP 7: RESPONSE METADATA
+        # ----------------------------------------------------
+
+        total_time = time.time() - total_start
+
+        safe_evidence = v8.json_safe(evidence)
+
+        safe_generated = v8.json_safe(generated)
+
+        safe_coverage = v8.json_safe(evidence_coverage)
+
+        safe_audit = v8.json_safe(citation_audit)
+
+        safe_mrp_audit = v8.json_safe(mrp_quality_audit)
+
+        safe_retrieval_details = v8.json_safe(retrieval_details)
+
+        safe_top_reranked = v8.json_safe(top_reranked)
+
+        # ----------------------------------------------------
+        # FINAL RESPONSE
+        # ----------------------------------------------------
+
+        return {
+            "answer": safe_generated,
+
+            "evidence": safe_evidence,
+
+            "citation_audit": safe_audit,
+
+            "evidence_coverage": safe_coverage,
+
+            "mrp_quality_audit": safe_mrp_audit,
+
+            "retrieval_metadata": {
+                "retrieval_queries": queries,
+
+                "retrieval_details": safe_retrieval_details,
+
+                "top_reranked_candidates": safe_top_reranked,
+
+                "fused_candidate_count": len(fused),
+
+                "reranked_candidate_count": len(full_reranked),
+
+                "excluded_candidate_count": len(excluded),
+
+                "applicability_skipped_candidates": (
+                    v8.json_safe(applicability_skipped)
+                ),
+
+                "selected_evidence_count": len(evidence)
+            },
+
+            "generation_metadata": v8.json_safe(generation_usage),
+
+            "performance": {
+                "retrieval_seconds": round(retrieval_time, 2),
+
+                "reranking_seconds": round(reranking_time, 2),
+
+                "total_seconds": round(total_time, 2)
+            },
+
+            "limitations": [
+                "AI-generated legal guidance is preliminary information, not a substitute for advice from a qualified advocate.",
+
+                "Citation ID validation does not establish semantic correctness.",
+
+                "Every generated legal claim requires source-to-claim verification.",
+
+                "The knowledge base may not contain every applicable law or legal development.",
+
+                "Legal applicability depends on the facts and supporting documents.",
+
+                "The system does not make binding legal determinations.",
+
+                "The MRP conclusion is conditional on the product being covered by the applicable Legal Metrology Rules."
+            ],
+
+            "pipeline_version": "V8_FINAL",
+
+            "model": v8.LLM_MODEL,
+
+            "semantic_support_verified": False
+        }

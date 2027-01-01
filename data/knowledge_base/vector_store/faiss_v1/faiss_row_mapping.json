@@ -1,0 +1,3457 @@
+{
+  "version": "faiss_mapping_v1",
+  "index_type": "IndexFlatIP",
+  "metric": "inner_product_on_normalized_vectors",
+  "total_vectors": 431,
+  "dimension": 384,
+  "rows": [
+    {
+      "row": 0,
+      "chunk_id": "CPA_2019_S001",
+      "chunk_type": "legal_section",
+      "source_document": "The Consumer Protection Act, 2019",
+      "parent_chunk_id": null,
+      "text_sha256": "156f7120a6f0305ccf67b0b89bbc0afa5f93b498251305d4701f590deaf687a4"
+    },
+    {
+      "row": 1,
+      "chunk_id": "CPA_2019_S002_D001_C01",
+      "chunk_type": "legal_definition",
+      "source_document": "The Consumer Protection Act, 2019",
+      "parent_chunk_id": null,
+      "text_sha256": "22940e9899d2dc8fd41ab67e2874cdad3c48b837c894da7281d95d99f5b004ba"
+    },
+    {
+      "row": 2,
+      "chunk_id": "CPA_2019_S002_D002_C01",
+      "chunk_type": "legal_definition",
+      "source_document": "The Consumer Protection Act, 2019",
+      "parent_chunk_id": null,
+      "text_sha256": "81bc3be3ebfcb8bd81ec6f2334d78df1bf430c15beb4827bec3e65e6afdd8685"
+    },
+    {
+      "row": 3,
+      "chunk_id": "CPA_2019_S002_D003_C01",
+      "chunk_type": "legal_definition",
+      "source_document": "The Consumer Protection Act, 2019",
+      "parent_chunk_id": null,
+      "text_sha256": "c6d4b2e9d9fef15b75d13b0279cc8005d16239b71a6ed8055b3e76209028a979"
+    },
+    {
+      "row": 4,
+      "chunk_id": "CPA_2019_S002_D004_C01",
+      "chunk_type": "legal_definition",
+      "source_document": "The Consumer Protection Act, 2019",
+      "parent_chunk_id": null,
+      "text_sha256": "2ba88da553a31a80217bb86532ad7b44636e9d2659d3097018cb920539232fdb"
+    },
+    {
+      "row": 5,
+      "chunk_id": "CPA_2019_S002_D005_C01",
+      "chunk_type": "legal_definition",
+      "source_document": "The Consumer Protection Act, 2019",
+      "parent_chunk_id": null,
+      "text_sha256": "2097d76b995a7d2488845bbd0637e7fa2a8a4cbc97cdd467acc09433a79098f8"
+    },
+    {
+      "row": 6,
+      "chunk_id": "CPA_2019_S002_D006_C01",
+      "chunk_type": "legal_definition",
+      "source_document": "The Consumer Protection Act, 2019",
+      "parent_chunk_id": null,
+      "text_sha256": "4ec669bf2034969fa382db722ba3414732900f355630f1398c18328534749086"
+    },
+    {
+      "row": 7,
+      "chunk_id": "CPA_2019_S002_D006_C02",
+      "chunk_type": "legal_definition",
+      "source_document": "The Consumer Protection Act, 2019",
+      "parent_chunk_id": null,
+      "text_sha256": "8d552b13f20bbc83734b9dfe208cfd70971f629377c1e704694f0090625662de"
+    },
+    {
+      "row": 8,
+      "chunk_id": "CPA_2019_S002_D006_C03",
+      "chunk_type": "legal_definition",
+      "source_document": "The Consumer Protection Act, 2019",
+      "parent_chunk_id": null,
+      "text_sha256": "5c931dbf600ebf28359a0a45da7524e3e17278e5b1d12f4055ddc5d28fbd7dda"
+    },
+    {
+      "row": 9,
+      "chunk_id": "CPA_2019_S002_D007_C01",
+      "chunk_type": "legal_definition",
+      "source_document": "The Consumer Protection Act, 2019",
+      "parent_chunk_id": null,
+      "text_sha256": "3794e98bd69faf89d23a830e9471bbbebe9e54c20fd542fc4be6e7e931dd26be"
+    },
+    {
+      "row": 10,
+      "chunk_id": "CPA_2019_S002_D007_C02",
+      "chunk_type": "legal_definition",
+      "source_document": "The Consumer Protection Act, 2019",
+      "parent_chunk_id": null,
+      "text_sha256": "0ab2ac5e99a10c8d93a4463aefa96f35f05563fa8444edf88f2159a4ebee8ffa"
+    },
+    {
+      "row": 11,
+      "chunk_id": "CPA_2019_S002_D008_C01",
+      "chunk_type": "legal_definition",
+      "source_document": "The Consumer Protection Act, 2019",
+      "parent_chunk_id": null,
+      "text_sha256": "ef779be7cfcc8f7d3786ee8176c7b4699b6c916885a1b84306f6a787f4c252ed"
+    },
+    {
+      "row": 12,
+      "chunk_id": "CPA_2019_S002_D009_C01",
+      "chunk_type": "legal_definition",
+      "source_document": "The Consumer Protection Act, 2019",
+      "parent_chunk_id": null,
+      "text_sha256": "fee4979efdda35220c1b0be17acd0e0dfd9f15c94653564d6bb0499981e3a977"
+    },
+    {
+      "row": 13,
+      "chunk_id": "CPA_2019_S002_D010_C01",
+      "chunk_type": "legal_definition",
+      "source_document": "The Consumer Protection Act, 2019",
+      "parent_chunk_id": null,
+      "text_sha256": "12f4fd6f72b2a4dd077534b9371d936235604b16585e2ad2b25136690fb4abf6"
+    },
+    {
+      "row": 14,
+      "chunk_id": "CPA_2019_S002_D011_C01",
+      "chunk_type": "legal_definition",
+      "source_document": "The Consumer Protection Act, 2019",
+      "parent_chunk_id": null,
+      "text_sha256": "47737d0529af8f1ef068aa74df4f1daaaf95e38dc069034449c057472363abd7"
+    },
+    {
+      "row": 15,
+      "chunk_id": "CPA_2019_S002_D012_C01",
+      "chunk_type": "legal_definition",
+      "source_document": "The Consumer Protection Act, 2019",
+      "parent_chunk_id": null,
+      "text_sha256": "ff249f1cb21a423dabf99192aab3caf92b58e7a788fe17ee37e788b0d92e6d15"
+    },
+    {
+      "row": 16,
+      "chunk_id": "CPA_2019_S002_D013_C01",
+      "chunk_type": "legal_definition",
+      "source_document": "The Consumer Protection Act, 2019",
+      "parent_chunk_id": null,
+      "text_sha256": "ecf245444ccd93e22d87e38f583591dd1b745393cc635c6307b30abbdac2e327"
+    },
+    {
+      "row": 17,
+      "chunk_id": "CPA_2019_S002_D014_C01",
+      "chunk_type": "legal_definition",
+      "source_document": "The Consumer Protection Act, 2019",
+      "parent_chunk_id": null,
+      "text_sha256": "78f03469073e0b08c4d7679492a5b96d8006539c157031dc3b307963c8830fc3"
+    },
+    {
+      "row": 18,
+      "chunk_id": "CPA_2019_S002_D015_C01",
+      "chunk_type": "legal_definition",
+      "source_document": "The Consumer Protection Act, 2019",
+      "parent_chunk_id": null,
+      "text_sha256": "6b469d30f9b6a5b217a053070ccbfdfb14bfa60e7b9c7e430a5e226e4f9a645c"
+    },
+    {
+      "row": 19,
+      "chunk_id": "CPA_2019_S002_D016_C01",
+      "chunk_type": "legal_definition",
+      "source_document": "The Consumer Protection Act, 2019",
+      "parent_chunk_id": null,
+      "text_sha256": "d9d469d3caac92d9518f8715d931169c1e3786668896745e3df6b077e8f64310"
+    },
+    {
+      "row": 20,
+      "chunk_id": "CPA_2019_S002_D017_C01",
+      "chunk_type": "legal_definition",
+      "source_document": "The Consumer Protection Act, 2019",
+      "parent_chunk_id": null,
+      "text_sha256": "4f5dabf53c4494300c835d30782c905066b7c44c22a22249d749a045db0e77ca"
+    },
+    {
+      "row": 21,
+      "chunk_id": "CPA_2019_S002_D018_C01",
+      "chunk_type": "legal_definition",
+      "source_document": "The Consumer Protection Act, 2019",
+      "parent_chunk_id": null,
+      "text_sha256": "3ed332bbda6e93464c261ba0e7c3bc9a5adbaf7a5da522273bfd18bf027068fc"
+    },
+    {
+      "row": 22,
+      "chunk_id": "CPA_2019_S002_D019_C01",
+      "chunk_type": "legal_definition",
+      "source_document": "The Consumer Protection Act, 2019",
+      "parent_chunk_id": null,
+      "text_sha256": "f84f2d3ec18f757c8ac1db30c5bc4d804cd8a831dbff48bb2db3aa303fd70de8"
+    },
+    {
+      "row": 23,
+      "chunk_id": "CPA_2019_S002_D020_C01",
+      "chunk_type": "legal_definition",
+      "source_document": "The Consumer Protection Act, 2019",
+      "parent_chunk_id": null,
+      "text_sha256": "d3098372736898534f43bdecaa56c4fc5df2514e341f8e530ae8d304db90f7f7"
+    },
+    {
+      "row": 24,
+      "chunk_id": "CPA_2019_S002_D021_C01",
+      "chunk_type": "legal_definition",
+      "source_document": "The Consumer Protection Act, 2019",
+      "parent_chunk_id": null,
+      "text_sha256": "9fc883d42f9cd79abff840d5a044e8e5eb7bdf8dbd17d58145eab894f00cc9d6"
+    },
+    {
+      "row": 25,
+      "chunk_id": "CPA_2019_S002_D022_C01",
+      "chunk_type": "legal_definition",
+      "source_document": "The Consumer Protection Act, 2019",
+      "parent_chunk_id": null,
+      "text_sha256": "ad57d868578d55c7bdb6ab15be1ba0aa1f1a50949ccbee53b16ed036a6ebbbe8"
+    },
+    {
+      "row": 26,
+      "chunk_id": "CPA_2019_S002_D023_C01",
+      "chunk_type": "legal_definition",
+      "source_document": "The Consumer Protection Act, 2019",
+      "parent_chunk_id": null,
+      "text_sha256": "45f542e8b1558f1163274518f0ff7eee792abd8466648676aa2da216e2f7b514"
+    },
+    {
+      "row": 27,
+      "chunk_id": "CPA_2019_S002_D024_C01",
+      "chunk_type": "legal_definition",
+      "source_document": "The Consumer Protection Act, 2019",
+      "parent_chunk_id": null,
+      "text_sha256": "298022bc721cd96b3f2592796b0c3c92eb6f0735deeb954d17410baf8b5c72db"
+    },
+    {
+      "row": 28,
+      "chunk_id": "CPA_2019_S002_D025_C01",
+      "chunk_type": "legal_definition",
+      "source_document": "The Consumer Protection Act, 2019",
+      "parent_chunk_id": null,
+      "text_sha256": "1facdecddb980dfee77f985c1291cd1e964727319c05f276a3dd9b5a13a8901e"
+    },
+    {
+      "row": 29,
+      "chunk_id": "CPA_2019_S002_D026_C01",
+      "chunk_type": "legal_definition",
+      "source_document": "The Consumer Protection Act, 2019",
+      "parent_chunk_id": null,
+      "text_sha256": "855532a1164b53226c91e5db190fffa3ec95455ec82775f568367f0f1a11b5d9"
+    },
+    {
+      "row": 30,
+      "chunk_id": "CPA_2019_S002_D027_C01",
+      "chunk_type": "legal_definition",
+      "source_document": "The Consumer Protection Act, 2019",
+      "parent_chunk_id": null,
+      "text_sha256": "8c70c0b18637e12728aff2e92073d0053b2a508f53a75dd7b2a4394019c05e3f"
+    },
+    {
+      "row": 31,
+      "chunk_id": "CPA_2019_S002_D028_C01",
+      "chunk_type": "legal_definition",
+      "source_document": "The Consumer Protection Act, 2019",
+      "parent_chunk_id": null,
+      "text_sha256": "b8dfa587b7d362b4eec4cef5dc119db140559c5807b44aff6e982bb9b49f1143"
+    },
+    {
+      "row": 32,
+      "chunk_id": "CPA_2019_S002_D029_C01",
+      "chunk_type": "legal_definition",
+      "source_document": "The Consumer Protection Act, 2019",
+      "parent_chunk_id": null,
+      "text_sha256": "a0f74a6cec8157ea633150433a56f863151df3cafa7cb484ae341654ba804c38"
+    },
+    {
+      "row": 33,
+      "chunk_id": "CPA_2019_S002_D030_C01",
+      "chunk_type": "legal_definition",
+      "source_document": "The Consumer Protection Act, 2019",
+      "parent_chunk_id": null,
+      "text_sha256": "36aaa49dea72cd921cc8bae393e04c85aa938f26c492344c1b74491bdfe656e0"
+    },
+    {
+      "row": 34,
+      "chunk_id": "CPA_2019_S002_D031_C01",
+      "chunk_type": "legal_definition",
+      "source_document": "The Consumer Protection Act, 2019",
+      "parent_chunk_id": null,
+      "text_sha256": "d51be386c0319780e465f7c356adfd8ead3217ca1446cb1f2a154535e658a101"
+    },
+    {
+      "row": 35,
+      "chunk_id": "CPA_2019_S002_D032_C01",
+      "chunk_type": "legal_definition",
+      "source_document": "The Consumer Protection Act, 2019",
+      "parent_chunk_id": null,
+      "text_sha256": "3200336c9e31626b509bdc869062b3926d550292eecbb3b92478b75a3dd69033"
+    },
+    {
+      "row": 36,
+      "chunk_id": "CPA_2019_S002_D033_C01",
+      "chunk_type": "legal_definition",
+      "source_document": "The Consumer Protection Act, 2019",
+      "parent_chunk_id": null,
+      "text_sha256": "f231befb5cf7b20dc633ca02653b1717343c08b297fc6ac1d496de7819f3fe2b"
+    },
+    {
+      "row": 37,
+      "chunk_id": "CPA_2019_S002_D034_C01",
+      "chunk_type": "legal_definition",
+      "source_document": "The Consumer Protection Act, 2019",
+      "parent_chunk_id": null,
+      "text_sha256": "df8b806498a898718d29fab97e761ddc430f1ac0054e76504b6617d00577a65c"
+    },
+    {
+      "row": 38,
+      "chunk_id": "CPA_2019_S002_D035_C01",
+      "chunk_type": "legal_definition",
+      "source_document": "The Consumer Protection Act, 2019",
+      "parent_chunk_id": null,
+      "text_sha256": "8327d82d8e74d930e37aa9e633ae5bddd3bf1e53fb1010b853fc95ea4d972a72"
+    },
+    {
+      "row": 39,
+      "chunk_id": "CPA_2019_S002_D036_C01",
+      "chunk_type": "legal_definition",
+      "source_document": "The Consumer Protection Act, 2019",
+      "parent_chunk_id": null,
+      "text_sha256": "cce8d28295d5fe989fb3f8210928786fcb238ee9e00877b904adbb16492a35b1"
+    },
+    {
+      "row": 40,
+      "chunk_id": "CPA_2019_S002_D037_C01",
+      "chunk_type": "legal_definition",
+      "source_document": "The Consumer Protection Act, 2019",
+      "parent_chunk_id": null,
+      "text_sha256": "f05f581b624defe99caed9292a0f36805e2bb6ce61873e9438b97bf35e48daad"
+    },
+    {
+      "row": 41,
+      "chunk_id": "CPA_2019_S002_D037_C02",
+      "chunk_type": "legal_definition",
+      "source_document": "The Consumer Protection Act, 2019",
+      "parent_chunk_id": null,
+      "text_sha256": "10b41aa4026e38dda4e32165cab37df00e55bff7c1ad39312071d0c8f01986d3"
+    },
+    {
+      "row": 42,
+      "chunk_id": "CPA_2019_S002_D038_C01",
+      "chunk_type": "legal_definition",
+      "source_document": "The Consumer Protection Act, 2019",
+      "parent_chunk_id": null,
+      "text_sha256": "e245b1070900d4dddbc6b6b29b86b09ebefd9bb9cc71a4bd4a8d7d3ebeb19b66"
+    },
+    {
+      "row": 43,
+      "chunk_id": "CPA_2019_S002_D039_C01",
+      "chunk_type": "legal_definition",
+      "source_document": "The Consumer Protection Act, 2019",
+      "parent_chunk_id": null,
+      "text_sha256": "f6f4c6e389e128a699fd65dc8bb2b7bbfc4031ae3e37fa414d7e1c54d87262aa"
+    },
+    {
+      "row": 44,
+      "chunk_id": "CPA_2019_S002_D040_C01",
+      "chunk_type": "legal_definition",
+      "source_document": "The Consumer Protection Act, 2019",
+      "parent_chunk_id": null,
+      "text_sha256": "46c82f2fde765e901eae07a0796332877e9d4460902cffa7e07d08bc287835e5"
+    },
+    {
+      "row": 45,
+      "chunk_id": "CPA_2019_S002_D041_C01",
+      "chunk_type": "legal_definition",
+      "source_document": "The Consumer Protection Act, 2019",
+      "parent_chunk_id": null,
+      "text_sha256": "f2a4a7ff46ab7a902660b58c565e55f1ea3cade04e44307e4cae32a66a2ae749"
+    },
+    {
+      "row": 46,
+      "chunk_id": "CPA_2019_S002_D042_C01",
+      "chunk_type": "legal_definition",
+      "source_document": "The Consumer Protection Act, 2019",
+      "parent_chunk_id": null,
+      "text_sha256": "ad729fbd0d351c6a43b902bb8fc1424c038e5bf85c06df2106a5414013f69752"
+    },
+    {
+      "row": 47,
+      "chunk_id": "CPA_2019_S002_D043_C01",
+      "chunk_type": "legal_definition",
+      "source_document": "The Consumer Protection Act, 2019",
+      "parent_chunk_id": null,
+      "text_sha256": "14aeee168e0493674dc06aa480c60ab902f2b2937b67c3f6c15eee5f9f78324b"
+    },
+    {
+      "row": 48,
+      "chunk_id": "CPA_2019_S002_D044_C01",
+      "chunk_type": "legal_definition",
+      "source_document": "The Consumer Protection Act, 2019",
+      "parent_chunk_id": null,
+      "text_sha256": "0ef8d22c71d3cdf5d424094dd15c0897342377ee31de4a1de1486c28a40e983c"
+    },
+    {
+      "row": 49,
+      "chunk_id": "CPA_2019_S002_D045_C01",
+      "chunk_type": "legal_definition",
+      "source_document": "The Consumer Protection Act, 2019",
+      "parent_chunk_id": null,
+      "text_sha256": "8788b22a3d2d5e70743c3a4d5473c6e7644547ac74ffbcf618dcd4036d895c54"
+    },
+    {
+      "row": 50,
+      "chunk_id": "CPA_2019_S002_D046_C01",
+      "chunk_type": "legal_definition",
+      "source_document": "The Consumer Protection Act, 2019",
+      "parent_chunk_id": null,
+      "text_sha256": "9f955a30eaf7a88545a0c464a5937416c6cf9683644ae481631ed505949d9bc2"
+    },
+    {
+      "row": 51,
+      "chunk_id": "CPA_2019_S002_D047_C01",
+      "chunk_type": "legal_definition",
+      "source_document": "The Consumer Protection Act, 2019",
+      "parent_chunk_id": null,
+      "text_sha256": "dc6a5fc211835bf0a0c14dc4b0da2040ab40deb7bd3e80983730934cf5b92d52"
+    },
+    {
+      "row": 52,
+      "chunk_id": "CPA_2019_S002_D047_C02",
+      "chunk_type": "legal_definition",
+      "source_document": "The Consumer Protection Act, 2019",
+      "parent_chunk_id": null,
+      "text_sha256": "2328ab1f028a47f0f3e9dd36aeafa57ec8b67aef4fa5540de959f6be0ff2945f"
+    },
+    {
+      "row": 53,
+      "chunk_id": "CPA_2019_S002_D047_C03",
+      "chunk_type": "legal_definition",
+      "source_document": "The Consumer Protection Act, 2019",
+      "parent_chunk_id": null,
+      "text_sha256": "a4a8fe3a0f767b5df0a834661cfa008a185bfa50527b114fc2f24c1dab73fe65"
+    },
+    {
+      "row": 54,
+      "chunk_id": "CPA_2019_S002_D047_C04__V2EMB01",
+      "chunk_type": "legal_definition",
+      "source_document": "The Consumer Protection Act, 2019",
+      "parent_chunk_id": "CPA_2019_S002_D047_C04",
+      "text_sha256": "69b4a5427ead425ff925f632e87c9821eb9b677757ae1755b5ca744a37094459"
+    },
+    {
+      "row": 55,
+      "chunk_id": "CPA_2019_S002_D047_C04__V2EMB02",
+      "chunk_type": "legal_definition",
+      "source_document": "The Consumer Protection Act, 2019",
+      "parent_chunk_id": "CPA_2019_S002_D047_C04",
+      "text_sha256": "f56fb865d6ae88d00c95bfe87a2b55a52257dab0d99c3ce1b99b12dd7c9b0729"
+    },
+    {
+      "row": 56,
+      "chunk_id": "CPA_2019_S002_D047_C05",
+      "chunk_type": "legal_definition",
+      "source_document": "The Consumer Protection Act, 2019",
+      "parent_chunk_id": null,
+      "text_sha256": "8235c0957de7b6127ea3c58eadc4f96f6cb2d36467d9af953da50b2041ae6363"
+    },
+    {
+      "row": 57,
+      "chunk_id": "CPA_2019_S002_D047_C06",
+      "chunk_type": "legal_definition",
+      "source_document": "The Consumer Protection Act, 2019",
+      "parent_chunk_id": null,
+      "text_sha256": "ac79ea95245ef91a4a36782e6eb0e016bb9ac22adcd7cdcdf3f2e2c8ea602698"
+    },
+    {
+      "row": 58,
+      "chunk_id": "CPA_2019_S002_D047_C07",
+      "chunk_type": "legal_definition",
+      "source_document": "The Consumer Protection Act, 2019",
+      "parent_chunk_id": null,
+      "text_sha256": "598157adfc47a3ceddd78411b01a622873dfd368c4f8fec38dfae3841fa05b58"
+    },
+    {
+      "row": 59,
+      "chunk_id": "CPA_2019_S002_D047_C08",
+      "chunk_type": "legal_definition",
+      "source_document": "The Consumer Protection Act, 2019",
+      "parent_chunk_id": null,
+      "text_sha256": "d4830923c52b1b7fc99f98a17af4fc8f7c41bd6d7e3c9b4558de9c1060b3a949"
+    },
+    {
+      "row": 60,
+      "chunk_id": "CPA_2019_S002_D047_C09",
+      "chunk_type": "legal_definition",
+      "source_document": "The Consumer Protection Act, 2019",
+      "parent_chunk_id": null,
+      "text_sha256": "5ba8788a3f9506924c67956369066a56722f46da51fb09fa1aa9d4cd433b52cc"
+    },
+    {
+      "row": 61,
+      "chunk_id": "CPA_2019_S003",
+      "chunk_type": "legal_section",
+      "source_document": "The Consumer Protection Act, 2019",
+      "parent_chunk_id": null,
+      "text_sha256": "78ec8fc5cfff246677a4577d1441625f19f363cc8fb213525a3f5819091afe96"
+    },
+    {
+      "row": 62,
+      "chunk_id": "CPA_2019_S004",
+      "chunk_type": "legal_section",
+      "source_document": "The Consumer Protection Act, 2019",
+      "parent_chunk_id": null,
+      "text_sha256": "f6f0823249632a0b05bed68764d57d368d28546b605434678ad861e4e1e2cb17"
+    },
+    {
+      "row": 63,
+      "chunk_id": "CPA_2019_S005",
+      "chunk_type": "legal_section",
+      "source_document": "The Consumer Protection Act, 2019",
+      "parent_chunk_id": null,
+      "text_sha256": "7be826142276cccb8d123c0dad7025079c2839758712847f9a7f584e55e7c9e5"
+    },
+    {
+      "row": 64,
+      "chunk_id": "CPA_2019_S006",
+      "chunk_type": "legal_section",
+      "source_document": "The Consumer Protection Act, 2019",
+      "parent_chunk_id": null,
+      "text_sha256": "b22bc006430fb61d0f23924f5abefff50b20f96bb3e65e952a4984086f138610"
+    },
+    {
+      "row": 65,
+      "chunk_id": "CPA_2019_S007",
+      "chunk_type": "legal_section",
+      "source_document": "The Consumer Protection Act, 2019",
+      "parent_chunk_id": null,
+      "text_sha256": "961a40d952b58ac77cb2748a5418f4bda602ab95c1a52e829fbef674b3a7b22b"
+    },
+    {
+      "row": 66,
+      "chunk_id": "CPA_2019_S008",
+      "chunk_type": "legal_section",
+      "source_document": "The Consumer Protection Act, 2019",
+      "parent_chunk_id": null,
+      "text_sha256": "eff25120a9b4faa1ab9f0eea1440347972ca9464b815fa1a93cb6175649f3727"
+    },
+    {
+      "row": 67,
+      "chunk_id": "CPA_2019_S009",
+      "chunk_type": "legal_section",
+      "source_document": "The Consumer Protection Act, 2019",
+      "parent_chunk_id": null,
+      "text_sha256": "6c77627e003a3870d5420a1901a764618c7d55dc5581d60e508a149c4b089f7c"
+    },
+    {
+      "row": 68,
+      "chunk_id": "CPA_2019_S010",
+      "chunk_type": "legal_section",
+      "source_document": "The Consumer Protection Act, 2019",
+      "parent_chunk_id": null,
+      "text_sha256": "eb9e36cec34944ddefbf8850b20d8c2156a2f23e291452be6390261cc1715079"
+    },
+    {
+      "row": 69,
+      "chunk_id": "CPA_2019_S011",
+      "chunk_type": "legal_section",
+      "source_document": "The Consumer Protection Act, 2019",
+      "parent_chunk_id": null,
+      "text_sha256": "a86c1d89c870ca65fb747d236cf19b3a899bbc78bce02f770918305f63d77d2d"
+    },
+    {
+      "row": 70,
+      "chunk_id": "CPA_2019_S012",
+      "chunk_type": "legal_section",
+      "source_document": "The Consumer Protection Act, 2019",
+      "parent_chunk_id": null,
+      "text_sha256": "2648873d98942a78b91b047fbf9b7bf463e875eeeadfaf56ebcaf3cbccb2fa17"
+    },
+    {
+      "row": 71,
+      "chunk_id": "CPA_2019_S013",
+      "chunk_type": "legal_section",
+      "source_document": "The Consumer Protection Act, 2019",
+      "parent_chunk_id": null,
+      "text_sha256": "5be1b788b197ef9470b2c636b42e4d349efd3e48c37e8818948a2d272da533b9"
+    },
+    {
+      "row": 72,
+      "chunk_id": "CPA_2019_S014",
+      "chunk_type": "legal_section",
+      "source_document": "The Consumer Protection Act, 2019",
+      "parent_chunk_id": null,
+      "text_sha256": "307845e7e15160ad7e766a19373dea4d764ffb98dd1a0746481dcdc9643869b5"
+    },
+    {
+      "row": 73,
+      "chunk_id": "CPA_2019_S015__V2EMB01",
+      "chunk_type": "legal_section",
+      "source_document": "The Consumer Protection Act, 2019",
+      "parent_chunk_id": "CPA_2019_S015",
+      "text_sha256": "321bc945b0360c60f2614ff0741febbb80b3fc09b55aa4f52122305b791bf3e1"
+    },
+    {
+      "row": 74,
+      "chunk_id": "CPA_2019_S015__V2EMB02",
+      "chunk_type": "legal_section",
+      "source_document": "The Consumer Protection Act, 2019",
+      "parent_chunk_id": "CPA_2019_S015",
+      "text_sha256": "0c4b62f453a49698d39e2f2d55d4186c6cde124d688ae140d969fa609d0643c2"
+    },
+    {
+      "row": 75,
+      "chunk_id": "CPA_2019_S016",
+      "chunk_type": "legal_section",
+      "source_document": "The Consumer Protection Act, 2019",
+      "parent_chunk_id": null,
+      "text_sha256": "fb691ef91ba2b8fd3d318244cfaa6fa43536415f0921aceed74b90fcf95c64e5"
+    },
+    {
+      "row": 76,
+      "chunk_id": "CPA_2019_S017",
+      "chunk_type": "legal_section",
+      "source_document": "The Consumer Protection Act, 2019",
+      "parent_chunk_id": null,
+      "text_sha256": "7346910a9860cb2003a625ec0ce834c1208081a145c7702cc508716410ed16cd"
+    },
+    {
+      "row": 77,
+      "chunk_id": "CPA_2019_S018__V2EMB01",
+      "chunk_type": "legal_section",
+      "source_document": "The Consumer Protection Act, 2019",
+      "parent_chunk_id": "CPA_2019_S018",
+      "text_sha256": "d5c28429bea7f5b4a51af7acdeac58ee6594a7f3afec01e95912e310472b5e2f"
+    },
+    {
+      "row": 78,
+      "chunk_id": "CPA_2019_S018__V2EMB02",
+      "chunk_type": "legal_section",
+      "source_document": "The Consumer Protection Act, 2019",
+      "parent_chunk_id": "CPA_2019_S018",
+      "text_sha256": "67bee61658afd7bbcd3561997e98c675302fc6bc2446fa69f25fd9008daccaf0"
+    },
+    {
+      "row": 79,
+      "chunk_id": "CPA_2019_S018__V2EMB03",
+      "chunk_type": "legal_section",
+      "source_document": "The Consumer Protection Act, 2019",
+      "parent_chunk_id": "CPA_2019_S018",
+      "text_sha256": "5e723883e62eea3aafc721855edd033c0f6e102b2b9569b90eafc0a91b9c43e3"
+    },
+    {
+      "row": 80,
+      "chunk_id": "CPA_2019_S019__V2EMB01",
+      "chunk_type": "legal_section",
+      "source_document": "The Consumer Protection Act, 2019",
+      "parent_chunk_id": "CPA_2019_S019",
+      "text_sha256": "f7df768a9332e6dc623a0eed7233a12748873d5eee5add49f8a5018adb182d58"
+    },
+    {
+      "row": 81,
+      "chunk_id": "CPA_2019_S019__V2EMB02",
+      "chunk_type": "legal_section",
+      "source_document": "The Consumer Protection Act, 2019",
+      "parent_chunk_id": "CPA_2019_S019",
+      "text_sha256": "26c3f9d24a3a097401b19eebbce4733dc7940b306afcbb2a8887286f8022cbcc"
+    },
+    {
+      "row": 82,
+      "chunk_id": "CPA_2019_S020",
+      "chunk_type": "legal_section",
+      "source_document": "The Consumer Protection Act, 2019",
+      "parent_chunk_id": null,
+      "text_sha256": "b260b3f9c82c16182fe664660206e57143f5450698b6bab0f9596028f7228319"
+    },
+    {
+      "row": 83,
+      "chunk_id": "CPA_2019_S021__EMB01",
+      "chunk_type": "legal_section",
+      "source_document": "The Consumer Protection Act, 2019",
+      "parent_chunk_id": "CPA_2019_S021",
+      "text_sha256": "3c501f6594ab27f9cef703637a87c8896f59b1f463590ef6e3ea266cad231692"
+    },
+    {
+      "row": 84,
+      "chunk_id": "CPA_2019_S021__EMB02",
+      "chunk_type": "legal_section",
+      "source_document": "The Consumer Protection Act, 2019",
+      "parent_chunk_id": "CPA_2019_S021",
+      "text_sha256": "a2046fb4f4b5f3ce995fde4fc61b7c707540629ccb244de621f664be08c1f07b"
+    },
+    {
+      "row": 85,
+      "chunk_id": "CPA_2019_S021__EMB03",
+      "chunk_type": "legal_section",
+      "source_document": "The Consumer Protection Act, 2019",
+      "parent_chunk_id": "CPA_2019_S021",
+      "text_sha256": "0df39ede2274658f3912552c97e3580e771b040c692eaff3e627296f5d771fcb"
+    },
+    {
+      "row": 86,
+      "chunk_id": "CPA_2019_S021__EMB04",
+      "chunk_type": "legal_section",
+      "source_document": "The Consumer Protection Act, 2019",
+      "parent_chunk_id": "CPA_2019_S021",
+      "text_sha256": "921d21c81c047406d0a87e2bb215c545e83420a46366c9a7c3598d4d2f9a9159"
+    },
+    {
+      "row": 87,
+      "chunk_id": "CPA_2019_S021__EMB05",
+      "chunk_type": "legal_section",
+      "source_document": "The Consumer Protection Act, 2019",
+      "parent_chunk_id": "CPA_2019_S021",
+      "text_sha256": "a1e0585fec8e1e9b493470b42d9125b8ca39724a3f3a4cd39f7295a1242ee789"
+    },
+    {
+      "row": 88,
+      "chunk_id": "CPA_2019_S021__EMB06",
+      "chunk_type": "legal_section",
+      "source_document": "The Consumer Protection Act, 2019",
+      "parent_chunk_id": "CPA_2019_S021",
+      "text_sha256": "b05326d3bfac6f89235cf5158e8a2c370ca76faa8312f8efa1c48969963724d0"
+    },
+    {
+      "row": 89,
+      "chunk_id": "CPA_2019_S021__EMB07",
+      "chunk_type": "legal_section",
+      "source_document": "The Consumer Protection Act, 2019",
+      "parent_chunk_id": "CPA_2019_S021",
+      "text_sha256": "f85b303a0710483b93db33dd38e9faa5cff0a7d9e816eaf38c3b2e85dd85835d"
+    },
+    {
+      "row": 90,
+      "chunk_id": "CPA_2019_S021__EMB08",
+      "chunk_type": "legal_section",
+      "source_document": "The Consumer Protection Act, 2019",
+      "parent_chunk_id": "CPA_2019_S021",
+      "text_sha256": "9f6778800b5297278155f96e3a2e80c18cb7b0a90624a68cd2bee1a8611df33b"
+    },
+    {
+      "row": 91,
+      "chunk_id": "CPA_2019_S022__V2EMB01",
+      "chunk_type": "legal_section",
+      "source_document": "The Consumer Protection Act, 2019",
+      "parent_chunk_id": "CPA_2019_S022",
+      "text_sha256": "1ffbe5c276c14f18feecadce3fbdf82a15c62fb021babe4b0344396274a9ab8f"
+    },
+    {
+      "row": 92,
+      "chunk_id": "CPA_2019_S022__V2EMB02",
+      "chunk_type": "legal_section",
+      "source_document": "The Consumer Protection Act, 2019",
+      "parent_chunk_id": "CPA_2019_S022",
+      "text_sha256": "a51b679f2e935c9c2a68d65487a0348404edbe7a0d11c7c18bf0af13a07df642"
+    },
+    {
+      "row": 93,
+      "chunk_id": "CPA_2019_S023",
+      "chunk_type": "legal_section",
+      "source_document": "The Consumer Protection Act, 2019",
+      "parent_chunk_id": null,
+      "text_sha256": "fb8c6c43a29d5b85fc056f383d9521a4951b79b26170b5218a27af7f9df3a99c"
+    },
+    {
+      "row": 94,
+      "chunk_id": "CPA_2019_S024",
+      "chunk_type": "legal_section",
+      "source_document": "The Consumer Protection Act, 2019",
+      "parent_chunk_id": null,
+      "text_sha256": "cf9212e474a01cbe0ada3e8e2aca28f299db1e65153a8178a4f2fb885e8e28a8"
+    },
+    {
+      "row": 95,
+      "chunk_id": "CPA_2019_S025",
+      "chunk_type": "legal_section",
+      "source_document": "The Consumer Protection Act, 2019",
+      "parent_chunk_id": null,
+      "text_sha256": "bdef35a97cf2eede6799f2e18fc5be0e2c6e84f01bf0482b28cd3482dabbac29"
+    },
+    {
+      "row": 96,
+      "chunk_id": "CPA_2019_S026__V2EMB01",
+      "chunk_type": "legal_section",
+      "source_document": "The Consumer Protection Act, 2019",
+      "parent_chunk_id": "CPA_2019_S026",
+      "text_sha256": "d2f0f755d59bc65fc456d0f330b4e4376de28e6c56906c99344b9e6a78534039"
+    },
+    {
+      "row": 97,
+      "chunk_id": "CPA_2019_S026__V2EMB02",
+      "chunk_type": "legal_section",
+      "source_document": "The Consumer Protection Act, 2019",
+      "parent_chunk_id": "CPA_2019_S026",
+      "text_sha256": "8380c4e1fe012946e38ea0d3d6252ae1e17827b2552a35cc13b2f85c3ed74c58"
+    },
+    {
+      "row": 98,
+      "chunk_id": "CPA_2019_S027",
+      "chunk_type": "legal_section",
+      "source_document": "The Consumer Protection Act, 2019",
+      "parent_chunk_id": null,
+      "text_sha256": "8b4b4fb88362477039e7d726b4804336fefd47954641aa4b9a59bb9acad30238"
+    },
+    {
+      "row": 99,
+      "chunk_id": "CPA_2019_S028",
+      "chunk_type": "legal_section",
+      "source_document": "The Consumer Protection Act, 2019",
+      "parent_chunk_id": null,
+      "text_sha256": "767b84d48bbfab12b421b25b1ebe041501fffd358f32861e0cdf7c74abe59da7"
+    },
+    {
+      "row": 100,
+      "chunk_id": "CPA_2019_S029",
+      "chunk_type": "legal_section",
+      "source_document": "The Consumer Protection Act, 2019",
+      "parent_chunk_id": null,
+      "text_sha256": "06e327fe25da8bce6f72973480808cdb4a26dae9072dc562b661811d150f1b15"
+    },
+    {
+      "row": 101,
+      "chunk_id": "CPA_2019_S030",
+      "chunk_type": "legal_section",
+      "source_document": "The Consumer Protection Act, 2019",
+      "parent_chunk_id": null,
+      "text_sha256": "4bcf9dd38148f8ff1805f6e08b9a24631765b42bfb0fabc1aeae60e7c229b44a"
+    },
+    {
+      "row": 102,
+      "chunk_id": "CPA_2019_S031",
+      "chunk_type": "legal_section",
+      "source_document": "The Consumer Protection Act, 2019",
+      "parent_chunk_id": null,
+      "text_sha256": "d2aacefd458ee037d177f7e354bd37abeef0b65421821fb3070bbfcd5ca436d9"
+    },
+    {
+      "row": 103,
+      "chunk_id": "CPA_2019_S032",
+      "chunk_type": "legal_section",
+      "source_document": "The Consumer Protection Act, 2019",
+      "parent_chunk_id": null,
+      "text_sha256": "f42aa7bcc32f04415f9a9a5f0d1fd331269e07dfecabd75d8912301238411205"
+    },
+    {
+      "row": 104,
+      "chunk_id": "CPA_2019_S033",
+      "chunk_type": "legal_section",
+      "source_document": "The Consumer Protection Act, 2019",
+      "parent_chunk_id": null,
+      "text_sha256": "3af0d2a32473f5da818e1b883208bacaf1f859bcfdbf6d9317f17a592983ac38"
+    },
+    {
+      "row": 105,
+      "chunk_id": "CPA_2019_S034__V2EMB01",
+      "chunk_type": "legal_section",
+      "source_document": "The Consumer Protection Act, 2019",
+      "parent_chunk_id": "CPA_2019_S034",
+      "text_sha256": "9f032996cfa0351acf19b8a719d52a0e619267892d6a7493aaef593a88cd4a58"
+    },
+    {
+      "row": 106,
+      "chunk_id": "CPA_2019_S034__V2EMB02",
+      "chunk_type": "legal_section",
+      "source_document": "The Consumer Protection Act, 2019",
+      "parent_chunk_id": "CPA_2019_S034",
+      "text_sha256": "95f03a198b6d30465d6fa77f45ec4063e1e79d8bde745dcc5a7264b2cd6b3313"
+    },
+    {
+      "row": 107,
+      "chunk_id": "CPA_2019_S035__V2EMB01",
+      "chunk_type": "legal_section",
+      "source_document": "The Consumer Protection Act, 2019",
+      "parent_chunk_id": "CPA_2019_S035",
+      "text_sha256": "cf5b6b5d52b222613625c76e7223db6e0aad160d43e4333e7bd9c20f7e9c2716"
+    },
+    {
+      "row": 108,
+      "chunk_id": "CPA_2019_S035__V2EMB02",
+      "chunk_type": "legal_section",
+      "source_document": "The Consumer Protection Act, 2019",
+      "parent_chunk_id": "CPA_2019_S035",
+      "text_sha256": "b8b97a6e45b8bca15cf4340afd95be13249b7956c032bf8eff41e33581e77b84"
+    },
+    {
+      "row": 109,
+      "chunk_id": "CPA_2019_S036",
+      "chunk_type": "legal_section",
+      "source_document": "The Consumer Protection Act, 2019",
+      "parent_chunk_id": null,
+      "text_sha256": "ed1d2df76fad438bab0bc0441d25e9a150fee095f329b7b03751d209fddad74f"
+    },
+    {
+      "row": 110,
+      "chunk_id": "CPA_2019_S037",
+      "chunk_type": "legal_section",
+      "source_document": "The Consumer Protection Act, 2019",
+      "parent_chunk_id": null,
+      "text_sha256": "ff23e4d2b97a3d195413586d955d36fdb0335454f0597a6c6141b7c6f1f510ec"
+    },
+    {
+      "row": 111,
+      "chunk_id": "CPA_2019_S038_SUB01_C01",
+      "chunk_type": "legal_subsection",
+      "source_document": "The Consumer Protection Act, 2019",
+      "parent_chunk_id": null,
+      "text_sha256": "167c11833e88634b6462ce05bc2e06af7f0cfb8864f21653e87c2e119e748c5f"
+    },
+    {
+      "row": 112,
+      "chunk_id": "CPA_2019_S038_SUB02_C01",
+      "chunk_type": "legal_subsection",
+      "source_document": "The Consumer Protection Act, 2019",
+      "parent_chunk_id": null,
+      "text_sha256": "524f25815707a6db23d65075c802cb558511c35b13a6359766c290113d8852b0"
+    },
+    {
+      "row": 113,
+      "chunk_id": "CPA_2019_S038_SUB02_C02",
+      "chunk_type": "legal_subsection",
+      "source_document": "The Consumer Protection Act, 2019",
+      "parent_chunk_id": null,
+      "text_sha256": "65cb5f80d75318a568d9e54a2856c06bd146f419190547fc3423fbe0985be3e2"
+    },
+    {
+      "row": 114,
+      "chunk_id": "CPA_2019_S038_SUB02_C03",
+      "chunk_type": "legal_subsection",
+      "source_document": "The Consumer Protection Act, 2019",
+      "parent_chunk_id": null,
+      "text_sha256": "18368f69928f2157dab67cb2d52c2ca492dbd91c5c91dae6df141e1456ad0123"
+    },
+    {
+      "row": 115,
+      "chunk_id": "CPA_2019_S038_SUB03_C01",
+      "chunk_type": "legal_subsection",
+      "source_document": "The Consumer Protection Act, 2019",
+      "parent_chunk_id": null,
+      "text_sha256": "8c41051a01b78cd9e5eb69974bd45671e552c845c9673e66c9792d4cf076ab31"
+    },
+    {
+      "row": 116,
+      "chunk_id": "CPA_2019_S038_SUB03_C02",
+      "chunk_type": "legal_subsection",
+      "source_document": "The Consumer Protection Act, 2019",
+      "parent_chunk_id": null,
+      "text_sha256": "2fafeecad5d315fb1f7911a6d983126c3814608d1ba8a55029150c09d13bc1c4"
+    },
+    {
+      "row": 117,
+      "chunk_id": "CPA_2019_S038_SUB04_C01",
+      "chunk_type": "legal_subsection",
+      "source_document": "The Consumer Protection Act, 2019",
+      "parent_chunk_id": null,
+      "text_sha256": "690ee443f7284925ad2c128043677d208069273aac9ae0ccb27f4cdd1c36ae60"
+    },
+    {
+      "row": 118,
+      "chunk_id": "CPA_2019_S038_SUB05_C01",
+      "chunk_type": "legal_subsection",
+      "source_document": "The Consumer Protection Act, 2019",
+      "parent_chunk_id": null,
+      "text_sha256": "e5eeb92e8934a4d9eace63c01f4e42b30128a04e319085b4c9f37d41e7949a37"
+    },
+    {
+      "row": 119,
+      "chunk_id": "CPA_2019_S038_SUB06_C01",
+      "chunk_type": "legal_subsection",
+      "source_document": "The Consumer Protection Act, 2019",
+      "parent_chunk_id": null,
+      "text_sha256": "a10ee256989bae3dc754a8341ee85c9fc0a522e83de79676d00ab8b0b010a81f"
+    },
+    {
+      "row": 120,
+      "chunk_id": "CPA_2019_S038_SUB07_C01",
+      "chunk_type": "legal_subsection",
+      "source_document": "The Consumer Protection Act, 2019",
+      "parent_chunk_id": null,
+      "text_sha256": "a87f2cd14cdc09f2d03a9bff25939eb6f39890e124eaf93ab2a9053f1a11d029"
+    },
+    {
+      "row": 121,
+      "chunk_id": "CPA_2019_S038_SUB08_C01",
+      "chunk_type": "legal_subsection",
+      "source_document": "The Consumer Protection Act, 2019",
+      "parent_chunk_id": null,
+      "text_sha256": "15933050b403f8679a6b19839e7e21c593eac2ed907b749395f257148f0928c3"
+    },
+    {
+      "row": 122,
+      "chunk_id": "CPA_2019_S038_SUB09_C01",
+      "chunk_type": "legal_subsection",
+      "source_document": "The Consumer Protection Act, 2019",
+      "parent_chunk_id": null,
+      "text_sha256": "84f154cde67e8db9ffcc5a3d44fa14ff1b9d387726ecf77d1b7ea7eec3f0f14f"
+    },
+    {
+      "row": 123,
+      "chunk_id": "CPA_2019_S038_SUB10_C01",
+      "chunk_type": "legal_subsection",
+      "source_document": "The Consumer Protection Act, 2019",
+      "parent_chunk_id": null,
+      "text_sha256": "bc5c360cee906f40926b5d97840b9c0a4f7c6da1f7d03a39ed8df0d2439edb33"
+    },
+    {
+      "row": 124,
+      "chunk_id": "CPA_2019_S038_SUB11_C01",
+      "chunk_type": "legal_subsection",
+      "source_document": "The Consumer Protection Act, 2019",
+      "parent_chunk_id": null,
+      "text_sha256": "614651b2a2470d54c17251b5436282bf1c54d3f8eed413447c7c63ef088b4005"
+    },
+    {
+      "row": 125,
+      "chunk_id": "CPA_2019_S038_SUB12_C01",
+      "chunk_type": "legal_subsection",
+      "source_document": "The Consumer Protection Act, 2019",
+      "parent_chunk_id": null,
+      "text_sha256": "d1ad2307c1ea5edb47dbfec7f65e392012f65866d4aed2479615ca5110030a8d"
+    },
+    {
+      "row": 126,
+      "chunk_id": "CPA_2019_S039_C01",
+      "chunk_type": "legal_subsection",
+      "source_document": "The Consumer Protection Act, 2019",
+      "parent_chunk_id": null,
+      "text_sha256": "2b30beb13af0ef1b088bae04ce9f8447200dbeca79817323df1660f4508f451f"
+    },
+    {
+      "row": 127,
+      "chunk_id": "CPA_2019_S039_C02",
+      "chunk_type": "legal_subsection",
+      "source_document": "The Consumer Protection Act, 2019",
+      "parent_chunk_id": null,
+      "text_sha256": "a3c8f144234b89b1b13fadb4e9000919084d2bf04b6f92354b346e7c0137dfee"
+    },
+    {
+      "row": 128,
+      "chunk_id": "CPA_2019_S039_C03",
+      "chunk_type": "legal_subsection",
+      "source_document": "The Consumer Protection Act, 2019",
+      "parent_chunk_id": null,
+      "text_sha256": "dd66bac077eede1856b1a3632133f2bd96e17b2d2d3fae24bcf156690065cf44"
+    },
+    {
+      "row": 129,
+      "chunk_id": "CPA_2019_S039_C04",
+      "chunk_type": "legal_subsection",
+      "source_document": "The Consumer Protection Act, 2019",
+      "parent_chunk_id": null,
+      "text_sha256": "18ec00873bce2fe78b0a53e39c97b5b30a64a85d3860bbe49d1b1e75c6d68805"
+    },
+    {
+      "row": 130,
+      "chunk_id": "CPA_2019_S039_C05",
+      "chunk_type": "legal_subsection",
+      "source_document": "The Consumer Protection Act, 2019",
+      "parent_chunk_id": null,
+      "text_sha256": "ea3a1c2cb3bbb8501dcd5d9c1f33d20e54f1009e5e9b215ac0e3df09916221f0"
+    },
+    {
+      "row": 131,
+      "chunk_id": "CPA_2019_S039_C06",
+      "chunk_type": "legal_subsection",
+      "source_document": "The Consumer Protection Act, 2019",
+      "parent_chunk_id": null,
+      "text_sha256": "a9f9f8c5dcfa0ee0f25f8b3a582255520b1e717e493e9e7bbe2fd6a25f23ec22"
+    },
+    {
+      "row": 132,
+      "chunk_id": "CPA_2019_S039_C07",
+      "chunk_type": "legal_subsection",
+      "source_document": "The Consumer Protection Act, 2019",
+      "parent_chunk_id": null,
+      "text_sha256": "0ead9a8817fa7de99b992775ccdcb24ffa1b1c0288c2c961390cdf1d1032ae39"
+    },
+    {
+      "row": 133,
+      "chunk_id": "CPA_2019_S040",
+      "chunk_type": "legal_section",
+      "source_document": "The Consumer Protection Act, 2019",
+      "parent_chunk_id": null,
+      "text_sha256": "19abf632f7de9992a2a8bf2304d62ea1925fe7acecc13aa6a083388c2e83c269"
+    },
+    {
+      "row": 134,
+      "chunk_id": "CPA_2019_S041",
+      "chunk_type": "legal_section",
+      "source_document": "The Consumer Protection Act, 2019",
+      "parent_chunk_id": null,
+      "text_sha256": "68d68bf691ee88a4739e965754c7fe8aba5fe565bedfba905babf719f04baa88"
+    },
+    {
+      "row": 135,
+      "chunk_id": "CPA_2019_S042",
+      "chunk_type": "legal_section",
+      "source_document": "The Consumer Protection Act, 2019",
+      "parent_chunk_id": null,
+      "text_sha256": "19ea17d94172d325c621dd6fe3b4e1053cf7e88ed1849329ff749cf4a2d4f28f"
+    },
+    {
+      "row": 136,
+      "chunk_id": "CPA_2019_S043",
+      "chunk_type": "legal_section",
+      "source_document": "The Consumer Protection Act, 2019",
+      "parent_chunk_id": null,
+      "text_sha256": "caef6c15d47b080ac9fa31f29b8741e2915d7d8ce9dfe50aa4a617ad5ee1dc8d"
+    },
+    {
+      "row": 137,
+      "chunk_id": "CPA_2019_S044",
+      "chunk_type": "legal_section",
+      "source_document": "The Consumer Protection Act, 2019",
+      "parent_chunk_id": null,
+      "text_sha256": "226ba466f5e4b5aef675f7e3f6f3735cbc74283134bd62bc0302414408edc408"
+    },
+    {
+      "row": 138,
+      "chunk_id": "CPA_2019_S045",
+      "chunk_type": "legal_section",
+      "source_document": "The Consumer Protection Act, 2019",
+      "parent_chunk_id": null,
+      "text_sha256": "ba871cd38ff160f870007b2a71317f2d67e1d5ec3772acd3460752c75fd2b844"
+    },
+    {
+      "row": 139,
+      "chunk_id": "CPA_2019_S046",
+      "chunk_type": "legal_section",
+      "source_document": "The Consumer Protection Act, 2019",
+      "parent_chunk_id": null,
+      "text_sha256": "011148db8cd95e26e729b30375c574afb1f97d20b6a5a217805ee818c7c3e0e0"
+    },
+    {
+      "row": 140,
+      "chunk_id": "CPA_2019_S047__EMB01",
+      "chunk_type": "legal_section",
+      "source_document": "The Consumer Protection Act, 2019",
+      "parent_chunk_id": "CPA_2019_S047",
+      "text_sha256": "9d0d1a6aade435041d912dfd976d5ad6fe2260ddd36c11d278583623d428036f"
+    },
+    {
+      "row": 141,
+      "chunk_id": "CPA_2019_S047__EMB02",
+      "chunk_type": "legal_section",
+      "source_document": "The Consumer Protection Act, 2019",
+      "parent_chunk_id": "CPA_2019_S047",
+      "text_sha256": "2975efdecf8977aef1e1df6e17a98f18c1f04a63e8aa9f25a12402f114dfe525"
+    },
+    {
+      "row": 142,
+      "chunk_id": "CPA_2019_S047__EMB03",
+      "chunk_type": "legal_section",
+      "source_document": "The Consumer Protection Act, 2019",
+      "parent_chunk_id": "CPA_2019_S047",
+      "text_sha256": "0e57372457d9bff3d196e28f938ab2302b058b32291c1e90557281e97602dc53"
+    },
+    {
+      "row": 143,
+      "chunk_id": "CPA_2019_S047__EMB04",
+      "chunk_type": "legal_section",
+      "source_document": "The Consumer Protection Act, 2019",
+      "parent_chunk_id": "CPA_2019_S047",
+      "text_sha256": "08113ad23f51dccf69a370871a08e428852f4dc585b280ab0fbc4508dcbcc441"
+    },
+    {
+      "row": 144,
+      "chunk_id": "CPA_2019_S048",
+      "chunk_type": "legal_section",
+      "source_document": "The Consumer Protection Act, 2019",
+      "parent_chunk_id": null,
+      "text_sha256": "920fdb661bfd0c81444370d83ddb7697e119d5a4ccab5771996817712c6c2765"
+    },
+    {
+      "row": 145,
+      "chunk_id": "CPA_2019_S049",
+      "chunk_type": "legal_section",
+      "source_document": "The Consumer Protection Act, 2019",
+      "parent_chunk_id": null,
+      "text_sha256": "db157e5372cb787fb02d73aa56a69426997fcb38472baf2c916c50e05109294b"
+    },
+    {
+      "row": 146,
+      "chunk_id": "CPA_2019_S050",
+      "chunk_type": "legal_section",
+      "source_document": "The Consumer Protection Act, 2019",
+      "parent_chunk_id": null,
+      "text_sha256": "8757d26de5c249ef8952db13e4567db2746d7d6da9ac58d0a433c5c21ad1342c"
+    },
+    {
+      "row": 147,
+      "chunk_id": "CPA_2019_S051__V2EMB01",
+      "chunk_type": "legal_section",
+      "source_document": "The Consumer Protection Act, 2019",
+      "parent_chunk_id": "CPA_2019_S051",
+      "text_sha256": "24143da05fd7c98a19c76bf7808c8e0c8b399f152f915c618bd5668fdc29856e"
+    },
+    {
+      "row": 148,
+      "chunk_id": "CPA_2019_S051__V2EMB02",
+      "chunk_type": "legal_section",
+      "source_document": "The Consumer Protection Act, 2019",
+      "parent_chunk_id": "CPA_2019_S051",
+      "text_sha256": "eba2822947dba43619e0a77d876cb96385c7bad9c3557f3ab6ed00373dca225f"
+    },
+    {
+      "row": 149,
+      "chunk_id": "CPA_2019_S052",
+      "chunk_type": "legal_section",
+      "source_document": "The Consumer Protection Act, 2019",
+      "parent_chunk_id": null,
+      "text_sha256": "3418a5a5268c43f5c69aa97c02473921f230535410b31f3e41f525872178255e"
+    },
+    {
+      "row": 150,
+      "chunk_id": "CPA_2019_S053",
+      "chunk_type": "legal_section",
+      "source_document": "The Consumer Protection Act, 2019",
+      "parent_chunk_id": null,
+      "text_sha256": "cb95920183976af0ddcb8d577555ad8f263d4e6baac768bc396193ffb2852dc5"
+    },
+    {
+      "row": 151,
+      "chunk_id": "CPA_2019_S054",
+      "chunk_type": "legal_section",
+      "source_document": "The Consumer Protection Act, 2019",
+      "parent_chunk_id": null,
+      "text_sha256": "514b09b08edec69d343b30ca22884b423e1525404d87602c8e9b20b6efe114fe"
+    },
+    {
+      "row": 152,
+      "chunk_id": "CPA_2019_S055__V2EMB01",
+      "chunk_type": "legal_section",
+      "source_document": "The Consumer Protection Act, 2019",
+      "parent_chunk_id": "CPA_2019_S055",
+      "text_sha256": "a7f74297531f6904be773c5a4078f007df3b4b21a7b259440c3414857b1c59b5"
+    },
+    {
+      "row": 153,
+      "chunk_id": "CPA_2019_S055__V2EMB02",
+      "chunk_type": "legal_section",
+      "source_document": "The Consumer Protection Act, 2019",
+      "parent_chunk_id": "CPA_2019_S055",
+      "text_sha256": "88e8f6eb746ae4047b210cdf83243848b4e523371798c017d3789d2fec2d3dd2"
+    },
+    {
+      "row": 154,
+      "chunk_id": "CPA_2019_S056",
+      "chunk_type": "legal_section",
+      "source_document": "The Consumer Protection Act, 2019",
+      "parent_chunk_id": null,
+      "text_sha256": "d67e8a02a9fb4a52c6d4419a859a8f1fa2b551720dfb078733d0e10cdbfac9a4"
+    },
+    {
+      "row": 155,
+      "chunk_id": "CPA_2019_S057",
+      "chunk_type": "legal_section",
+      "source_document": "The Consumer Protection Act, 2019",
+      "parent_chunk_id": null,
+      "text_sha256": "a13be4daa61e001b52649059ad2392a6d7306ebefa046a9e02db610ce840d493"
+    },
+    {
+      "row": 156,
+      "chunk_id": "CPA_2019_S058__V2EMB01",
+      "chunk_type": "legal_section",
+      "source_document": "The Consumer Protection Act, 2019",
+      "parent_chunk_id": "CPA_2019_S058",
+      "text_sha256": "f279f830c747e2710d828f3de2160d2d47f35d24139523c82b3a9b6a0d05f34a"
+    },
+    {
+      "row": 157,
+      "chunk_id": "CPA_2019_S058__V2EMB02",
+      "chunk_type": "legal_section",
+      "source_document": "The Consumer Protection Act, 2019",
+      "parent_chunk_id": "CPA_2019_S058",
+      "text_sha256": "ccd7339236cb20e5103e4676fe2d879a7a86ead7a91551e51abfa4366bc2b6d4"
+    },
+    {
+      "row": 158,
+      "chunk_id": "CPA_2019_S059",
+      "chunk_type": "legal_section",
+      "source_document": "The Consumer Protection Act, 2019",
+      "parent_chunk_id": null,
+      "text_sha256": "1825143adc4bf8a68838bfd04cca52ea02758a7c94dbd27b4e3abf62d033b8f1"
+    },
+    {
+      "row": 159,
+      "chunk_id": "CPA_2019_S060",
+      "chunk_type": "legal_section",
+      "source_document": "The Consumer Protection Act, 2019",
+      "parent_chunk_id": null,
+      "text_sha256": "4a05a0071abe2fdb0c5387f8bc51c4d7418d28fc6457551e89d1ab18afe27db9"
+    },
+    {
+      "row": 160,
+      "chunk_id": "CPA_2019_S061",
+      "chunk_type": "legal_section",
+      "source_document": "The Consumer Protection Act, 2019",
+      "parent_chunk_id": null,
+      "text_sha256": "5ac3b6ccba7c025b8239e89d3f30d10a509217d2325349b9cb59e7e399cfe04b"
+    },
+    {
+      "row": 161,
+      "chunk_id": "CPA_2019_S062",
+      "chunk_type": "legal_section",
+      "source_document": "The Consumer Protection Act, 2019",
+      "parent_chunk_id": null,
+      "text_sha256": "3c1ce276e9177f4f4f266df23e50e1cbb4c1321813dadc1c90996c5aace0900f"
+    },
+    {
+      "row": 162,
+      "chunk_id": "CPA_2019_S063",
+      "chunk_type": "legal_section",
+      "source_document": "The Consumer Protection Act, 2019",
+      "parent_chunk_id": null,
+      "text_sha256": "37b409257775df527e90016941c45c35a81f63a9ab7d25bdf10fc40a8ef7ccb8"
+    },
+    {
+      "row": 163,
+      "chunk_id": "CPA_2019_S064",
+      "chunk_type": "legal_section",
+      "source_document": "The Consumer Protection Act, 2019",
+      "parent_chunk_id": null,
+      "text_sha256": "7b3dab227f3d52e1cc7f63832b18ffef915b9dae4deec5560187a834a5a41aaf"
+    },
+    {
+      "row": 164,
+      "chunk_id": "CPA_2019_S065__EMB01",
+      "chunk_type": "legal_section",
+      "source_document": "The Consumer Protection Act, 2019",
+      "parent_chunk_id": "CPA_2019_S065",
+      "text_sha256": "9a67ace7d1de81d9caeb66639a03d94f77b665cff9736844c4a110e560558090"
+    },
+    {
+      "row": 165,
+      "chunk_id": "CPA_2019_S065__EMB02",
+      "chunk_type": "legal_section",
+      "source_document": "The Consumer Protection Act, 2019",
+      "parent_chunk_id": "CPA_2019_S065",
+      "text_sha256": "76cb88e4cead3c60009870bfadf6fa2d0335cf1d51345efda259bc3e043ee593"
+    },
+    {
+      "row": 166,
+      "chunk_id": "CPA_2019_S065__EMB03__V2EMB01",
+      "chunk_type": "legal_section",
+      "source_document": "The Consumer Protection Act, 2019",
+      "parent_chunk_id": "CPA_2019_S065__EMB03",
+      "text_sha256": "f1cb128624df41d0fdfe2a173dbffd9fc68eb4d5a4d6919e43539d05c06d3a93"
+    },
+    {
+      "row": 167,
+      "chunk_id": "CPA_2019_S065__EMB03__V2EMB02",
+      "chunk_type": "legal_section",
+      "source_document": "The Consumer Protection Act, 2019",
+      "parent_chunk_id": "CPA_2019_S065__EMB03",
+      "text_sha256": "52d4382c3902587d0b8265f97f68a65f115f4cf95507c54eaae758899b6ed4f8"
+    },
+    {
+      "row": 168,
+      "chunk_id": "CPA_2019_S065__EMB04",
+      "chunk_type": "legal_section",
+      "source_document": "The Consumer Protection Act, 2019",
+      "parent_chunk_id": "CPA_2019_S065",
+      "text_sha256": "8a6d1dd779ba310a830cd0aec72395a12af4cdc1b523a100f50236decc2157bd"
+    },
+    {
+      "row": 169,
+      "chunk_id": "CPA_2019_S066",
+      "chunk_type": "legal_section",
+      "source_document": "The Consumer Protection Act, 2019",
+      "parent_chunk_id": null,
+      "text_sha256": "d3115c40cbca3881974b5e2e04ffb2c0b8f7399ae2d5b8a56e1845c75acc07f8"
+    },
+    {
+      "row": 170,
+      "chunk_id": "CPA_2019_S067",
+      "chunk_type": "legal_section",
+      "source_document": "The Consumer Protection Act, 2019",
+      "parent_chunk_id": null,
+      "text_sha256": "61c4e48616b712365cfa403436245e6a2b7c0d3d790e1682a61d02fe0e134e3d"
+    },
+    {
+      "row": 171,
+      "chunk_id": "CPA_2019_S068",
+      "chunk_type": "legal_section",
+      "source_document": "The Consumer Protection Act, 2019",
+      "parent_chunk_id": null,
+      "text_sha256": "602a7d0e2953b354b857b529faff4a444985e0e3371d80c794aaf32d67b8edf8"
+    },
+    {
+      "row": 172,
+      "chunk_id": "CPA_2019_S069",
+      "chunk_type": "legal_section",
+      "source_document": "The Consumer Protection Act, 2019",
+      "parent_chunk_id": null,
+      "text_sha256": "52c74980de98a71a51fa2250ae37eed1130094ab7a8032de0c5187c03562d81e"
+    },
+    {
+      "row": 173,
+      "chunk_id": "CPA_2019_S070__V2EMB01",
+      "chunk_type": "legal_section",
+      "source_document": "The Consumer Protection Act, 2019",
+      "parent_chunk_id": "CPA_2019_S070",
+      "text_sha256": "1a2018ec5bcce63d2af171c759161e73741300f7e07c231c21ac9a598c3de726"
+    },
+    {
+      "row": 174,
+      "chunk_id": "CPA_2019_S070__V2EMB02",
+      "chunk_type": "legal_section",
+      "source_document": "The Consumer Protection Act, 2019",
+      "parent_chunk_id": "CPA_2019_S070",
+      "text_sha256": "a0d6d2c1e21f2ef83a4ea4683133e3aa693b9635d9ce332dbf87db28dcdae84f"
+    },
+    {
+      "row": 175,
+      "chunk_id": "CPA_2019_S071",
+      "chunk_type": "legal_section",
+      "source_document": "The Consumer Protection Act, 2019",
+      "parent_chunk_id": null,
+      "text_sha256": "84d39753e56aa7a2eeda855f4202e6a09d26172e6be07eddbf3586bde12460a4"
+    },
+    {
+      "row": 176,
+      "chunk_id": "CPA_2019_S072__V2EMB01",
+      "chunk_type": "legal_section",
+      "source_document": "The Consumer Protection Act, 2019",
+      "parent_chunk_id": "CPA_2019_S072",
+      "text_sha256": "5ea8998e109219bb652dae4a3b94ce6c33d4bc5256d379b2e07c1c4c7dbf4440"
+    },
+    {
+      "row": 177,
+      "chunk_id": "CPA_2019_S072__V2EMB02",
+      "chunk_type": "legal_section",
+      "source_document": "The Consumer Protection Act, 2019",
+      "parent_chunk_id": "CPA_2019_S072",
+      "text_sha256": "dbfd1a000154bec3192fa3a495f27fdb3ae185bf4c951169bf0a6659771f3863"
+    },
+    {
+      "row": 178,
+      "chunk_id": "CPA_2019_S073__V2EMB01",
+      "chunk_type": "legal_section",
+      "source_document": "The Consumer Protection Act, 2019",
+      "parent_chunk_id": "CPA_2019_S073",
+      "text_sha256": "dc7d57a0d64009dd975a17339065e69c3884afcda37b50107478348b893f9b2c"
+    },
+    {
+      "row": 179,
+      "chunk_id": "CPA_2019_S073__V2EMB02",
+      "chunk_type": "legal_section",
+      "source_document": "The Consumer Protection Act, 2019",
+      "parent_chunk_id": "CPA_2019_S073",
+      "text_sha256": "60134bb0ef1666c8ac121148edabb22e3b738d1a6daf7e3a336255683a7150a1"
+    },
+    {
+      "row": 180,
+      "chunk_id": "CPA_2019_S074",
+      "chunk_type": "legal_section",
+      "source_document": "The Consumer Protection Act, 2019",
+      "parent_chunk_id": null,
+      "text_sha256": "416454621ed6674b770c66e04db7bc3de00ec6369919ea8f24075e2067d75e5e"
+    },
+    {
+      "row": 181,
+      "chunk_id": "CPA_2019_S075__V2EMB01",
+      "chunk_type": "legal_section",
+      "source_document": "The Consumer Protection Act, 2019",
+      "parent_chunk_id": "CPA_2019_S075",
+      "text_sha256": "89b8565ead0590fbe465b60ed8f8c3762105d17d38d8edb6396f7f725207d336"
+    },
+    {
+      "row": 182,
+      "chunk_id": "CPA_2019_S075__V2EMB02",
+      "chunk_type": "legal_section",
+      "source_document": "The Consumer Protection Act, 2019",
+      "parent_chunk_id": "CPA_2019_S075",
+      "text_sha256": "f171a12fd7e2cba14d8a1ea2ae94a33a892cc20605dcbe6d7bb108f2aaf83676"
+    },
+    {
+      "row": 183,
+      "chunk_id": "CPA_2019_S076",
+      "chunk_type": "legal_section",
+      "source_document": "The Consumer Protection Act, 2019",
+      "parent_chunk_id": null,
+      "text_sha256": "d8a8e7f416cd8fa60de873c1fd3ac21039b709b88f4190f0c8ea99bcde6edab4"
+    },
+    {
+      "row": 184,
+      "chunk_id": "CPA_2019_S077",
+      "chunk_type": "legal_section",
+      "source_document": "The Consumer Protection Act, 2019",
+      "parent_chunk_id": null,
+      "text_sha256": "ad77ece3a4d9cbdf913e36f321cc2fcf641838426389f613d4438f3d1943be35"
+    },
+    {
+      "row": 185,
+      "chunk_id": "CPA_2019_S078",
+      "chunk_type": "legal_section",
+      "source_document": "The Consumer Protection Act, 2019",
+      "parent_chunk_id": null,
+      "text_sha256": "a327a99359d98426da555ceec8d397da11b1aeab075a2881777378f7877d9a86"
+    },
+    {
+      "row": 186,
+      "chunk_id": "CPA_2019_S079",
+      "chunk_type": "legal_section",
+      "source_document": "The Consumer Protection Act, 2019",
+      "parent_chunk_id": null,
+      "text_sha256": "a08a3af6fc70798b2d4c806d37f495dd2b1a4d083686b3ad6b708b6f36dcfd62"
+    },
+    {
+      "row": 187,
+      "chunk_id": "CPA_2019_S080",
+      "chunk_type": "legal_section",
+      "source_document": "The Consumer Protection Act, 2019",
+      "parent_chunk_id": null,
+      "text_sha256": "c6312271204718d04d19ba5ac1e9ad670af8d294c559568b1d34aca45d8e3f8a"
+    },
+    {
+      "row": 188,
+      "chunk_id": "CPA_2019_S081",
+      "chunk_type": "legal_section",
+      "source_document": "The Consumer Protection Act, 2019",
+      "parent_chunk_id": null,
+      "text_sha256": "3d4b427a64c0b598295160f4fb0ce1fa1f7c671bd85a0b2c7ae45f1c415b11d0"
+    },
+    {
+      "row": 189,
+      "chunk_id": "CPA_2019_S082",
+      "chunk_type": "legal_section",
+      "source_document": "The Consumer Protection Act, 2019",
+      "parent_chunk_id": null,
+      "text_sha256": "03715d4fe3943f40b1a7b36dd7fcecb50e2032a3494e1df7bfc43b8c14df662d"
+    },
+    {
+      "row": 190,
+      "chunk_id": "CPA_2019_S083",
+      "chunk_type": "legal_section",
+      "source_document": "The Consumer Protection Act, 2019",
+      "parent_chunk_id": null,
+      "text_sha256": "ecaf97e3bb48f47ada04efc07daf6f0f75822a6c7cbc77504d0f87cb810f8dbd"
+    },
+    {
+      "row": 191,
+      "chunk_id": "CPA_2019_S084",
+      "chunk_type": "legal_section",
+      "source_document": "The Consumer Protection Act, 2019",
+      "parent_chunk_id": null,
+      "text_sha256": "41ff6032cbfb133a439418ec4c0c31966d1ece37526fe478b935c3ae8db0227e"
+    },
+    {
+      "row": 192,
+      "chunk_id": "CPA_2019_S085",
+      "chunk_type": "legal_section",
+      "source_document": "The Consumer Protection Act, 2019",
+      "parent_chunk_id": null,
+      "text_sha256": "95b62870495ae693a9b76eb15ec6257c1993348032335ddee2c168d0b717e2e3"
+    },
+    {
+      "row": 193,
+      "chunk_id": "CPA_2019_S086__V2EMB01",
+      "chunk_type": "legal_section",
+      "source_document": "The Consumer Protection Act, 2019",
+      "parent_chunk_id": "CPA_2019_S086",
+      "text_sha256": "5697c138b5307c310135c715d737237cab5456700262678f9caada66876b087a"
+    },
+    {
+      "row": 194,
+      "chunk_id": "CPA_2019_S086__V2EMB02",
+      "chunk_type": "legal_section",
+      "source_document": "The Consumer Protection Act, 2019",
+      "parent_chunk_id": "CPA_2019_S086",
+      "text_sha256": "5e82688f8df07b76e158a3d7a73f7bdeff4decb2338a31f1f55e30b3fa637627"
+    },
+    {
+      "row": 195,
+      "chunk_id": "CPA_2019_S087__V2EMB01",
+      "chunk_type": "legal_section",
+      "source_document": "The Consumer Protection Act, 2019",
+      "parent_chunk_id": "CPA_2019_S087",
+      "text_sha256": "1831e9a37116d13f7adeee330669d78c66310f369531c39be1f733202f7c85f4"
+    },
+    {
+      "row": 196,
+      "chunk_id": "CPA_2019_S087__V2EMB02",
+      "chunk_type": "legal_section",
+      "source_document": "The Consumer Protection Act, 2019",
+      "parent_chunk_id": "CPA_2019_S087",
+      "text_sha256": "64ecea6e1109fdb4d3f4f4bd8e0d976631b60040d92f20a46c102519ef9256e5"
+    },
+    {
+      "row": 197,
+      "chunk_id": "CPA_2019_S088",
+      "chunk_type": "legal_section",
+      "source_document": "The Consumer Protection Act, 2019",
+      "parent_chunk_id": null,
+      "text_sha256": "47b906f174ce24a681f1cfb8d9de5aaa4c1eeefa0c8dce1485d4d34ee396af8f"
+    },
+    {
+      "row": 198,
+      "chunk_id": "CPA_2019_S089",
+      "chunk_type": "legal_section",
+      "source_document": "The Consumer Protection Act, 2019",
+      "parent_chunk_id": null,
+      "text_sha256": "7f2dce98dd578886fdc0cac88431e8eacb9925c52171c3b6c1743fee203111e7"
+    },
+    {
+      "row": 199,
+      "chunk_id": "CPA_2019_S090__V2EMB01",
+      "chunk_type": "legal_section",
+      "source_document": "The Consumer Protection Act, 2019",
+      "parent_chunk_id": "CPA_2019_S090",
+      "text_sha256": "baa4b582b0675b8be15ca30e3a35aa39bde46113e0e3f8b63bc0df48fcd40faa"
+    },
+    {
+      "row": 200,
+      "chunk_id": "CPA_2019_S090__V2EMB02",
+      "chunk_type": "legal_section",
+      "source_document": "The Consumer Protection Act, 2019",
+      "parent_chunk_id": "CPA_2019_S090",
+      "text_sha256": "b36e73f678fa316faa4911b757f6dd964fea2193a1032d27a381a49f28d50d05"
+    },
+    {
+      "row": 201,
+      "chunk_id": "CPA_2019_S090__V2EMB03",
+      "chunk_type": "legal_section",
+      "source_document": "The Consumer Protection Act, 2019",
+      "parent_chunk_id": "CPA_2019_S090",
+      "text_sha256": "f05010b6bb58e2d9fc751c18cd349709db07309397da31bb74e021ee919a4c19"
+    },
+    {
+      "row": 202,
+      "chunk_id": "CPA_2019_S091__V2EMB01",
+      "chunk_type": "legal_section",
+      "source_document": "The Consumer Protection Act, 2019",
+      "parent_chunk_id": "CPA_2019_S091",
+      "text_sha256": "cf9110d94f0221d5eb7df78779e4849c31b1bcea9eb9ba65ead4392d266dde39"
+    },
+    {
+      "row": 203,
+      "chunk_id": "CPA_2019_S091__V2EMB02",
+      "chunk_type": "legal_section",
+      "source_document": "The Consumer Protection Act, 2019",
+      "parent_chunk_id": "CPA_2019_S091",
+      "text_sha256": "553e6f70359d49b080e77f68d4ff813c7f96396552f54ced5015f095b064d50d"
+    },
+    {
+      "row": 204,
+      "chunk_id": "CPA_2019_S092",
+      "chunk_type": "legal_section",
+      "source_document": "The Consumer Protection Act, 2019",
+      "parent_chunk_id": null,
+      "text_sha256": "3474860bf24507fa3fe6ed028dd372c4b92d8823a660585ebdab1d186819966d"
+    },
+    {
+      "row": 205,
+      "chunk_id": "CPA_2019_S093",
+      "chunk_type": "legal_section",
+      "source_document": "The Consumer Protection Act, 2019",
+      "parent_chunk_id": null,
+      "text_sha256": "322d9c5803af56f8aabbf516b3740d5c4d80317156d88ea2cc04a8870d6d5a3f"
+    },
+    {
+      "row": 206,
+      "chunk_id": "CPA_2019_S094",
+      "chunk_type": "legal_section",
+      "source_document": "The Consumer Protection Act, 2019",
+      "parent_chunk_id": null,
+      "text_sha256": "7c44edaa6ff20f140602686575b4ba0fab40fc6365755c60bd4735ad244734b8"
+    },
+    {
+      "row": 207,
+      "chunk_id": "CPA_2019_S095",
+      "chunk_type": "legal_section",
+      "source_document": "The Consumer Protection Act, 2019",
+      "parent_chunk_id": null,
+      "text_sha256": "443521891c746bec4dda2c93aaae63611c21b7657a1545bed2a4f75ed02b9a41"
+    },
+    {
+      "row": 208,
+      "chunk_id": "CPA_2019_S096__V2EMB01",
+      "chunk_type": "legal_section",
+      "source_document": "The Consumer Protection Act, 2019",
+      "parent_chunk_id": "CPA_2019_S096",
+      "text_sha256": "41962a2f40dd58a34948b2cb9bd9820b327d8d03ac5f47be4906356bd7b6196b"
+    },
+    {
+      "row": 209,
+      "chunk_id": "CPA_2019_S096__V2EMB02",
+      "chunk_type": "legal_section",
+      "source_document": "The Consumer Protection Act, 2019",
+      "parent_chunk_id": "CPA_2019_S096",
+      "text_sha256": "dd661a15cf240042ffa8a14b9aaedfe1215cc83cc65cd3b2aafea74e4b72c113"
+    },
+    {
+      "row": 210,
+      "chunk_id": "CPA_2019_S097",
+      "chunk_type": "legal_section",
+      "source_document": "The Consumer Protection Act, 2019",
+      "parent_chunk_id": null,
+      "text_sha256": "22b4fa928c6e92926a28638bc9722f63f8a280d0d327f93a2383e253901e2403"
+    },
+    {
+      "row": 211,
+      "chunk_id": "CPA_2019_S098",
+      "chunk_type": "legal_section",
+      "source_document": "The Consumer Protection Act, 2019",
+      "parent_chunk_id": null,
+      "text_sha256": "423d16f171a56e3634a4483c1e93d2a069261734c381231dff702377fb3bd6e1"
+    },
+    {
+      "row": 212,
+      "chunk_id": "CPA_2019_S099",
+      "chunk_type": "legal_section",
+      "source_document": "The Consumer Protection Act, 2019",
+      "parent_chunk_id": null,
+      "text_sha256": "95e7711126c1df5504e5e31e882f213b7a0a32c4c59e965b289a1629af0d3ee7"
+    },
+    {
+      "row": 213,
+      "chunk_id": "CPA_2019_S100",
+      "chunk_type": "legal_section",
+      "source_document": "The Consumer Protection Act, 2019",
+      "parent_chunk_id": null,
+      "text_sha256": "90f28a93ded396a8c40baa49a66a5695817fb37746f78e6d391dab2a5c8c5865"
+    },
+    {
+      "row": 214,
+      "chunk_id": "CPA_2019_S101_SUB01_C01",
+      "chunk_type": "legal_subsection",
+      "source_document": "The Consumer Protection Act, 2019",
+      "parent_chunk_id": null,
+      "text_sha256": "88b99d8c29e53e2100706dd8a71a69f5c90eecaf8903fd94951ffed8da12b91d"
+    },
+    {
+      "row": 215,
+      "chunk_id": "CPA_2019_S101_SUB02_C02",
+      "chunk_type": "legal_subsection",
+      "source_document": "The Consumer Protection Act, 2019",
+      "parent_chunk_id": null,
+      "text_sha256": "4ae23b13d9d9f724a88f5d72b1b6ca99d7737d34d75b1c5d267e207ad7cc1ac2"
+    },
+    {
+      "row": 216,
+      "chunk_id": "CPA_2019_S101_SUB02_C03",
+      "chunk_type": "legal_subsection",
+      "source_document": "The Consumer Protection Act, 2019",
+      "parent_chunk_id": null,
+      "text_sha256": "94b80806839f2a903624d06fec4fa3f33a743bc6d1948fbc6a75729fa12c7a80"
+    },
+    {
+      "row": 217,
+      "chunk_id": "CPA_2019_S101_SUB02_C04",
+      "chunk_type": "legal_subsection",
+      "source_document": "The Consumer Protection Act, 2019",
+      "parent_chunk_id": null,
+      "text_sha256": "0ba8c6256935e448fee2acfbd336f69dc8b3b59140677fb59282c82c8b202eec"
+    },
+    {
+      "row": 218,
+      "chunk_id": "CPA_2019_S101_SUB02_C05",
+      "chunk_type": "legal_subsection",
+      "source_document": "The Consumer Protection Act, 2019",
+      "parent_chunk_id": null,
+      "text_sha256": "d656fe0dc1f3cf1332ebd364db772a131b8ec2805e87e71b478c1219c161c3f2"
+    },
+    {
+      "row": 219,
+      "chunk_id": "CPA_2019_S101_SUB02_C06",
+      "chunk_type": "legal_subsection",
+      "source_document": "The Consumer Protection Act, 2019",
+      "parent_chunk_id": null,
+      "text_sha256": "40d9040b5d120493d529c57617d68e44b6fb4bd267ad20bc89650507658f048f"
+    },
+    {
+      "row": 220,
+      "chunk_id": "CPA_2019_S101_SUB02_C07",
+      "chunk_type": "legal_subsection",
+      "source_document": "The Consumer Protection Act, 2019",
+      "parent_chunk_id": null,
+      "text_sha256": "4745a8493eb8332bff91a392c5535cbca4ebed3d344ca24fec627d1f6ad06e31"
+    },
+    {
+      "row": 221,
+      "chunk_id": "CPA_2019_S101_SUB02_C08__V2EMB01",
+      "chunk_type": "legal_subsection",
+      "source_document": "The Consumer Protection Act, 2019",
+      "parent_chunk_id": "CPA_2019_S101_SUB02_C08",
+      "text_sha256": "c7e08803e7b5cd3aab37487bd5c659e3227a6467042ac4706e842a0a9c15c102"
+    },
+    {
+      "row": 222,
+      "chunk_id": "CPA_2019_S101_SUB02_C08__V2EMB02",
+      "chunk_type": "legal_subsection",
+      "source_document": "The Consumer Protection Act, 2019",
+      "parent_chunk_id": "CPA_2019_S101_SUB02_C08",
+      "text_sha256": "36d9677a21fbd204bcbe2f2b3e45764c31a88b36a6401c696a6162d72c96343c"
+    },
+    {
+      "row": 223,
+      "chunk_id": "CPA_2019_S101_SUB02_C09",
+      "chunk_type": "legal_subsection",
+      "source_document": "The Consumer Protection Act, 2019",
+      "parent_chunk_id": null,
+      "text_sha256": "71b47fd7af80dea57127a51e08d2412adb40ba2d514eee5d011269d5e0926a48"
+    },
+    {
+      "row": 224,
+      "chunk_id": "CPA_2019_S101_SUB02_C10",
+      "chunk_type": "legal_subsection",
+      "source_document": "The Consumer Protection Act, 2019",
+      "parent_chunk_id": null,
+      "text_sha256": "ca811372913ff8ff5112c27a27e68a1ec74120637d6f0805feea6ee3aec5fb56"
+    },
+    {
+      "row": 225,
+      "chunk_id": "CPA_2019_S102__EMB01",
+      "chunk_type": "legal_section",
+      "source_document": "The Consumer Protection Act, 2019",
+      "parent_chunk_id": "CPA_2019_S102",
+      "text_sha256": "de12e38e652c3688a02d7c46b52c1637b1c6403593db96286e3017be6910a754"
+    },
+    {
+      "row": 226,
+      "chunk_id": "CPA_2019_S102__EMB02",
+      "chunk_type": "legal_section",
+      "source_document": "The Consumer Protection Act, 2019",
+      "parent_chunk_id": "CPA_2019_S102",
+      "text_sha256": "75b2045bf309e2469a645eaf76ce9111453c7c9bac7762e493f585fa1841a247"
+    },
+    {
+      "row": 227,
+      "chunk_id": "CPA_2019_S102__EMB03",
+      "chunk_type": "legal_section",
+      "source_document": "The Consumer Protection Act, 2019",
+      "parent_chunk_id": "CPA_2019_S102",
+      "text_sha256": "c2ca72773b6f7e2905c13d3cc24b1f4e6ee6044492c90dab6f8b1d094dd6250b"
+    },
+    {
+      "row": 228,
+      "chunk_id": "CPA_2019_S102__EMB04",
+      "chunk_type": "legal_section",
+      "source_document": "The Consumer Protection Act, 2019",
+      "parent_chunk_id": "CPA_2019_S102",
+      "text_sha256": "e992f0f3176079a092e34275916c68baf855aa0077209a10a5be0733e4563632"
+    },
+    {
+      "row": 229,
+      "chunk_id": "CPA_2019_S102__EMB05",
+      "chunk_type": "legal_section",
+      "source_document": "The Consumer Protection Act, 2019",
+      "parent_chunk_id": "CPA_2019_S102",
+      "text_sha256": "32b04bf773daf075c184c3e0651c87360356d308840bb295866394b9ab1b7d0e"
+    },
+    {
+      "row": 230,
+      "chunk_id": "CPA_2019_S102__EMB06",
+      "chunk_type": "legal_section",
+      "source_document": "The Consumer Protection Act, 2019",
+      "parent_chunk_id": "CPA_2019_S102",
+      "text_sha256": "3f7b28d692441e525b49c829021ba0f5d3f01c12c48c4b5e8587f07be1a7b6e0"
+    },
+    {
+      "row": 231,
+      "chunk_id": "CPA_2019_S102__EMB07",
+      "chunk_type": "legal_section",
+      "source_document": "The Consumer Protection Act, 2019",
+      "parent_chunk_id": "CPA_2019_S102",
+      "text_sha256": "3aa4171f47583cbcab2cc2c6d3f676652c7d1604039fad253090d91ceda3edcf"
+    },
+    {
+      "row": 232,
+      "chunk_id": "CPA_2019_S102__EMB08",
+      "chunk_type": "legal_section",
+      "source_document": "The Consumer Protection Act, 2019",
+      "parent_chunk_id": "CPA_2019_S102",
+      "text_sha256": "3aa4bf0f8e599accb2b168bb115a7d1994d0133e11006158b7b13588d587e404"
+    },
+    {
+      "row": 233,
+      "chunk_id": "CPA_2019_S102__EMB09",
+      "chunk_type": "legal_section",
+      "source_document": "The Consumer Protection Act, 2019",
+      "parent_chunk_id": "CPA_2019_S102",
+      "text_sha256": "a3e2480e847a7b83b70eec97838e94b8ac56b20fc4dbb2acceb9d35c705107cc"
+    },
+    {
+      "row": 234,
+      "chunk_id": "CPA_2019_S102__EMB10",
+      "chunk_type": "legal_section",
+      "source_document": "The Consumer Protection Act, 2019",
+      "parent_chunk_id": "CPA_2019_S102",
+      "text_sha256": "a14f17b024b719025c4bfc3155553ace7bd8da2a767ca60501284ec14e408db5"
+    },
+    {
+      "row": 235,
+      "chunk_id": "CPA_2019_S102__EMB11",
+      "chunk_type": "legal_section",
+      "source_document": "The Consumer Protection Act, 2019",
+      "parent_chunk_id": "CPA_2019_S102",
+      "text_sha256": "7b99db206259a33b41d7472542935ae7b5802599934b4529a0fc44a76be8c7c0"
+    },
+    {
+      "row": 236,
+      "chunk_id": "CPA_2019_S102__EMB12",
+      "chunk_type": "legal_section",
+      "source_document": "The Consumer Protection Act, 2019",
+      "parent_chunk_id": "CPA_2019_S102",
+      "text_sha256": "14dad162cb9f683b5a197d109313fd5f94593dadc6dbd513b66684241de6b0dd"
+    },
+    {
+      "row": 237,
+      "chunk_id": "CPA_2019_S102__EMB13",
+      "chunk_type": "legal_section",
+      "source_document": "The Consumer Protection Act, 2019",
+      "parent_chunk_id": "CPA_2019_S102",
+      "text_sha256": "cdcccea836790141c98cfd4f45918dca451c4b4ac0adb8bda0d8a5084c9ff3ad"
+    },
+    {
+      "row": 238,
+      "chunk_id": "CPA_2019_S102__EMB14",
+      "chunk_type": "legal_section",
+      "source_document": "The Consumer Protection Act, 2019",
+      "parent_chunk_id": "CPA_2019_S102",
+      "text_sha256": "505c5fee390fc26f1f3c7e4d0ae003e08eac2a6077df21228e8290f62a28b288"
+    },
+    {
+      "row": 239,
+      "chunk_id": "CPA_2019_S102__EMB15",
+      "chunk_type": "legal_section",
+      "source_document": "The Consumer Protection Act, 2019",
+      "parent_chunk_id": "CPA_2019_S102",
+      "text_sha256": "b913146600032e0f408843fbf09a1775769be13362aa7226f229c1f4820047e6"
+    },
+    {
+      "row": 240,
+      "chunk_id": "CPA_2019_S102__EMB16",
+      "chunk_type": "legal_section",
+      "source_document": "The Consumer Protection Act, 2019",
+      "parent_chunk_id": "CPA_2019_S102",
+      "text_sha256": "5eee649221954411c73e795cad564af5a49f3d51f8b8473195a08502fbfc51f0"
+    },
+    {
+      "row": 241,
+      "chunk_id": "CPA_2019_S102__EMB17",
+      "chunk_type": "legal_section",
+      "source_document": "The Consumer Protection Act, 2019",
+      "parent_chunk_id": "CPA_2019_S102",
+      "text_sha256": "03f45e351f4cd0ccf2d0e6361e2b2d58dadb94c1aaa2738ece46aa6f553d4a5c"
+    },
+    {
+      "row": 242,
+      "chunk_id": "CPA_2019_S102__EMB18",
+      "chunk_type": "legal_section",
+      "source_document": "The Consumer Protection Act, 2019",
+      "parent_chunk_id": "CPA_2019_S102",
+      "text_sha256": "680787a1e0c45252e477a173e4530781e368a750d07308a634c0eecc5c61b611"
+    },
+    {
+      "row": 243,
+      "chunk_id": "CPA_2019_S103__V2EMB01",
+      "chunk_type": "legal_section",
+      "source_document": "The Consumer Protection Act, 2019",
+      "parent_chunk_id": "CPA_2019_S103",
+      "text_sha256": "1f5e936d5635da30f233264b05cee40b7ef521437ede11a978d9c366e924b6a4"
+    },
+    {
+      "row": 244,
+      "chunk_id": "CPA_2019_S103__V2EMB02",
+      "chunk_type": "legal_section",
+      "source_document": "The Consumer Protection Act, 2019",
+      "parent_chunk_id": "CPA_2019_S103",
+      "text_sha256": "fb8c0250012d11e71289ab02500f8af994bb9105d72fd9693318bb277d53d55a"
+    },
+    {
+      "row": 245,
+      "chunk_id": "CPA_2019_S103__V2EMB03",
+      "chunk_type": "legal_section",
+      "source_document": "The Consumer Protection Act, 2019",
+      "parent_chunk_id": "CPA_2019_S103",
+      "text_sha256": "dfa69ab4ba2d7bf680d1eb48f5561a13586146912318a8a18b351125d5ea9996"
+    },
+    {
+      "row": 246,
+      "chunk_id": "CPA_2019_S104",
+      "chunk_type": "legal_section",
+      "source_document": "The Consumer Protection Act, 2019",
+      "parent_chunk_id": null,
+      "text_sha256": "190ea9b471166080db35b3f8a601dad17f2cc5fc9c5b03ce21b88c878338ac02"
+    },
+    {
+      "row": 247,
+      "chunk_id": "CPA_2019_S105",
+      "chunk_type": "legal_section",
+      "source_document": "The Consumer Protection Act, 2019",
+      "parent_chunk_id": null,
+      "text_sha256": "e95a192e0c1e2676f5719ef5588fcbdd3fab04d7be78db1c4feb950b0bdcb45d"
+    },
+    {
+      "row": 248,
+      "chunk_id": "CPA_2019_S106",
+      "chunk_type": "legal_section",
+      "source_document": "The Consumer Protection Act, 2019",
+      "parent_chunk_id": null,
+      "text_sha256": "1134140397ae0189f3a99bddfe509edfdf70dd6bba2988c08a1961e60dbf1387"
+    },
+    {
+      "row": 249,
+      "chunk_id": "CPA_2019_S107",
+      "chunk_type": "legal_section",
+      "source_document": "The Consumer Protection Act, 2019",
+      "parent_chunk_id": null,
+      "text_sha256": "383898f9423157ee8e7b5739b06c3e1131246fd47f24b60024afbccb6c1194fd"
+    },
+    {
+      "row": 250,
+      "chunk_id": "ECOM_2020_R01",
+      "chunk_type": "ecommerce_rule",
+      "source_document": "Consumer Protection (E-Commerce) Rules, 2020",
+      "parent_chunk_id": null,
+      "text_sha256": "7b0c974badbe28a54602cc2b51ffde3d0916e9a5f25fc60d4c396644a0f4cd15"
+    },
+    {
+      "row": 251,
+      "chunk_id": "ECOM_2020_R02",
+      "chunk_type": "ecommerce_rule",
+      "source_document": "Consumer Protection (E-Commerce) Rules, 2020",
+      "parent_chunk_id": null,
+      "text_sha256": "5f328ccc56135467b5f5319acae1a22f32a93076206e508db933f5e3c7b2df75"
+    },
+    {
+      "row": 252,
+      "chunk_id": "ECOM_2020_R03__EMB01",
+      "chunk_type": "ecommerce_rule",
+      "source_document": "Consumer Protection (E-Commerce) Rules, 2020",
+      "parent_chunk_id": "ECOM_2020_R03",
+      "text_sha256": "2081f7b14ff57945370e269a036030bdc98f707bca983cc569e8da98e9ca8202"
+    },
+    {
+      "row": 253,
+      "chunk_id": "ECOM_2020_R03__EMB02",
+      "chunk_type": "ecommerce_rule",
+      "source_document": "Consumer Protection (E-Commerce) Rules, 2020",
+      "parent_chunk_id": "ECOM_2020_R03",
+      "text_sha256": "542ab33024ffe40cc304a7421ffac4ad72f547e653e824d38cc383656b3ea318"
+    },
+    {
+      "row": 254,
+      "chunk_id": "ECOM_2020_R03__EMB03",
+      "chunk_type": "ecommerce_rule",
+      "source_document": "Consumer Protection (E-Commerce) Rules, 2020",
+      "parent_chunk_id": "ECOM_2020_R03",
+      "text_sha256": "8fcb1f552fce7fd13d1f0a81d0911929a354e6f617f494fd593bdca22d9d7c38"
+    },
+    {
+      "row": 255,
+      "chunk_id": "ECOM_2020_R03__EMB04",
+      "chunk_type": "ecommerce_rule",
+      "source_document": "Consumer Protection (E-Commerce) Rules, 2020",
+      "parent_chunk_id": "ECOM_2020_R03",
+      "text_sha256": "33a063f937d1bd3ae635afc16900bad98e4604feaaa0249ea96e6324a418736c"
+    },
+    {
+      "row": 256,
+      "chunk_id": "ECOM_2020_R03__EMB05",
+      "chunk_type": "ecommerce_rule",
+      "source_document": "Consumer Protection (E-Commerce) Rules, 2020",
+      "parent_chunk_id": "ECOM_2020_R03",
+      "text_sha256": "7a9c075bf053d31905c2a4f71e572a981f23cb6db6d7b1d07f6dbbd90e350feb"
+    },
+    {
+      "row": 257,
+      "chunk_id": "ECOM_2020_R03__EMB06",
+      "chunk_type": "ecommerce_rule",
+      "source_document": "Consumer Protection (E-Commerce) Rules, 2020",
+      "parent_chunk_id": "ECOM_2020_R03",
+      "text_sha256": "ffaf4205b6b08443c6bc61d0dacba873a830f40825135987547bf9306fe64302"
+    },
+    {
+      "row": 258,
+      "chunk_id": "ECOM_2020_R03__EMB07",
+      "chunk_type": "ecommerce_rule",
+      "source_document": "Consumer Protection (E-Commerce) Rules, 2020",
+      "parent_chunk_id": "ECOM_2020_R03",
+      "text_sha256": "052784fe61073a53e3af9d864bc37a15e573ab16ae97566bdd4e9d0a15c39633"
+    },
+    {
+      "row": 259,
+      "chunk_id": "ECOM_2020_R03__EMB08",
+      "chunk_type": "ecommerce_rule",
+      "source_document": "Consumer Protection (E-Commerce) Rules, 2020",
+      "parent_chunk_id": "ECOM_2020_R03",
+      "text_sha256": "846faaf4d8c001d0608573a0c13b795bdb66f03ba49b1ddab8869bf880170997"
+    },
+    {
+      "row": 260,
+      "chunk_id": "ECOM_2020_R03__EMB09",
+      "chunk_type": "ecommerce_rule",
+      "source_document": "Consumer Protection (E-Commerce) Rules, 2020",
+      "parent_chunk_id": "ECOM_2020_R03",
+      "text_sha256": "925c36c9ef1a3d94fe00c5c0bec5beed9a1e2aeae5a69de93370e21470300c12"
+    },
+    {
+      "row": 261,
+      "chunk_id": "ECOM_2020_R03__EMB10",
+      "chunk_type": "ecommerce_rule",
+      "source_document": "Consumer Protection (E-Commerce) Rules, 2020",
+      "parent_chunk_id": "ECOM_2020_R03",
+      "text_sha256": "9aa42039caebe53b6b2578d3dbbde59e79b82bee229fdc3280864e37365849c3"
+    },
+    {
+      "row": 262,
+      "chunk_id": "ECOM_2020_R03__EMB11",
+      "chunk_type": "ecommerce_rule",
+      "source_document": "Consumer Protection (E-Commerce) Rules, 2020",
+      "parent_chunk_id": "ECOM_2020_R03",
+      "text_sha256": "a53df4076dc1083fbbf466da4b24fffb14db2c422412894e6557ad1383b0fb0a"
+    },
+    {
+      "row": 263,
+      "chunk_id": "ECOM_2020_R03__EMB12",
+      "chunk_type": "ecommerce_rule",
+      "source_document": "Consumer Protection (E-Commerce) Rules, 2020",
+      "parent_chunk_id": "ECOM_2020_R03",
+      "text_sha256": "37651a04719b67ba9c01a60d3438cff55ad234936a2e57b60454fa06e2c77caf"
+    },
+    {
+      "row": 264,
+      "chunk_id": "ECOM_2020_R03__EMB13",
+      "chunk_type": "ecommerce_rule",
+      "source_document": "Consumer Protection (E-Commerce) Rules, 2020",
+      "parent_chunk_id": "ECOM_2020_R03",
+      "text_sha256": "6987eb8013656c8d1a0c8489abdeee303141e2975d6f9092e42adeb78b2ce1f7"
+    },
+    {
+      "row": 265,
+      "chunk_id": "ECOM_2020_R04_C01",
+      "chunk_type": "ecommerce_rule",
+      "source_document": "Consumer Protection (E-Commerce) Rules, 2020",
+      "parent_chunk_id": null,
+      "text_sha256": "d4c2c6c6093bd53af094d47e67142bed0bd3b4c6ad090847906e3136206a993c"
+    },
+    {
+      "row": 266,
+      "chunk_id": "ECOM_2020_R04_C02",
+      "chunk_type": "ecommerce_rule",
+      "source_document": "Consumer Protection (E-Commerce) Rules, 2020",
+      "parent_chunk_id": null,
+      "text_sha256": "ef2caa6ba5b9df5509b1b30e5aae480e597a8cd040fa6d530a2ddb481b695adf"
+    },
+    {
+      "row": 267,
+      "chunk_id": "ECOM_2020_R04_C03",
+      "chunk_type": "ecommerce_rule",
+      "source_document": "Consumer Protection (E-Commerce) Rules, 2020",
+      "parent_chunk_id": null,
+      "text_sha256": "c62ef06abe48b75f5860a574365bd57d3ea9bcf8e9df2457e70b12a03ca60cca"
+    },
+    {
+      "row": 268,
+      "chunk_id": "ECOM_2020_R04_C04",
+      "chunk_type": "ecommerce_rule",
+      "source_document": "Consumer Protection (E-Commerce) Rules, 2020",
+      "parent_chunk_id": null,
+      "text_sha256": "1041a6c60cc91f4d9ca7f407efa32c49fa37e23336d7e5503fcb48fb1b908c1b"
+    },
+    {
+      "row": 269,
+      "chunk_id": "ECOM_2020_R04_C05",
+      "chunk_type": "ecommerce_rule",
+      "source_document": "Consumer Protection (E-Commerce) Rules, 2020",
+      "parent_chunk_id": null,
+      "text_sha256": "31343c949b89623ecdf7a8c87679a3094a92d6ff1fe8bb24bc40f1fc5ed6ec41"
+    },
+    {
+      "row": 270,
+      "chunk_id": "ECOM_2020_R04_C06",
+      "chunk_type": "ecommerce_rule",
+      "source_document": "Consumer Protection (E-Commerce) Rules, 2020",
+      "parent_chunk_id": null,
+      "text_sha256": "fb6e7f0f9bd651b87b8f13b0d9727184d13600572f712f74bb29350474017667"
+    },
+    {
+      "row": 271,
+      "chunk_id": "ECOM_2020_R04_C07",
+      "chunk_type": "ecommerce_rule",
+      "source_document": "Consumer Protection (E-Commerce) Rules, 2020",
+      "parent_chunk_id": null,
+      "text_sha256": "3051c335e800034f0205f790327d9af80131bc65ab7e2ee42ad788890e123dd0"
+    },
+    {
+      "row": 272,
+      "chunk_id": "ECOM_2020_R04_C08",
+      "chunk_type": "ecommerce_rule",
+      "source_document": "Consumer Protection (E-Commerce) Rules, 2020",
+      "parent_chunk_id": null,
+      "text_sha256": "c8af93098f6702e4193ba5b11385459f0c632cbf93313003bcf773a6d74ac135"
+    },
+    {
+      "row": 273,
+      "chunk_id": "ECOM_2020_R05_C01",
+      "chunk_type": "ecommerce_rule_subsection",
+      "source_document": "Consumer Protection (E-Commerce) Rules, 2020",
+      "parent_chunk_id": null,
+      "text_sha256": "47445b55c12998bdc1a66de794d1178f7b0550fb35b2325d061b1846b0d76065"
+    },
+    {
+      "row": 274,
+      "chunk_id": "ECOM_2020_R05_C02",
+      "chunk_type": "ecommerce_rule_subsection",
+      "source_document": "Consumer Protection (E-Commerce) Rules, 2020",
+      "parent_chunk_id": null,
+      "text_sha256": "9d2e61758550b844fdfd5c987109667b9fef50eb886840094ec2f0e0f14317bb"
+    },
+    {
+      "row": 275,
+      "chunk_id": "ECOM_2020_R05_C03",
+      "chunk_type": "ecommerce_rule_subsection",
+      "source_document": "Consumer Protection (E-Commerce) Rules, 2020",
+      "parent_chunk_id": null,
+      "text_sha256": "457a2a327ef1775f5c99911c2e56b322cca5d089c0ea8040e731144c886e1962"
+    },
+    {
+      "row": 276,
+      "chunk_id": "ECOM_2020_R05_C04",
+      "chunk_type": "ecommerce_rule_subsection",
+      "source_document": "Consumer Protection (E-Commerce) Rules, 2020",
+      "parent_chunk_id": null,
+      "text_sha256": "b204c7fe8b9f3d6701fc85144556ae22250b07c8230af3514094e84e9e56a9ec"
+    },
+    {
+      "row": 277,
+      "chunk_id": "ECOM_2020_R05_C05",
+      "chunk_type": "ecommerce_rule_subsection",
+      "source_document": "Consumer Protection (E-Commerce) Rules, 2020",
+      "parent_chunk_id": null,
+      "text_sha256": "1fc5d63129fc573354ce605ecbeae8915cc8b334b7cb94ded7c772220d8c1b74"
+    },
+    {
+      "row": 278,
+      "chunk_id": "ECOM_2020_R05_C06",
+      "chunk_type": "ecommerce_rule_subsection",
+      "source_document": "Consumer Protection (E-Commerce) Rules, 2020",
+      "parent_chunk_id": null,
+      "text_sha256": "83d519e484bb9fd865e7bc3f834dc878165b14d4aeb1ef699c45b4121517cbf7"
+    },
+    {
+      "row": 279,
+      "chunk_id": "ECOM_2020_R05_C07",
+      "chunk_type": "ecommerce_rule_subsection",
+      "source_document": "Consumer Protection (E-Commerce) Rules, 2020",
+      "parent_chunk_id": null,
+      "text_sha256": "061314f80123d3d657bd76db9be0540a25ad4e84b4f0ae795898f692efc6a23c"
+    },
+    {
+      "row": 280,
+      "chunk_id": "ECOM_2020_R06_C01",
+      "chunk_type": "ecommerce_rule_subsection",
+      "source_document": "Consumer Protection (E-Commerce) Rules, 2020",
+      "parent_chunk_id": null,
+      "text_sha256": "2790056bbf77b0c302859267ef0d96a16ea0b61ba243e03d87b9b4a928ac5721"
+    },
+    {
+      "row": 281,
+      "chunk_id": "ECOM_2020_R06_C02",
+      "chunk_type": "ecommerce_rule_subsection",
+      "source_document": "Consumer Protection (E-Commerce) Rules, 2020",
+      "parent_chunk_id": null,
+      "text_sha256": "539c75f3064adea75ab8ac297f1509705c05afd2739c9832e0330fac017bc557"
+    },
+    {
+      "row": 282,
+      "chunk_id": "ECOM_2020_R06_C03",
+      "chunk_type": "ecommerce_rule_subsection",
+      "source_document": "Consumer Protection (E-Commerce) Rules, 2020",
+      "parent_chunk_id": null,
+      "text_sha256": "28a1e761cbefe0dc6b5bf12928e9f347d533cf230ba11bf3831098efc273e4b0"
+    },
+    {
+      "row": 283,
+      "chunk_id": "ECOM_2020_R06_C04",
+      "chunk_type": "ecommerce_rule_subsection",
+      "source_document": "Consumer Protection (E-Commerce) Rules, 2020",
+      "parent_chunk_id": null,
+      "text_sha256": "9703bca1b2216b08296cc343b4a537394666f20e4ce5c65903da77bc381db969"
+    },
+    {
+      "row": 284,
+      "chunk_id": "ECOM_2020_R06_C05",
+      "chunk_type": "ecommerce_rule_subsection",
+      "source_document": "Consumer Protection (E-Commerce) Rules, 2020",
+      "parent_chunk_id": null,
+      "text_sha256": "4f162000ec067d25bff737cd0cf7b05d7ef8c578ad5a72864a51144586a37194"
+    },
+    {
+      "row": 285,
+      "chunk_id": "ECOM_2020_R06_C06",
+      "chunk_type": "ecommerce_rule_subsection",
+      "source_document": "Consumer Protection (E-Commerce) Rules, 2020",
+      "parent_chunk_id": null,
+      "text_sha256": "fa84b42788f35445b8fde132120ed0183a02c4d338e6d5e7752036c06d15aa7c"
+    },
+    {
+      "row": 286,
+      "chunk_id": "ECOM_2020_R06_C07__V2EMB01",
+      "chunk_type": "ecommerce_rule_subsection",
+      "source_document": "Consumer Protection (E-Commerce) Rules, 2020",
+      "parent_chunk_id": "ECOM_2020_R06_C07",
+      "text_sha256": "173aa11bf01dff587548eea12fc5a5b6b94a78c3a7aaa9e0b1fd52b0e69a8a58"
+    },
+    {
+      "row": 287,
+      "chunk_id": "ECOM_2020_R06_C07__V2EMB02",
+      "chunk_type": "ecommerce_rule_subsection",
+      "source_document": "Consumer Protection (E-Commerce) Rules, 2020",
+      "parent_chunk_id": "ECOM_2020_R06_C07",
+      "text_sha256": "b9f2af5da367a7e62846566c1c8ed71fa5a48e5c4846e8b85f4cd9e0a5edc04d"
+    },
+    {
+      "row": 288,
+      "chunk_id": "ECOM_2020_R06_C08",
+      "chunk_type": "ecommerce_rule_subsection",
+      "source_document": "Consumer Protection (E-Commerce) Rules, 2020",
+      "parent_chunk_id": null,
+      "text_sha256": "9097f112da31f0d020603304d0c0f2b161671055b3b06d25ae38c08f4978e368"
+    },
+    {
+      "row": 289,
+      "chunk_id": "ECOM_2020_R07_C01",
+      "chunk_type": "legal_rule",
+      "source_document": "Consumer Protection (E-Commerce) Rules, 2020",
+      "parent_chunk_id": null,
+      "text_sha256": "a31c807c1cb71299c84c456fbc1fcb6da73def4fe2e698af919950bded625414"
+    },
+    {
+      "row": 290,
+      "chunk_id": "ECOM_2020_R07_C02",
+      "chunk_type": "legal_rule",
+      "source_document": "Consumer Protection (E-Commerce) Rules, 2020",
+      "parent_chunk_id": null,
+      "text_sha256": "ab280e46d3f362cb35e4ce31b8a513b08a88a6364b64584dc2482eb5e7a64a7c"
+    },
+    {
+      "row": 291,
+      "chunk_id": "ECOM_2020_R07_C03",
+      "chunk_type": "legal_rule",
+      "source_document": "Consumer Protection (E-Commerce) Rules, 2020",
+      "parent_chunk_id": null,
+      "text_sha256": "eab25c49c7f318a93bf338cb8975b123d847046db4df3e1679549618bd28efe3"
+    },
+    {
+      "row": 292,
+      "chunk_id": "ECOM_2020_R07_C04",
+      "chunk_type": "legal_rule",
+      "source_document": "Consumer Protection (E-Commerce) Rules, 2020",
+      "parent_chunk_id": null,
+      "text_sha256": "c786c7376917d6cd3d5371f8605f50613b3d8822e38b7488269ae5672018aead"
+    },
+    {
+      "row": 293,
+      "chunk_id": "ECOM_2020_R07_C05",
+      "chunk_type": "legal_rule",
+      "source_document": "Consumer Protection (E-Commerce) Rules, 2020",
+      "parent_chunk_id": null,
+      "text_sha256": "0ac2159295f4806130cf120b0ceddad8222db176d51a5ca190698d857bd1e75e"
+    },
+    {
+      "row": 294,
+      "chunk_id": "ECOM_2020_R07_C06",
+      "chunk_type": "legal_rule",
+      "source_document": "Consumer Protection (E-Commerce) Rules, 2020",
+      "parent_chunk_id": null,
+      "text_sha256": "bc7bcd571ce6d9776e3749fa515d7448d6ca415eb9dd8502dfbe4ef7b9fc8094"
+    },
+    {
+      "row": 295,
+      "chunk_id": "ECOM_2020_R07_C07",
+      "chunk_type": "legal_rule",
+      "source_document": "Consumer Protection (E-Commerce) Rules, 2020",
+      "parent_chunk_id": null,
+      "text_sha256": "c9b54d524b4a94920b1a91fa8953779a871d58daba13b2b76940f5cdb9ecbd9d"
+    },
+    {
+      "row": 296,
+      "chunk_id": "ECOM_2020_R08",
+      "chunk_type": "legal_rule",
+      "source_document": "Consumer Protection (E-Commerce) Rules, 2020",
+      "parent_chunk_id": null,
+      "text_sha256": "ce12337ffcc2a579beec6e4f17682484a8694d15de391c3f8c06df25e84864c7"
+    },
+    {
+      "row": 297,
+      "chunk_id": "CDRC_2020_R001",
+      "chunk_type": "consumer_commission_rule",
+      "source_document": "Consumer Protection (Consumer Disputes Redressal Commissions) Rules, 2020",
+      "parent_chunk_id": null,
+      "text_sha256": "da8f587d51bb8ad2c95eafbf3bd5b88f866c677f1855727cca12edd31680ade1"
+    },
+    {
+      "row": 298,
+      "chunk_id": "CDRC_2020_R002_DA_F",
+      "chunk_type": "consumer_commission_rule",
+      "source_document": "Consumer Protection (Consumer Disputes Redressal Commissions) Rules, 2020",
+      "parent_chunk_id": null,
+      "text_sha256": "d5e8304357b7eea597104a5a49c3b4267d35036647a6cbf8363ab7c33e772337"
+    },
+    {
+      "row": 299,
+      "chunk_id": "CDRC_2020_R002_DG_G",
+      "chunk_type": "consumer_commission_rule",
+      "source_document": "Consumer Protection (Consumer Disputes Redressal Commissions) Rules, 2020",
+      "parent_chunk_id": null,
+      "text_sha256": "913e6f8d4b4b2e4f7993465b6d00740b8213bd3516aea7ad6fdfb5d2b3188784"
+    },
+    {
+      "row": 300,
+      "chunk_id": "CDRC_2020_R002_DH_L",
+      "chunk_type": "consumer_commission_rule",
+      "source_document": "Consumer Protection (Consumer Disputes Redressal Commissions) Rules, 2020",
+      "parent_chunk_id": null,
+      "text_sha256": "94928e60527bcba41e1be17995911298cf7d363170c43955caf66d94d3b9782f"
+    },
+    {
+      "row": 301,
+      "chunk_id": "CDRC_2020_R002_S02",
+      "chunk_type": "consumer_commission_rule",
+      "source_document": "Consumer Protection (Consumer Disputes Redressal Commissions) Rules, 2020",
+      "parent_chunk_id": null,
+      "text_sha256": "7c62fc169375e58ec49e3c053367524d1257275d4d4169747276550218a8a055"
+    },
+    {
+      "row": 302,
+      "chunk_id": "CDRC_2020_R003",
+      "chunk_type": "consumer_commission_rule",
+      "source_document": "Consumer Protection (Consumer Disputes Redressal Commissions) Rules, 2020",
+      "parent_chunk_id": null,
+      "text_sha256": "07a3b4114f364edc81f710d2ebba8523cded8ec9834277d1ab4579bc6f3e5cee"
+    },
+    {
+      "row": 303,
+      "chunk_id": "CDRC_2020_R004",
+      "chunk_type": "consumer_commission_rule",
+      "source_document": "Consumer Protection (Consumer Disputes Redressal Commissions) Rules, 2020",
+      "parent_chunk_id": null,
+      "text_sha256": "8fd85263c7c23876e93a1d8c006316eb2e6534e575e407b2d2a3b315fe823e2e"
+    },
+    {
+      "row": 304,
+      "chunk_id": "CDRC_2020_R005",
+      "chunk_type": "consumer_commission_rule",
+      "source_document": "Consumer Protection (Consumer Disputes Redressal Commissions) Rules, 2020",
+      "parent_chunk_id": null,
+      "text_sha256": "ea20504451334a3b9d4d914a8cbb57e3b70cec9fb419c2205ce8bbb793ffb294"
+    },
+    {
+      "row": 305,
+      "chunk_id": "CDRC_2020_R006",
+      "chunk_type": "consumer_commission_rule",
+      "source_document": "Consumer Protection (Consumer Disputes Redressal Commissions) Rules, 2020",
+      "parent_chunk_id": null,
+      "text_sha256": "2875e4ee91944b64d84dabe008bb76b2902f9fc08e54c1879e1ec8fdda126731"
+    },
+    {
+      "row": 306,
+      "chunk_id": "CDRC_2020_R008",
+      "chunk_type": "consumer_commission_rule",
+      "source_document": "Consumer Protection (Consumer Disputes Redressal Commissions) Rules, 2020",
+      "parent_chunk_id": null,
+      "text_sha256": "92b89507acc6839bda50870acf0fd43c28ed6780f3d618eed084877f7a4b6888"
+    },
+    {
+      "row": 307,
+      "chunk_id": "CDRC_2020_R009_C01",
+      "chunk_type": "consumer_commission_rule",
+      "source_document": "Consumer Protection (Consumer Disputes Redressal Commissions) Rules, 2020",
+      "parent_chunk_id": null,
+      "text_sha256": "9f1c59812bfb874d23c0fe35a92be1d8bd022782c0b286e36072e19b111e8f54"
+    },
+    {
+      "row": 308,
+      "chunk_id": "CDRC_2020_R009_C04",
+      "chunk_type": "consumer_commission_rule",
+      "source_document": "Consumer Protection (Consumer Disputes Redressal Commissions) Rules, 2020",
+      "parent_chunk_id": null,
+      "text_sha256": "abadabf7d3d7d9eeccadda169fe3a42876a46d3427c7c64958bec94771fa602b"
+    },
+    {
+      "row": 309,
+      "chunk_id": "CDRC_2020_R009_C05",
+      "chunk_type": "consumer_commission_rule",
+      "source_document": "Consumer Protection (Consumer Disputes Redressal Commissions) Rules, 2020",
+      "parent_chunk_id": null,
+      "text_sha256": "b39e5cae6ac28a6d3636b2eee48e758a826a507036ea1f1273aadb07cdfb3c6c"
+    },
+    {
+      "row": 310,
+      "chunk_id": "CDRC_2020_R010_C01",
+      "chunk_type": "consumer_commission_rule",
+      "source_document": "Consumer Protection (Consumer Disputes Redressal Commissions) Rules, 2020",
+      "parent_chunk_id": null,
+      "text_sha256": "bee3217a4822874017f654ed421baebd53b5ede4304fb23e2b0804d5a32b740a"
+    },
+    {
+      "row": 311,
+      "chunk_id": "CDRC_2020_R010_C03",
+      "chunk_type": "consumer_commission_rule",
+      "source_document": "Consumer Protection (Consumer Disputes Redressal Commissions) Rules, 2020",
+      "parent_chunk_id": null,
+      "text_sha256": "074a130e2a5cbb873116d1ef8a834d4b64b72d1d952ed75f03077596eb023399"
+    },
+    {
+      "row": 312,
+      "chunk_id": "CDRC_2020_R011_C01",
+      "chunk_type": "consumer_commission_rule",
+      "source_document": "Consumer Protection (Consumer Disputes Redressal Commissions) Rules, 2020",
+      "parent_chunk_id": null,
+      "text_sha256": "f33ecae5effc9ae92220c61f0de194a325dd0cfe018a52c7306ea3af1e84c8c0"
+    },
+    {
+      "row": 313,
+      "chunk_id": "CDRC_2020_R011_C02",
+      "chunk_type": "consumer_commission_rule",
+      "source_document": "Consumer Protection (Consumer Disputes Redressal Commissions) Rules, 2020",
+      "parent_chunk_id": null,
+      "text_sha256": "d0920e6b6dd13de75d11ff72722f663255652c17e0257eefaa6aa650eb574b84"
+    },
+    {
+      "row": 314,
+      "chunk_id": "CDRC_2020_R011_C03",
+      "chunk_type": "consumer_commission_rule",
+      "source_document": "Consumer Protection (Consumer Disputes Redressal Commissions) Rules, 2020",
+      "parent_chunk_id": null,
+      "text_sha256": "ed425d74b700f474631d79be15904dc74625b7e5086891f36ab93ca05707f554"
+    },
+    {
+      "row": 315,
+      "chunk_id": "CDRC_2020_R011_C04",
+      "chunk_type": "consumer_commission_rule",
+      "source_document": "Consumer Protection (Consumer Disputes Redressal Commissions) Rules, 2020",
+      "parent_chunk_id": null,
+      "text_sha256": "4c43f9c1f19e6309c719e10604848d3e777c559858ecb82946164b8aef92751b"
+    },
+    {
+      "row": 316,
+      "chunk_id": "CDRC_2020_R011_C05",
+      "chunk_type": "consumer_commission_rule",
+      "source_document": "Consumer Protection (Consumer Disputes Redressal Commissions) Rules, 2020",
+      "parent_chunk_id": null,
+      "text_sha256": "3d005f8e30cf1552333737c656660ce9429d0ca2e21cd66ae9b490fb85fa46ec"
+    },
+    {
+      "row": 317,
+      "chunk_id": "CDRC_2020_R011_C06",
+      "chunk_type": "consumer_commission_rule",
+      "source_document": "Consumer Protection (Consumer Disputes Redressal Commissions) Rules, 2020",
+      "parent_chunk_id": null,
+      "text_sha256": "71b72360855cd3243cfe025dd094a7b46278879aaf1ce853c8bbf448263e97c8"
+    },
+    {
+      "row": 318,
+      "chunk_id": "CDRC_2020_R011_C09",
+      "chunk_type": "consumer_commission_rule",
+      "source_document": "Consumer Protection (Consumer Disputes Redressal Commissions) Rules, 2020",
+      "parent_chunk_id": null,
+      "text_sha256": "c05a5f06bcd0085a2f4d23ad8eb95a02ecc2fc83ce1a10438939596030e24b95"
+    },
+    {
+      "row": 319,
+      "chunk_id": "CDRC_2020_R011_C10",
+      "chunk_type": "consumer_commission_rule",
+      "source_document": "Consumer Protection (Consumer Disputes Redressal Commissions) Rules, 2020",
+      "parent_chunk_id": null,
+      "text_sha256": "de6b5e518450f8ae27c2bd110c833640bac74c583f62bbcee82fffd0a66f9a25"
+    },
+    {
+      "row": 320,
+      "chunk_id": "CDRC_2020_R011_C11",
+      "chunk_type": "consumer_commission_rule",
+      "source_document": "Consumer Protection (Consumer Disputes Redressal Commissions) Rules, 2020",
+      "parent_chunk_id": null,
+      "text_sha256": "fbdc804564d1eca01a46483cff40dc18d97c472e23c8b599dcfd04eedda19514"
+    },
+    {
+      "row": 321,
+      "chunk_id": "CDRC_2020_R012_C01",
+      "chunk_type": "consumer_commission_rule",
+      "source_document": "Consumer Protection (Consumer Disputes Redressal Commissions) Rules, 2020",
+      "parent_chunk_id": null,
+      "text_sha256": "722d7db020f41348028198ca0bd2108aa174e6724eadfc68f9db704699a39757"
+    },
+    {
+      "row": 322,
+      "chunk_id": "CDRC_2020_R012_C02",
+      "chunk_type": "consumer_commission_rule",
+      "source_document": "Consumer Protection (Consumer Disputes Redressal Commissions) Rules, 2020",
+      "parent_chunk_id": null,
+      "text_sha256": "e6f4e3c93819e198d5336a5fa4299ef819287bd5506f53fdd219371d483ad662"
+    },
+    {
+      "row": 323,
+      "chunk_id": "CDRC_2020_R012_C03",
+      "chunk_type": "consumer_commission_rule",
+      "source_document": "Consumer Protection (Consumer Disputes Redressal Commissions) Rules, 2020",
+      "parent_chunk_id": null,
+      "text_sha256": "17b16e8efd1a4dcad6cd9bf7e5bd8a3f21939df8250a3c746152498f09c4b62f"
+    },
+    {
+      "row": 324,
+      "chunk_id": "CDRC_2020_R012_C04",
+      "chunk_type": "consumer_commission_rule",
+      "source_document": "Consumer Protection (Consumer Disputes Redressal Commissions) Rules, 2020",
+      "parent_chunk_id": null,
+      "text_sha256": "0cc2790d62a4adc8c08d953befefc784e7e3fb3fa111df36265e52e2002f8a96"
+    },
+    {
+      "row": 325,
+      "chunk_id": "CDRC_2020_R012_C05",
+      "chunk_type": "consumer_commission_rule",
+      "source_document": "Consumer Protection (Consumer Disputes Redressal Commissions) Rules, 2020",
+      "parent_chunk_id": null,
+      "text_sha256": "064a2b6c5789d921c9dbd7b163a4e599e5833c34a634da5f74c9046069c659c8"
+    },
+    {
+      "row": 326,
+      "chunk_id": "CDRC_2020_R012_C06",
+      "chunk_type": "consumer_commission_rule",
+      "source_document": "Consumer Protection (Consumer Disputes Redressal Commissions) Rules, 2020",
+      "parent_chunk_id": null,
+      "text_sha256": "21237ce59e92fa47a62839adb52ac8fae584f51f1b4e823d26704c95d7ad35f6"
+    },
+    {
+      "row": 327,
+      "chunk_id": "CDRC_2020_R012_C07",
+      "chunk_type": "consumer_commission_rule",
+      "source_document": "Consumer Protection (Consumer Disputes Redressal Commissions) Rules, 2020",
+      "parent_chunk_id": null,
+      "text_sha256": "3f75e6f0f073ac5f42719a0c68fc2b6eca15ef88ee7861647d404151973b6ed4"
+    },
+    {
+      "row": 328,
+      "chunk_id": "CDRC_2020_R012_C08",
+      "chunk_type": "consumer_commission_rule",
+      "source_document": "Consumer Protection (Consumer Disputes Redressal Commissions) Rules, 2020",
+      "parent_chunk_id": null,
+      "text_sha256": "94d4f6312336409ffae3ebb2476f310e6c000c6951f8f924f619a42b07b92b4a"
+    },
+    {
+      "row": 329,
+      "chunk_id": "CDRC_2020_R012_C09",
+      "chunk_type": "consumer_commission_rule",
+      "source_document": "Consumer Protection (Consumer Disputes Redressal Commissions) Rules, 2020",
+      "parent_chunk_id": null,
+      "text_sha256": "2fa64f2c409ef3193c3cfd9691c9be2e51e3594ad029a657b70eb89bd9bd7177"
+    },
+    {
+      "row": 330,
+      "chunk_id": "CDRC_2020_R012_C10__V2EMB01",
+      "chunk_type": "consumer_commission_rule",
+      "source_document": "Consumer Protection (Consumer Disputes Redressal Commissions) Rules, 2020",
+      "parent_chunk_id": "CDRC_2020_R012_C10",
+      "text_sha256": "4ec288a1354e658c1acda4dfe81d1f1907173524972cc97ff354a5843c05bc6c"
+    },
+    {
+      "row": 331,
+      "chunk_id": "CDRC_2020_R012_C10__V2EMB02",
+      "chunk_type": "consumer_commission_rule",
+      "source_document": "Consumer Protection (Consumer Disputes Redressal Commissions) Rules, 2020",
+      "parent_chunk_id": "CDRC_2020_R012_C10",
+      "text_sha256": "dbd4043818b95cae4db061ea4a0112a9328f57931ea3548c45e23e86544f1043"
+    },
+    {
+      "row": 332,
+      "chunk_id": "CDRC_2020_R013",
+      "chunk_type": "consumer_commission_rule",
+      "source_document": "Consumer Protection (Consumer Disputes Redressal Commissions) Rules, 2020",
+      "parent_chunk_id": null,
+      "text_sha256": "c5d36634d8739325fc35df25029c291cdec3e6071832ac962543fb0262e779d8"
+    },
+    {
+      "row": 333,
+      "chunk_id": "CDRC_2020_R014_C01",
+      "chunk_type": "consumer_commission_rule",
+      "source_document": "Consumer Protection (Consumer Disputes Redressal Commissions) Rules, 2020",
+      "parent_chunk_id": null,
+      "text_sha256": "00b734c2e910c369d025aa5f2a3fb3a26eebcb0e670e8736bc43617f29e7a5d3"
+    },
+    {
+      "row": 334,
+      "chunk_id": "CDRC_2020_R014_C02",
+      "chunk_type": "consumer_commission_rule",
+      "source_document": "Consumer Protection (Consumer Disputes Redressal Commissions) Rules, 2020",
+      "parent_chunk_id": null,
+      "text_sha256": "d0920e6b6dd13de75d11ff72722f663255652c17e0257eefaa6aa650eb574b84"
+    },
+    {
+      "row": 335,
+      "chunk_id": "CDRC_2020_R014_C03",
+      "chunk_type": "consumer_commission_rule",
+      "source_document": "Consumer Protection (Consumer Disputes Redressal Commissions) Rules, 2020",
+      "parent_chunk_id": null,
+      "text_sha256": "3d3d9ae78e95099099d0d1f0ba2bd65deaee82bb6880fc2721e387a106004421"
+    },
+    {
+      "row": 336,
+      "chunk_id": "CDRC_2020_R014_C04",
+      "chunk_type": "consumer_commission_rule",
+      "source_document": "Consumer Protection (Consumer Disputes Redressal Commissions) Rules, 2020",
+      "parent_chunk_id": null,
+      "text_sha256": "4d8de0865be41d39632d376b24a830d278a1d3d5702efd1360ebe7b736115f59"
+    },
+    {
+      "row": 337,
+      "chunk_id": "CDRC_2020_R014_C05",
+      "chunk_type": "consumer_commission_rule",
+      "source_document": "Consumer Protection (Consumer Disputes Redressal Commissions) Rules, 2020",
+      "parent_chunk_id": null,
+      "text_sha256": "6f663e9bb10a34f0d6d42daac7ceac4de0afe6359eeb9979c4be2bb29d111e35"
+    },
+    {
+      "row": 338,
+      "chunk_id": "CDRC_2020_R014_C06",
+      "chunk_type": "consumer_commission_rule",
+      "source_document": "Consumer Protection (Consumer Disputes Redressal Commissions) Rules, 2020",
+      "parent_chunk_id": null,
+      "text_sha256": "9ce6629c175e66a9c0b48e84e4833f222cf21c27da40f0dcc2a81848663d0550"
+    },
+    {
+      "row": 339,
+      "chunk_id": "CDRC_2020_R014_C09",
+      "chunk_type": "consumer_commission_rule",
+      "source_document": "Consumer Protection (Consumer Disputes Redressal Commissions) Rules, 2020",
+      "parent_chunk_id": null,
+      "text_sha256": "37ce669bca7c602adc22ecca6814ecd3bb7cf295b3d6a16498d0fa92af04df56"
+    },
+    {
+      "row": 340,
+      "chunk_id": "CDRC_2020_R014_C10",
+      "chunk_type": "consumer_commission_rule",
+      "source_document": "Consumer Protection (Consumer Disputes Redressal Commissions) Rules, 2020",
+      "parent_chunk_id": null,
+      "text_sha256": "64e1ea8467051d89b954787d476c86bad5028fc4fc0f54363c9792e495843199"
+    },
+    {
+      "row": 341,
+      "chunk_id": "CDRC_2020_R015",
+      "chunk_type": "consumer_commission_rule",
+      "source_document": "Consumer Protection (Consumer Disputes Redressal Commissions) Rules, 2020",
+      "parent_chunk_id": null,
+      "text_sha256": "d42dd2ff713f9c252f114a60defe9d27e460d2c2d41bc5f93a212ab9830b6b07"
+    },
+    {
+      "row": 342,
+      "chunk_id": "CDRC_2020_R016",
+      "chunk_type": "consumer_commission_rule",
+      "source_document": "Consumer Protection (Consumer Disputes Redressal Commissions) Rules, 2020",
+      "parent_chunk_id": null,
+      "text_sha256": "93ec540f1fb6683bba1f5f61497379ce5ce77e11539708763d2a3b9b21c341e3"
+    },
+    {
+      "row": 343,
+      "chunk_id": "CDRC_2020_R017",
+      "chunk_type": "consumer_commission_rule",
+      "source_document": "Consumer Protection (Consumer Disputes Redressal Commissions) Rules, 2020",
+      "parent_chunk_id": null,
+      "text_sha256": "59198f43c955f36a5a13a1b9a869edc567c3d8606ac07a885d3e9ff08e6729a8"
+    },
+    {
+      "row": 344,
+      "chunk_id": "CDRC_2020_R018",
+      "chunk_type": "consumer_commission_rule",
+      "source_document": "Consumer Protection (Consumer Disputes Redressal Commissions) Rules, 2020",
+      "parent_chunk_id": null,
+      "text_sha256": "065d4dba117a68d373615ad1fb38a7769b16ae515d955e6f85545d01fbad79c0"
+    },
+    {
+      "row": 345,
+      "chunk_id": "CDRC_2020_R007_S01",
+      "chunk_type": "consumer_commission_rule",
+      "source_document": "Consumer Protection (Consumer Disputes Redressal Commissions) Rules, 2020",
+      "parent_chunk_id": null,
+      "text_sha256": "155585005b3b83c18d9fb0554c904619f6136b331115f7443c14653d3f907a95"
+    },
+    {
+      "row": 346,
+      "chunk_id": "CDRC_2020_R007_S02",
+      "chunk_type": "consumer_commission_rule",
+      "source_document": "Consumer Protection (Consumer Disputes Redressal Commissions) Rules, 2020",
+      "parent_chunk_id": null,
+      "text_sha256": "13924bff88bdc6270dc5e476a7c293be80b7a639a56f8dffaaba5717e85f19d0"
+    },
+    {
+      "row": 347,
+      "chunk_id": "CDRC_2020_R007_FEE_DISTRICT",
+      "chunk_type": "consumer_commission_fee_table",
+      "source_document": "Consumer Protection (Consumer Disputes Redressal Commissions) Rules, 2020",
+      "parent_chunk_id": null,
+      "text_sha256": "0b0891f03f095caa10f87c5fdc7ccf6cd5deb491a3e3aeb2f5364f64546b4291"
+    },
+    {
+      "row": 348,
+      "chunk_id": "CDRC_2020_R007_FEE_STATE",
+      "chunk_type": "consumer_commission_fee_table",
+      "source_document": "Consumer Protection (Consumer Disputes Redressal Commissions) Rules, 2020",
+      "parent_chunk_id": null,
+      "text_sha256": "3269191b297baf6acb1ec028673e704977639e87a9ccae0440474b24263b83ff"
+    },
+    {
+      "row": 349,
+      "chunk_id": "CDRC_2020_R007_FEE_NATIONAL",
+      "chunk_type": "consumer_commission_fee_table",
+      "source_document": "Consumer Protection (Consumer Disputes Redressal Commissions) Rules, 2020",
+      "parent_chunk_id": null,
+      "text_sha256": "8c58ac906fbee84dc693a143c8516f931e61e0c7ca1f1667b15678353262d2b6"
+    },
+    {
+      "row": 350,
+      "chunk_id": "CDRC_2020_SCHEDULE_I_S01",
+      "chunk_type": "consumer_commission_schedule",
+      "source_document": "Consumer Protection (Consumer Disputes Redressal Commissions) Rules, 2020",
+      "parent_chunk_id": null,
+      "text_sha256": "a731fc484cf88460a3cad069cce772182bd2fe0caa1f312ac0f4617eb4e83fd0"
+    },
+    {
+      "row": 351,
+      "chunk_id": "CDRC_2020_SCHEDULE_I_S02",
+      "chunk_type": "consumer_commission_schedule",
+      "source_document": "Consumer Protection (Consumer Disputes Redressal Commissions) Rules, 2020",
+      "parent_chunk_id": null,
+      "text_sha256": "06bcb5a86400234da81a28f6d47b5fdefccf6e2f859757634ab0e60bb7d005de"
+    },
+    {
+      "row": 352,
+      "chunk_id": "CDRC_2020_SCHEDULE_I_S03",
+      "chunk_type": "consumer_commission_schedule",
+      "source_document": "Consumer Protection (Consumer Disputes Redressal Commissions) Rules, 2020",
+      "parent_chunk_id": null,
+      "text_sha256": "863819f1183f19bdf1d598ea995d1495718e311a97056b739ddb8608b1299ec3"
+    },
+    {
+      "row": 353,
+      "chunk_id": "CDRC_2020_SCHEDULE_I_S04",
+      "chunk_type": "consumer_commission_schedule",
+      "source_document": "Consumer Protection (Consumer Disputes Redressal Commissions) Rules, 2020",
+      "parent_chunk_id": null,
+      "text_sha256": "0c168d843f20f026114acd3c108b3580c9024afc3e13e782a1a9735b5d0b714a"
+    },
+    {
+      "row": 354,
+      "chunk_id": "CDRC_AMENDMENT_2022_PREAMBLE",
+      "chunk_type": "legal_amendment",
+      "source_document": "Consumer Protection (Consumer Disputes Redressal Commissions) Rules, 2020",
+      "parent_chunk_id": null,
+      "text_sha256": "2f52d71a415e9f22f11e3a5f45638e31689125036d70d88ca855e384e2e7c5b6"
+    },
+    {
+      "row": 355,
+      "chunk_id": "CDRC_AMENDMENT_2022_FEE_DISTRICT",
+      "chunk_type": "consumer_commission_fee_amendment",
+      "source_document": "Consumer Protection (Consumer Disputes Redressal Commissions) Rules, 2020",
+      "parent_chunk_id": null,
+      "text_sha256": "5af0c538e0bcaf9855b143c16bf8d0b5075cc2717a3fd89cf38e66d956bce9fe"
+    },
+    {
+      "row": 356,
+      "chunk_id": "CDRC_AMENDMENT_2022_FEE_STATE",
+      "chunk_type": "consumer_commission_fee_amendment",
+      "source_document": "Consumer Protection (Consumer Disputes Redressal Commissions) Rules, 2020",
+      "parent_chunk_id": null,
+      "text_sha256": "874d14dd4c57e905b65cdfb37683a62e8b6d68271ce6d888376029ceb8b13272"
+    },
+    {
+      "row": 357,
+      "chunk_id": "CDRC_AMENDMENT_2022_FEE_NATIONAL",
+      "chunk_type": "consumer_commission_fee_amendment",
+      "source_document": "Consumer Protection (Consumer Disputes Redressal Commissions) Rules, 2020",
+      "parent_chunk_id": null,
+      "text_sha256": "73cd2cabada49277a39a8c32969177d5773571c00956b080fe1a84b0cb164ee8"
+    },
+    {
+      "row": 358,
+      "chunk_id": "CDRC_AMENDMENT_2023_PREAMBLE",
+      "chunk_type": "legal_amendment",
+      "source_document": "Consumer Protection (Consumer Disputes Redressal Commissions) Rules, 2020",
+      "parent_chunk_id": null,
+      "text_sha256": "2318f7ffb897f95c31523153d72837fbbd2d3176b31203d8b1d580dd1f61452c"
+    },
+    {
+      "row": 359,
+      "chunk_id": "CDRC_AMENDMENT_2023_FEE_R01_R05",
+      "chunk_type": "consumer_commission_fee_amendment",
+      "source_document": "Consumer Protection (Consumer Disputes Redressal Commissions) Rules, 2020",
+      "parent_chunk_id": null,
+      "text_sha256": "7862af4f1d26e758bf810f2fccf1c1d311bf933e46023143dd70219e80ad2f5b"
+    },
+    {
+      "row": 360,
+      "chunk_id": "CDRC_AMENDMENT_2023_FEE_R06_R11",
+      "chunk_type": "consumer_commission_fee_amendment",
+      "source_document": "Consumer Protection (Consumer Disputes Redressal Commissions) Rules, 2020",
+      "parent_chunk_id": null,
+      "text_sha256": "ddac636ef839077eb06d4707a4191d76df603844c4f76dd476e0aeacfa283010"
+    },
+    {
+      "row": 361,
+      "chunk_id": "GENERALQA_a597398f3582",
+      "chunk_type": "general_qa",
+      "source_document": "Grahak-Nyay GeneralQA",
+      "parent_chunk_id": null,
+      "text_sha256": "12890f5b82cd5f6d23e74e4d290569e592201d92359b273b04eac1bac65b8a77"
+    },
+    {
+      "row": 362,
+      "chunk_id": "GENERALQA_25740029bd77",
+      "chunk_type": "general_qa",
+      "source_document": "Grahak-Nyay GeneralQA",
+      "parent_chunk_id": null,
+      "text_sha256": "6cbb40bf50e5c3dd422f8849cd52990696244226142e5d6421c4350348a92323"
+    },
+    {
+      "row": 363,
+      "chunk_id": "GENERALQA_e197455ff636",
+      "chunk_type": "general_qa",
+      "source_document": "Grahak-Nyay GeneralQA",
+      "parent_chunk_id": null,
+      "text_sha256": "541addd15bd96327608a52f4f3d2b46cf6f1f58e19dd292d783beb60a9adaa94"
+    },
+    {
+      "row": 364,
+      "chunk_id": "GENERALQA_923ad489a57a",
+      "chunk_type": "general_qa",
+      "source_document": "Grahak-Nyay GeneralQA",
+      "parent_chunk_id": null,
+      "text_sha256": "91a622b88b026e8c73526de11c4b6d7149b89f366402fcecad681cc497eea46c"
+    },
+    {
+      "row": 365,
+      "chunk_id": "GENERALQA_403e56afd3a4",
+      "chunk_type": "general_qa",
+      "source_document": "Grahak-Nyay GeneralQA",
+      "parent_chunk_id": null,
+      "text_sha256": "ccbe058faedd1dcda5997668ec889df0e475d674618b6b27b40e80f09fda39b9"
+    },
+    {
+      "row": 366,
+      "chunk_id": "GENERALQA_1096f48f0af8",
+      "chunk_type": "general_qa",
+      "source_document": "Grahak-Nyay GeneralQA",
+      "parent_chunk_id": null,
+      "text_sha256": "d890b62ddcea2ebd8d66630cd1721bb8b03b40b9c5a8883982e714e054dff954"
+    },
+    {
+      "row": 367,
+      "chunk_id": "GENERALQA_0185097bd983",
+      "chunk_type": "general_qa",
+      "source_document": "Grahak-Nyay GeneralQA",
+      "parent_chunk_id": null,
+      "text_sha256": "82544b2e17984ffeb20f8f694ffa9c8abe3b4b85257b2d8a5b95d97194c1c3c3"
+    },
+    {
+      "row": 368,
+      "chunk_id": "GENERALQA_41fbae501da8",
+      "chunk_type": "general_qa",
+      "source_document": "Grahak-Nyay GeneralQA",
+      "parent_chunk_id": null,
+      "text_sha256": "a4800d19748dc65f65b935f48a6accaa3435eedef65390410fb72baa529ff565"
+    },
+    {
+      "row": 369,
+      "chunk_id": "GENERALQA_40694be5b12a__V2EMB01",
+      "chunk_type": "general_qa",
+      "source_document": "Grahak-Nyay GeneralQA",
+      "parent_chunk_id": "GENERALQA_40694be5b12a",
+      "text_sha256": "0c4015ce8e92acda93bfe506a397ead406ba7e85242fe242806f60fd8ba8e0e8"
+    },
+    {
+      "row": 370,
+      "chunk_id": "GENERALQA_40694be5b12a__V2EMB02",
+      "chunk_type": "general_qa",
+      "source_document": "Grahak-Nyay GeneralQA",
+      "parent_chunk_id": "GENERALQA_40694be5b12a",
+      "text_sha256": "68db1975d467f6b9bf6710feb2e4a2bc3c8db417192ed008defc288e22a221eb"
+    },
+    {
+      "row": 371,
+      "chunk_id": "GENERALQA_40694be5b12a__V2EMB03",
+      "chunk_type": "general_qa",
+      "source_document": "Grahak-Nyay GeneralQA",
+      "parent_chunk_id": "GENERALQA_40694be5b12a",
+      "text_sha256": "b3392ef9b78c36b5776b2c979d79b60da17a8b86ebe2753bfd34a1f0b4687b24"
+    },
+    {
+      "row": 372,
+      "chunk_id": "GENERALQA_f4394a21304c",
+      "chunk_type": "general_qa",
+      "source_document": "Grahak-Nyay GeneralQA",
+      "parent_chunk_id": null,
+      "text_sha256": "329332ed24da98b8749d05940b20df0c9b3dfb43b03d271b37cdcdbf99e656e2"
+    },
+    {
+      "row": 373,
+      "chunk_id": "GENERALQA_78783e680769",
+      "chunk_type": "general_qa",
+      "source_document": "Grahak-Nyay GeneralQA",
+      "parent_chunk_id": null,
+      "text_sha256": "8f40c75f5d7c8d3434133b3395c98cee3a2c5d4b9f49b2736cd51b786145b625"
+    },
+    {
+      "row": 374,
+      "chunk_id": "GENERALQA_5bf76fd79023",
+      "chunk_type": "general_qa",
+      "source_document": "Grahak-Nyay GeneralQA",
+      "parent_chunk_id": null,
+      "text_sha256": "9c14c1a6e24326f355e041ac4096984de58350ec36f5f851a340c1d13a331474"
+    },
+    {
+      "row": 375,
+      "chunk_id": "GENERALQA_58b58ac9da9c",
+      "chunk_type": "general_qa",
+      "source_document": "Grahak-Nyay GeneralQA",
+      "parent_chunk_id": null,
+      "text_sha256": "a6b306827297bc7171ae8d831fff215f93fcfc29ad62f04453114bf1da060232"
+    },
+    {
+      "row": 376,
+      "chunk_id": "GENERALQA_a57e1a0af5fc",
+      "chunk_type": "general_qa",
+      "source_document": "Grahak-Nyay GeneralQA",
+      "parent_chunk_id": null,
+      "text_sha256": "14b7c8bcaa82ff9a6bd984084413555622d358007c51963572fdc0452e595aa7"
+    },
+    {
+      "row": 377,
+      "chunk_id": "GENERALQA_baa797a27d9b",
+      "chunk_type": "general_qa",
+      "source_document": "Grahak-Nyay GeneralQA",
+      "parent_chunk_id": null,
+      "text_sha256": "af3ecec7e886f74c65cddfa53f8adb4f0508422bf71ff0f4f5564bf52649897e"
+    },
+    {
+      "row": 378,
+      "chunk_id": "GENERALQA_9a9547ff6d75",
+      "chunk_type": "general_qa",
+      "source_document": "Grahak-Nyay GeneralQA",
+      "parent_chunk_id": null,
+      "text_sha256": "d4fe6c6bba1faca02752b6a0b44ef59a58d9c025e09c25a5caf1a74b2cb47dfa"
+    },
+    {
+      "row": 379,
+      "chunk_id": "GENERALQA_e038419b1fd1",
+      "chunk_type": "general_qa",
+      "source_document": "Grahak-Nyay GeneralQA",
+      "parent_chunk_id": null,
+      "text_sha256": "d946531704688f458f1422eeede271aeb0445b379547d9d0d0e17ac518a9b8c6"
+    },
+    {
+      "row": 380,
+      "chunk_id": "GENERALQA_c675827f54ba__V2EMB01",
+      "chunk_type": "general_qa",
+      "source_document": "Grahak-Nyay GeneralQA",
+      "parent_chunk_id": "GENERALQA_c675827f54ba",
+      "text_sha256": "e65b802bf9adbde1a5858b6eca377b70419d647df8872480a92fc7b43796bfd3"
+    },
+    {
+      "row": 381,
+      "chunk_id": "GENERALQA_c675827f54ba__V2EMB02",
+      "chunk_type": "general_qa",
+      "source_document": "Grahak-Nyay GeneralQA",
+      "parent_chunk_id": "GENERALQA_c675827f54ba",
+      "text_sha256": "5f09e6d3ce1fccce5918c869d91752fe68e00812cd125283310490a955d461dd"
+    },
+    {
+      "row": 382,
+      "chunk_id": "GENERALQA_905fe412577a",
+      "chunk_type": "general_qa",
+      "source_document": "Grahak-Nyay GeneralQA",
+      "parent_chunk_id": null,
+      "text_sha256": "fbccbcdc0c6349fcd45bd93f3aaeb71ec4286de268a0f6660f14d45c852e3601"
+    },
+    {
+      "row": 383,
+      "chunk_id": "GENERALQA_9b7de7aa6948__V2EMB01",
+      "chunk_type": "general_qa",
+      "source_document": "Grahak-Nyay GeneralQA",
+      "parent_chunk_id": "GENERALQA_9b7de7aa6948",
+      "text_sha256": "fd7b044a29fefbf3177d6bfb2ce6eb7bdce286a639f3d678d0293c9501f8123b"
+    },
+    {
+      "row": 384,
+      "chunk_id": "GENERALQA_9b7de7aa6948__V2EMB02",
+      "chunk_type": "general_qa",
+      "source_document": "Grahak-Nyay GeneralQA",
+      "parent_chunk_id": "GENERALQA_9b7de7aa6948",
+      "text_sha256": "eccfe19ec37c4b7044aedf5f21fe42baace12355e8e06cd99754e138791ea0e2"
+    },
+    {
+      "row": 385,
+      "chunk_id": "GENERALQA_d483f00a2bcf",
+      "chunk_type": "general_qa",
+      "source_document": "Grahak-Nyay GeneralQA",
+      "parent_chunk_id": null,
+      "text_sha256": "bf193af34d110b90860fc62b67febcb040cb2dfc65d51918b815d039701bacd2"
+    },
+    {
+      "row": 386,
+      "chunk_id": "GENERALQA_13581085100d",
+      "chunk_type": "general_qa",
+      "source_document": "Grahak-Nyay GeneralQA",
+      "parent_chunk_id": null,
+      "text_sha256": "2deeb5ceeeddb2ed6f4e8401f1ffbc0100cc8a19eed444df4bff24948c14465b"
+    },
+    {
+      "row": 387,
+      "chunk_id": "GENERALQA_56000b9a12ca",
+      "chunk_type": "general_qa",
+      "source_document": "Grahak-Nyay GeneralQA",
+      "parent_chunk_id": null,
+      "text_sha256": "ffc37e385b2e0637eab83bb36645d13cd6b114d346b825a36c70955083c68814"
+    },
+    {
+      "row": 388,
+      "chunk_id": "GENERALQA_71cac7c4d3c6",
+      "chunk_type": "general_qa",
+      "source_document": "Grahak-Nyay GeneralQA",
+      "parent_chunk_id": null,
+      "text_sha256": "7f71891f30a29254c26b079e913f595ae40b472b880d136d16bcd5b9b9b06ab9"
+    },
+    {
+      "row": 389,
+      "chunk_id": "GENERALQA_c22a642ac2ad",
+      "chunk_type": "general_qa",
+      "source_document": "Grahak-Nyay GeneralQA",
+      "parent_chunk_id": null,
+      "text_sha256": "9b26fe0b23939303d82c94292df6dac37d7c71661baa3144a05c31723a29e99a"
+    },
+    {
+      "row": 390,
+      "chunk_id": "GENERALQA_0e81e25cd7d8__V2EMB01",
+      "chunk_type": "general_qa",
+      "source_document": "Grahak-Nyay GeneralQA",
+      "parent_chunk_id": "GENERALQA_0e81e25cd7d8",
+      "text_sha256": "2f52fbba1841659a912cc20c33f5367b28555b9a46f213451f89e083f3c1c9d3"
+    },
+    {
+      "row": 391,
+      "chunk_id": "GENERALQA_0e81e25cd7d8__V2EMB02",
+      "chunk_type": "general_qa",
+      "source_document": "Grahak-Nyay GeneralQA",
+      "parent_chunk_id": "GENERALQA_0e81e25cd7d8",
+      "text_sha256": "0ea2ef045b8b5f3ec515afd916cc04aa251c1c238c5b0a2b1031b280bea5df83"
+    },
+    {
+      "row": 392,
+      "chunk_id": "GENERALQA_0cd927b4627f__V2EMB01",
+      "chunk_type": "general_qa",
+      "source_document": "Grahak-Nyay GeneralQA",
+      "parent_chunk_id": "GENERALQA_0cd927b4627f",
+      "text_sha256": "616fd8212e1d7f065fca2dbc9c7faed17c9049f1c288d055f4363bdfc02840f7"
+    },
+    {
+      "row": 393,
+      "chunk_id": "GENERALQA_0cd927b4627f__V2EMB02",
+      "chunk_type": "general_qa",
+      "source_document": "Grahak-Nyay GeneralQA",
+      "parent_chunk_id": "GENERALQA_0cd927b4627f",
+      "text_sha256": "b0a3cb4dc004c56a8b6028e0a4012d307c67679d9b1a47649c0e786db3eab015"
+    },
+    {
+      "row": 394,
+      "chunk_id": "GENERALQA_2e866b41b08d",
+      "chunk_type": "general_qa",
+      "source_document": "Grahak-Nyay GeneralQA",
+      "parent_chunk_id": null,
+      "text_sha256": "3cea130eb61cebed6b0e462f01cf8d5284c6263c8085ac3320696736526c8d33"
+    },
+    {
+      "row": 395,
+      "chunk_id": "GENERALQA_f8d3bca46bb8",
+      "chunk_type": "general_qa",
+      "source_document": "Grahak-Nyay GeneralQA",
+      "parent_chunk_id": null,
+      "text_sha256": "98f6d9adc3aca8908c13f06d2e8f80905acf096afc7d2547effa18f185b8e728"
+    },
+    {
+      "row": 396,
+      "chunk_id": "GENERALQA_1e4d2d2523bf__V2EMB01",
+      "chunk_type": "general_qa",
+      "source_document": "Grahak-Nyay GeneralQA",
+      "parent_chunk_id": "GENERALQA_1e4d2d2523bf",
+      "text_sha256": "d1d3ea526badca491fb3502aeea5126d11519b3182c354a2edd8f016bc01eaea"
+    },
+    {
+      "row": 397,
+      "chunk_id": "GENERALQA_1e4d2d2523bf__V2EMB02",
+      "chunk_type": "general_qa",
+      "source_document": "Grahak-Nyay GeneralQA",
+      "parent_chunk_id": "GENERALQA_1e4d2d2523bf",
+      "text_sha256": "aaccb098003eb1e807414a3c47cb61f1496f81f2b5e799b897df9b033b3fea22"
+    },
+    {
+      "row": 398,
+      "chunk_id": "GENERALQA_3bd041a3444a",
+      "chunk_type": "general_qa",
+      "source_document": "Grahak-Nyay GeneralQA",
+      "parent_chunk_id": null,
+      "text_sha256": "7df7fd3e3cc4c37a5edc85495426b89ee9827e2a2703bceb9abb83456b9dc6dd"
+    },
+    {
+      "row": 399,
+      "chunk_id": "GENERALQA_d793cf1be1a1__V2EMB01",
+      "chunk_type": "general_qa",
+      "source_document": "Grahak-Nyay GeneralQA",
+      "parent_chunk_id": "GENERALQA_d793cf1be1a1",
+      "text_sha256": "17c98f7d3c577e6666d2b3cd030abaa66fb2d8df7fb5ff39127d100a0f9e4f74"
+    },
+    {
+      "row": 400,
+      "chunk_id": "GENERALQA_d793cf1be1a1__V2EMB02",
+      "chunk_type": "general_qa",
+      "source_document": "Grahak-Nyay GeneralQA",
+      "parent_chunk_id": "GENERALQA_d793cf1be1a1",
+      "text_sha256": "9f7383b18f66c3db0915ebd855dfbecc12a8c43487357a0b312542afa0fa21d3"
+    },
+    {
+      "row": 401,
+      "chunk_id": "GENERALQA_5417fd7cd2ba",
+      "chunk_type": "general_qa",
+      "source_document": "Grahak-Nyay GeneralQA",
+      "parent_chunk_id": null,
+      "text_sha256": "9599edf56e51d69dd57721e70a7e8d23455726647871d8f44d8b019a0116e93e"
+    },
+    {
+      "row": 402,
+      "chunk_id": "GENERALQA_9e48b62faa2e",
+      "chunk_type": "general_qa",
+      "source_document": "Grahak-Nyay GeneralQA",
+      "parent_chunk_id": null,
+      "text_sha256": "5a4c1106e78d5096658428b7e42f94a599fddb6da813750380d6ddce8e194905"
+    },
+    {
+      "row": 403,
+      "chunk_id": "GENERALQA_34464e0cf63f",
+      "chunk_type": "general_qa",
+      "source_document": "Grahak-Nyay GeneralQA",
+      "parent_chunk_id": null,
+      "text_sha256": "09d08feb425d61e55c822f5e273a8a7b60aaa6c0d13dd64a6f3cd92751c86c35"
+    },
+    {
+      "row": 404,
+      "chunk_id": "GENERALQA_615fa5f36d63",
+      "chunk_type": "general_qa",
+      "source_document": "Grahak-Nyay GeneralQA",
+      "parent_chunk_id": null,
+      "text_sha256": "93553baed82287b9fb1b004510e72fe9633c5ab0c6ea2f3d844f49b12a646be7"
+    },
+    {
+      "row": 405,
+      "chunk_id": "GENERALQA_f71825deaa67",
+      "chunk_type": "general_qa",
+      "source_document": "Grahak-Nyay GeneralQA",
+      "parent_chunk_id": null,
+      "text_sha256": "8007c99e468ba4e2ef4145c99c6c5b97713dae6f095f09ce15fe42b49e79ceb3"
+    },
+    {
+      "row": 406,
+      "chunk_id": "GENERALQA_646a476a82cb",
+      "chunk_type": "general_qa",
+      "source_document": "Grahak-Nyay GeneralQA",
+      "parent_chunk_id": null,
+      "text_sha256": "af2d751afceae8928b45d9a83fe170775f889f9db6c7cb8d79595a0c9fe69644"
+    },
+    {
+      "row": 407,
+      "chunk_id": "GENERALQA_85cf8a425403__V2EMB01",
+      "chunk_type": "general_qa",
+      "source_document": "Grahak-Nyay GeneralQA",
+      "parent_chunk_id": "GENERALQA_85cf8a425403",
+      "text_sha256": "c9e025256202c7705fc2496b875c52d67a5587c715f5b7abf6e53f441c3ed3ff"
+    },
+    {
+      "row": 408,
+      "chunk_id": "GENERALQA_85cf8a425403__V2EMB02",
+      "chunk_type": "general_qa",
+      "source_document": "Grahak-Nyay GeneralQA",
+      "parent_chunk_id": "GENERALQA_85cf8a425403",
+      "text_sha256": "f612661633d514e5f71a1c03c0cac914e2739ad4a167def2e59f85850cb44479"
+    },
+    {
+      "row": 409,
+      "chunk_id": "GENERALQA_48fae1762cbe",
+      "chunk_type": "general_qa",
+      "source_document": "Grahak-Nyay GeneralQA",
+      "parent_chunk_id": null,
+      "text_sha256": "f084b02451a51eeb9dec7cca97eaa76527a423c4a390655158a7643166adc150"
+    },
+    {
+      "row": 410,
+      "chunk_id": "GENERALQA_a45d4e4f5fea__V2EMB01",
+      "chunk_type": "general_qa",
+      "source_document": "Grahak-Nyay GeneralQA",
+      "parent_chunk_id": "GENERALQA_a45d4e4f5fea",
+      "text_sha256": "d1726d8b5c2327921075a688f8d8679115655ebd3ec6381f39cbe5be35c74fb6"
+    },
+    {
+      "row": 411,
+      "chunk_id": "GENERALQA_a45d4e4f5fea__V2EMB02",
+      "chunk_type": "general_qa",
+      "source_document": "Grahak-Nyay GeneralQA",
+      "parent_chunk_id": "GENERALQA_a45d4e4f5fea",
+      "text_sha256": "a8e395f65a48ebf75552caa0847fa97b7386362aa4d020c6b491203b54b833a5"
+    },
+    {
+      "row": 412,
+      "chunk_id": "GENERALQA_602531a0dd19",
+      "chunk_type": "general_qa",
+      "source_document": "Grahak-Nyay GeneralQA",
+      "parent_chunk_id": null,
+      "text_sha256": "f14957d2e25fb2b5f6c04025172982c6ad95c819638753bfa6b252ed9deaee1b"
+    },
+    {
+      "row": 413,
+      "chunk_id": "GENERALQA_5f79de5bfc79",
+      "chunk_type": "general_qa",
+      "source_document": "Grahak-Nyay GeneralQA",
+      "parent_chunk_id": null,
+      "text_sha256": "9d23884d432267048486f6fa32504d5e71fcb0bead19eaa159765f1023c5fb49"
+    },
+    {
+      "row": 414,
+      "chunk_id": "GENERALQA_a2c5e1f82e56",
+      "chunk_type": "general_qa",
+      "source_document": "Grahak-Nyay GeneralQA",
+      "parent_chunk_id": null,
+      "text_sha256": "de73fea070042f9cbc2e8b8306df138fda25660a69d923c4b51c04744711dc6d"
+    },
+    {
+      "row": 415,
+      "chunk_id": "GENERALQA_decdb70a633d",
+      "chunk_type": "general_qa",
+      "source_document": "Grahak-Nyay GeneralQA",
+      "parent_chunk_id": null,
+      "text_sha256": "0dc7d24d710822c0203541d574cd45b0494a00d5742afda5943fe0550fae31b7"
+    },
+    {
+      "row": 416,
+      "chunk_id": "GENERALQA_733095494d43__V2EMB01",
+      "chunk_type": "general_qa",
+      "source_document": "Grahak-Nyay GeneralQA",
+      "parent_chunk_id": "GENERALQA_733095494d43",
+      "text_sha256": "ee6330da093f71f97f36e57c56c10c5fea892daa731ffc69a1b7208186110f3d"
+    },
+    {
+      "row": 417,
+      "chunk_id": "GENERALQA_733095494d43__V2EMB02",
+      "chunk_type": "general_qa",
+      "source_document": "Grahak-Nyay GeneralQA",
+      "parent_chunk_id": "GENERALQA_733095494d43",
+      "text_sha256": "9fa39e36dd8245ab92a7628481d671ed72a5987c2610fc6af9c0c99f7b5f9db2"
+    },
+    {
+      "row": 418,
+      "chunk_id": "GENERALQA_2d8eabeef14a__V2EMB01",
+      "chunk_type": "general_qa",
+      "source_document": "Grahak-Nyay GeneralQA",
+      "parent_chunk_id": "GENERALQA_2d8eabeef14a",
+      "text_sha256": "a543788453fcea57d9be474b0e43423a3e8bd32edca33db0dd1f0b25e7d41ff9"
+    },
+    {
+      "row": 419,
+      "chunk_id": "GENERALQA_2d8eabeef14a__V2EMB02",
+      "chunk_type": "general_qa",
+      "source_document": "Grahak-Nyay GeneralQA",
+      "parent_chunk_id": "GENERALQA_2d8eabeef14a",
+      "text_sha256": "16f911ad4aa0872054a16488d2fe777ade29404ce11f4a053c2f8764b395b02b"
+    },
+    {
+      "row": 420,
+      "chunk_id": "GENERALQA_2d8eabeef14a__V2EMB03",
+      "chunk_type": "general_qa",
+      "source_document": "Grahak-Nyay GeneralQA",
+      "parent_chunk_id": "GENERALQA_2d8eabeef14a",
+      "text_sha256": "9630da50eb591c1248b0579d1d7a731b9dce930f37d649b2f77c1d420ee34ee9"
+    },
+    {
+      "row": 421,
+      "chunk_id": "GENERALQA_5ae30df826ad__V2EMB01",
+      "chunk_type": "general_qa",
+      "source_document": "Grahak-Nyay GeneralQA",
+      "parent_chunk_id": "GENERALQA_5ae30df826ad",
+      "text_sha256": "121487f7721ef8e4ad2ceb501e696df5d366e5616d3e3d670cc69b90d9a78001"
+    },
+    {
+      "row": 422,
+      "chunk_id": "GENERALQA_5ae30df826ad__V2EMB02",
+      "chunk_type": "general_qa",
+      "source_document": "Grahak-Nyay GeneralQA",
+      "parent_chunk_id": "GENERALQA_5ae30df826ad",
+      "text_sha256": "66230482abb1bcd6ff2d4f6d20d302b22b421fbe6c892231874b8161a6ad2c6a"
+    },
+    {
+      "row": 423,
+      "chunk_id": "GENERALQA_c683b0cff5de",
+      "chunk_type": "general_qa",
+      "source_document": "Grahak-Nyay GeneralQA",
+      "parent_chunk_id": null,
+      "text_sha256": "cedb79379f71e3040fdb2252465462c9da9074ac1598283bb6a5307e1f2d6850"
+    },
+    {
+      "row": 424,
+      "chunk_id": "GENERALQA_0309685b8c73",
+      "chunk_type": "general_qa",
+      "source_document": "Grahak-Nyay GeneralQA",
+      "parent_chunk_id": null,
+      "text_sha256": "c23aca975b06b4438ad9835700c5159d9fd378d766c092773cf4603f433c0e6c"
+    },
+    {
+      "row": 425,
+      "chunk_id": "GENERALQA_0ed11dd494e7",
+      "chunk_type": "general_qa",
+      "source_document": "Grahak-Nyay GeneralQA",
+      "parent_chunk_id": null,
+      "text_sha256": "1de055218f764c0790b8e718f1dde9a7caf842a6a2a29489baaf253c7b3a51b6"
+    },
+    {
+      "row": 426,
+      "chunk_id": "GENERALQA_7985323aaae8",
+      "chunk_type": "general_qa",
+      "source_document": "Grahak-Nyay GeneralQA",
+      "parent_chunk_id": null,
+      "text_sha256": "32282f04ac852e20bfe6c692a51deaf875680563426dee89229caa33572de3a1"
+    },
+    {
+      "row": 427,
+      "chunk_id": "GENERALQA_92a473980320",
+      "chunk_type": "general_qa",
+      "source_document": "Grahak-Nyay GeneralQA",
+      "parent_chunk_id": null,
+      "text_sha256": "dd6ba2300968de887ef3c840a5ded1228cd98dc6e248b27e260369568f55177f"
+    },
+    {
+      "row": 428,
+      "chunk_id": "GENERALQA_e17a90c39c39",
+      "chunk_type": "general_qa",
+      "source_document": "Grahak-Nyay GeneralQA",
+      "parent_chunk_id": null,
+      "text_sha256": "9c105b0b4f45205af1839df9fd3eb4274e0bdd420387bd15b329514886650e25"
+    },
+    {
+      "row": 429,
+      "chunk_id": "GENERALQA_2634b20f725b",
+      "chunk_type": "general_qa",
+      "source_document": "Grahak-Nyay GeneralQA",
+      "parent_chunk_id": null,
+      "text_sha256": "6b79344e0c26fa3b37ca10398b12da40dee7cf5397cb43808f13684674c6b137"
+    },
+    {
+      "row": 430,
+      "chunk_id": "GENERALQA_efbb53759c1e",
+      "chunk_type": "general_qa",
+      "source_document": "Grahak-Nyay GeneralQA",
+      "parent_chunk_id": null,
+      "text_sha256": "fab06a5be72adc53dc23bf201ceda4afbda205751c8df0bc527381ee6c962cbd"
+    }
+  ]
+}
