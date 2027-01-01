@@ -22,6 +22,10 @@ if str(SCRIPTS_DIR) not in sys.path:
 import test_retrieval_to_generation_interactive_corrected_v8_final as v8
 
 from backend.app.services.query_expansion import build_retrieval_queries
+from backend.app.services.llm_retry import call_with_retry
+
+# Raised by the frozen V8 evidence selector when no primary statute is found.
+NO_PRIMARY_SOURCE_MARKER = "No primary legal source selected"
 
 
 # ============================================================
@@ -159,6 +163,68 @@ def sanitize_mrp_claims(generated: dict, evidence: list):
 # MAIN AI RESPONSE FUNCTION
 # ============================================================
 
+def _insufficient_source_response(
+    *,
+    question: str,
+    queries: list[str],
+    fused_count: int,
+    reranked_count: int,
+    retrieval_details: Any,
+    retrieval_time: float,
+    reranking_time: float,
+    total_seconds: float,
+) -> dict[str, Any]:
+    """Structured answer for complaints with no matching primary statute."""
+
+    return {
+        "answer": {
+            "practical_steps": [
+                "Keep the bill or invoice, order confirmation, warranty "
+                "card, photos, and all written communication with the seller "
+                "or service provider.",
+                "Describe the product or service, the problem, and the "
+                "seller's response in more detail, then ask again so the "
+                "system can look for applicable provisions.",
+            ],
+            "legal_claims": [],
+            "missing_information": [
+                "The complaint does not yet describe a specific defect, "
+                "deficiency, unfair trade practice, or other issue that "
+                "matches a provision in the knowledge base.",
+            ],
+            "limitations": [
+                "No primary legal provision in the knowledge base matched "
+                "this complaint, so no legal conclusion is given.",
+                "AI-generated legal guidance is preliminary information, not "
+                "a substitute for advice from a qualified advocate.",
+            ],
+        },
+        "evidence": [],
+        "citation_audit": {},
+        "evidence_coverage": {"covered": [], "missing": [], "no_primary_source": True},
+        "mrp_quality_audit": {"applied": False, "reason": "No primary source matched"},
+        "retrieval_metadata": {
+            "retrieval_queries": queries,
+            "retrieval_details": v8.json_safe(retrieval_details),
+            "fused_candidate_count": fused_count,
+            "reranked_candidate_count": reranked_count,
+            "selected_evidence_count": 0,
+        },
+        "generation_metadata": {},
+        "performance": {
+            "retrieval_seconds": round(retrieval_time, 2),
+            "reranking_seconds": round(reranking_time, 2),
+            "total_seconds": round(total_seconds, 2),
+        },
+        "limitations": [
+            "No primary legal source matched; the answer is a request for more facts.",
+        ],
+        "pipeline_version": "V8_FINAL",
+        "model": v8.LLM_MODEL,
+        "semantic_support_verified": False,
+    }
+
+
 def generate_legal_response(question: str) -> dict[str, Any]:
     """
     Execute the frozen V8 retrieval-to-generation pipeline.
@@ -230,15 +296,32 @@ def generate_legal_response(question: str) -> dict[str, Any]:
         # STEP 3: EVIDENCE SELECTION
         # ----------------------------------------------------
 
-        (
-            evidence,
-            applicability_skipped,
-            evidence_coverage
-        ) = v8.select_evidence(
-            full_reranked,
-            question,
-            _kb_lookup
-        )
+        try:
+            (
+                evidence,
+                applicability_skipped,
+                evidence_coverage
+            ) = v8.select_evidence(
+                full_reranked,
+                question,
+                _kb_lookup
+            )
+        except RuntimeError as exc:
+            if NO_PRIMARY_SOURCE_MARKER not in str(exc):
+                raise
+
+            # No statute matched this complaint. Answer safely instead of
+            # failing the request; no legal claims are generated.
+            return _insufficient_source_response(
+                question=question,
+                queries=queries,
+                fused_count=len(fused),
+                reranked_count=len(full_reranked),
+                retrieval_details=retrieval_details,
+                retrieval_time=retrieval_time,
+                reranking_time=reranking_time,
+                total_seconds=time.time() - total_start,
+            )
         # ----------------------------------------------------
         # SUPPLEMENTARY SECTION 39 REMEDY EVIDENCE
         # ----------------------------------------------------
@@ -303,7 +386,8 @@ def generate_legal_response(question: str) -> dict[str, Any]:
         (
             generated_raw,
             generation_usage
-        ) = v8.call_llm(
+        ) = call_with_retry(
+            v8.call_llm,
             question,
             evidence,
             evidence_coverage

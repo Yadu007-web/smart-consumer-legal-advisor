@@ -43,7 +43,9 @@ if str(ROOT) not in sys.path:
 
 import test_retrieval_to_generation_interactive_corrected_v8_final as v8
 from backend.app.services.query_expansion import build_retrieval_queries
+from backend.app.services.llm_retry import call_with_retry
 
+NO_PRIMARY_SOURCE_MARKER = "No primary legal source selected"
 SUPPLEMENTARY_REMEDY_IDS = ["CPA_2019_S039_C01", "CPA_2019_S039_C02"]
 REMEDY_INTENTS = {"product_defect_issue", "service_issue", "warranty_issue"}
 
@@ -124,6 +126,8 @@ def score_case(case, strategy, components, live=False):
         "queries": queries,
     }
 
+    fused, full_reranked = [], []
+    evidence, coverage = [], {}
     with contextlib.redirect_stdout(buffer):
         try:
             fused, _retrieval_details, retrieval_seconds = v8.run_retrieval(
@@ -143,9 +147,22 @@ def score_case(case, strategy, components, live=False):
         except Exception as exc:  # noqa: BLE001 - report failures per case
             error = f"{type(exc).__name__}: {exc}"
 
-    if error:
+    no_primary = bool(error) and NO_PRIMARY_SOURCE_MARKER in error
+    if error and not no_primary:
         result["error"] = error
         return result
+
+    if no_primary:
+        # The live API answers these with a "need more facts" response.
+        # Score them as misses so the benchmark does not hide them.
+        result["status"] = "no_primary_source"
+        coverage = {
+            "expected": [t[0] for t in targets],
+            "covered": [],
+            "missing": [t[0] for t in targets],
+        }
+    else:
+        result["status"] = "ok"
 
     evidence_ids = [str(item.get("chunk_id", "")) for item in evidence]
     expected_concepts = case.get("expected_concepts", [])
@@ -207,11 +224,11 @@ def score_case(case, strategy, components, live=False):
         "evidence_seconds": round(time.time() - started, 2),
     })
 
-    if live:
+    if live and not no_primary:
         with contextlib.redirect_stdout(buffer):
             try:
-                generated_raw, usage = v8.call_llm(
-                    question, evidence, coverage
+                generated_raw, usage = call_with_retry(
+                    v8.call_llm, question, evidence, coverage
                 )
                 generated = v8.normalize_generation(generated_raw)
                 generated, _mrp_audit = v8.apply_mrp_answer_requirements(
@@ -247,6 +264,7 @@ def summarize(rows, strategy):
     rows = [r for r in rows if r["strategy"] == strategy and "error" not in r]
     if not rows:
         return {"strategy": strategy, "cases": 0}
+    no_primary_count = sum(1 for r in rows if r.get("status") == "no_primary_source")
 
     concept_scores = [
         r["concept_coverage"] for r in rows
@@ -271,6 +289,7 @@ def summarize(rows, strategy):
     return {
         "strategy": strategy,
         "cases": len(rows),
+        "no_primary_source_cases": no_primary_count,
         "concept_coverage_mean": (
             round(sum(concept_scores) / len(concept_scores), 3)
             if concept_scores else None
@@ -355,6 +374,8 @@ def main():
             )
             rows.append(row)
             status = row.get("error") or row.get("generation_error")
+            if row.get("status") == "no_primary_source":
+                status = "NO_PRIMARY_SOURCE (scored as misses)"
             print(
                 f"{case['id']:7s} {strategy:8s} "
                 f"anchors={row.get('anchor_hits', '-')}/"
