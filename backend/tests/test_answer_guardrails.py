@@ -89,3 +89,32 @@ def test_warnings_do_not_modify_answer():
     snapshot = repr(answer)
     check_answer(answer, "Defect.", _ev("CPA_2019_S039_C01"))
     assert repr(answer) == snapshot
+
+
+def test_conditional_refusal_is_not_flagged():
+    answer = _answer("If the seller refuses to take the goods back, you may escalate.")
+    warnings = check_answer(answer, "Defective mixer.", _ev("CPA_2019_S002_D010"))
+    assert "REFUSAL_NOT_IN_COMPLAINT" not in _codes(warnings)
+
+
+def test_negated_laboratory_statement_is_not_flagged():
+    answer = _answer("No laboratory test is needed for this defect complaint.")
+    warnings = check_answer(answer, "Fan is noisy.", _ev("CPA_2019_S002_D010"))
+    assert "LAB_TESTING_NOT_IN_FACTS" not in _codes(warnings)
+
+
+def test_statutory_phrase_warranty_or_guarantee_is_not_flagged():
+    answer = _answer(
+        "Section 2(20) defines warranty as a written warranty or guarantee."
+    )
+    warnings = check_answer(answer, "Laptop under warranty.", _ev("CPA_2019_S002_D020"))
+    assert "OUTCOME_GUARANTEE" not in _codes(warnings)
+
+
+def test_warning_excerpt_is_the_triggering_sentence():
+    answer = _answer(
+        "The fan is a defect under Section 2(10). Laboratory testing is required."
+    )
+    warnings = check_answer(answer, "Fan is noisy.", _ev("CPA_2019_S002_D010"))
+    lab = [w for w in warnings if w["code"] == "LAB_TESTING_NOT_IN_FACTS"]
+    assert lab and lab[0]["excerpt"] == "Laboratory testing is required."

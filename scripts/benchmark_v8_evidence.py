@@ -240,6 +240,7 @@ def score_case(case, strategy, components, live=False):
                 result["generation_error"] = f"{type(exc).__name__}: {exc}"
                 return result
 
+        warnings = check_answer(generated, question, evidence)
         claims = generated.get("legal_claims", [])
         result["generation"] = {
             "claims_count": len(claims),
@@ -256,9 +257,9 @@ def score_case(case, strategy, components, live=False):
             "elapsed_seconds": usage.get("elapsed_seconds"),
             "total_tokens": usage.get("total_tokens"),
             "model": usage.get("model"),
-            "guardrail_warnings": [
-                w["code"] for w in check_answer(generated, question, evidence)
-            ],
+            "guardrail_warnings": [w["code"] for w in warnings],
+            "guardrail_details": warnings,
+            "answer": generated,
         }
 
     return result
@@ -408,6 +409,8 @@ def main():
                 f"time={row.get('evidence_seconds', '-')}s"
                 + (f" ERROR={status}" if status else "")
             )
+            for detail in row.get("generation", {}).get("guardrail_details", []):
+                print(f"          ! {detail['code']}: {detail['excerpt'][:220]}")
 
     report = {
         "generated_at": datetime.now().isoformat(timespec="seconds"),
