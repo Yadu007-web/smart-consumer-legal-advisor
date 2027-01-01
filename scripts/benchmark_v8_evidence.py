@@ -264,6 +264,14 @@ def score_case(case, strategy, components, live=False):
     return result
 
 
+def _count_guardrail_codes(rows):
+    counts = {}
+    for r in rows:
+        for code in r.get("generation", {}).get("guardrail_warnings", []):
+            counts[code] = counts.get(code, 0) + 1
+    return counts
+
+
 def summarize(rows, strategy):
     rows = [r for r in rows if r["strategy"] == strategy and "error" not in r]
     if not rows:
@@ -294,6 +302,11 @@ def summarize(rows, strategy):
         "strategy": strategy,
         "cases": len(rows),
         "no_primary_source_cases": no_primary_count,
+        "live_generation_ok": sum(1 for r in rows if "generation" in r),
+        "live_generation_errors": sum(
+            1 for r in rows if "generation_error" in r
+        ),
+        "guardrail_warning_counts": _count_guardrail_codes(rows),
         "concept_coverage_mean": (
             round(sum(concept_scores) / len(concept_scores), 3)
             if concept_scores else None
