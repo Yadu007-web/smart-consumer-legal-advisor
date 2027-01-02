@@ -1,3 +1,4 @@
+import importlib.util
 import io
 import zipfile
 
@@ -156,6 +157,16 @@ def test_prompt_has_page_markers_and_injection_guard():
     assert "Invoice.pdf" in prompt
 
 
+def test_word_prompt_forbids_page_references():
+    prompt = document_summary_service.build_prompt(
+        ["whole document"], "Invoice.docx", has_page_numbers=False
+    )
+
+    assert "source_references" in prompt
+    assert "must be an empty array" in prompt
+    assert "=== PAGE" not in prompt
+
+
 def test_braces_in_document_text_are_kept_as_is():
     prompt = document_summary_service.build_prompt(
         ["note {document_name} and {x}"], "Invoice.pdf"
@@ -285,18 +296,45 @@ def test_summary_before_creation_returns_404(client):
     assert response.status_code == 404
 
 
-def test_docx_summary_is_rejected_with_400(client):
+def make_real_docx():
+    from docx import Document
+
+    document = Document()
+    document.add_paragraph("Tax invoice INV-3300 dated 2 April 2026.")
+    table = document.add_table(rows=2, cols=2)
+    table.cell(0, 0).text = "Product"
+    table.cell(0, 1).text = "Air conditioner 1.5 ton"
+    table.cell(1, 0).text = "Amount"
+    table.cell(1, 1).text = "Rs 41,500"
+
+    buffer = io.BytesIO()
+    document.save(buffer)
+    return buffer.getvalue()
+
+
+def test_docx_summary_has_no_page_references(client, monkeypatch):
+    prompts = []
+
+    def fake_model(prompt):
+        prompts.append(prompt)
+        return valid_model_output(refs=("INV-3300",), pages=(1,))
+
+    monkeypatch.setattr(document_summary_service, "call_summary_model", fake_model)
     doc_id = upload(
         client,
         "invoice.docx",
-        create_test_docx(),
+        make_real_docx(),
         "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
     )
 
     response = client.post(f"/documents/{doc_id}/summary")
 
-    assert response.status_code == 400
-    assert "PDF" in response.json()["detail"]
+    assert response.status_code == 200
+    assert response.json()["source_references"] == []
+    assert response.json()["important_details"]["reference_numbers"] == ["INV-3300"]
+    assert "WORD DOCUMENT (no page numbers)" in prompts[0]
+    assert "Air conditioner 1.5 ton" in prompts[0]
+    assert "Rs 41,500" in prompts[0]
 
 
 def test_another_users_document_returns_404(client, monkeypatch):
@@ -324,3 +362,74 @@ def test_model_outage_returns_502_without_storing(client, monkeypatch):
 
     assert response.status_code == 502
     assert client.get(f"/documents/{doc_id}/summary").status_code == 404
+
+
+# ---------- OCR: scanned PDFs, photos ----------
+
+requires_ocr = pytest.mark.skipif(
+    importlib.util.find_spec("rapidocr_onnxruntime") is None,
+    reason="rapidocr-onnxruntime is not installed",
+)
+
+
+def make_photo_png(lines):
+    import pymupdf
+
+    page = pymupdf.open().new_page(width=800, height=400)
+    for index, line in enumerate(lines):
+        page.insert_text((40, 60 + index * 50), line, fontsize=24)
+    return page.get_pixmap(dpi=200).tobytes("png")
+
+
+def make_scanned_pdf(lines):
+    import pymupdf
+
+    scan = pymupdf.open()
+    page = scan.new_page(width=595, height=300)
+    page.insert_image(page.rect, stream=make_photo_png(lines))
+    return scan.tobytes()
+
+
+@requires_ocr
+def test_scanned_pdf_is_read_with_ocr():
+    pages = extract_pdf_pages(make_scanned_pdf(["Invoice INV-2026-004711"]))
+
+    assert "INV-2026-004711" in pages[0]
+
+
+@requires_ocr
+def test_photo_of_receipt_is_read_with_ocr(client, monkeypatch):
+    monkeypatch.setattr(
+        document_summary_service,
+        "call_summary_model",
+        lambda prompt: valid_model_output(refs=("INV-2026-004711",), pages=(1,)),
+    )
+    photo = make_photo_png(["Receipt INV-2026-004711", "Amount paid Rs 24,990"])
+
+    doc_id = upload(client, "receipt.png", photo, "image/png")
+    response = client.post(f"/documents/{doc_id}/summary")
+
+    assert response.status_code == 200
+    assert response.json()["important_details"]["reference_numbers"] == [
+        "INV-2026-004711"
+    ]
+
+
+def test_fake_image_signature_is_rejected(client):
+    response = client.post(
+        "/documents/",
+        files={"file": ("photo.jpg", b"not really a jpeg", "image/jpeg")},
+    )
+
+    assert response.status_code == 400
+
+
+def test_oversized_image_is_rejected():
+    from PIL import Image
+    from backend.app.services.document_text import extract_image_text
+
+    buffer = io.BytesIO()
+    Image.new("L", (7000, 6000), 255).save(buffer, format="PNG")
+
+    with pytest.raises(ValueError, match="too large"):
+        extract_image_text(buffer.getvalue())

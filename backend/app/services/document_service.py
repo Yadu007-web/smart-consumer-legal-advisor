@@ -21,7 +21,7 @@ UPLOAD_DIR = PROJECT_ROOT / "data" / "uploads"
 MAX_FILE_SIZE = 10 * 1024 * 1024
 
 # Allowed extensions
-ALLOWED_EXTENSIONS = {".pdf", ".docx"}
+ALLOWED_EXTENSIONS = {".pdf", ".docx", ".jpg", ".jpeg", ".png"}
 
 
 def validate_document(filename: str, content: bytes):
@@ -29,7 +29,7 @@ def validate_document(filename: str, content: bytes):
     extension = Path(filename).suffix.lower()
 
     if extension not in ALLOWED_EXTENSIONS:
-        raise ValueError("Only PDF and DOCX files are allowed")
+        raise ValueError("Only PDF, DOCX, JPG and PNG files are allowed")
 
     if not content:
         raise ValueError("Empty files cannot be uploaded")
@@ -41,6 +41,15 @@ def validate_document(filename: str, content: bytes):
     if extension == ".pdf":
         if not content.startswith(b"%PDF-"):
             raise ValueError("Invalid PDF file")
+
+    # Validate image signatures (JPEG and PNG)
+    elif extension in {".jpg", ".jpeg"}:
+        if not content.startswith(b"\xff\xd8\xff"):
+            raise ValueError("Invalid JPEG file")
+
+    elif extension == ".png":
+        if not content.startswith(b"\x89PNG\r\n\x1a\n"):
+            raise ValueError("Invalid PNG file")
 
     # Validate DOCX structure
     elif extension == ".docx":
